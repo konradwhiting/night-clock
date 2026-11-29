@@ -5,8 +5,8 @@
   "text": "Running normally",
   "detail": "36 trams tracked",
   "trips": 36,
-  "worstMin": 2,
+  "worstMin": 0,
   "cancelled": 0,
-  "feedTime": "2026-11-29T04:50:21.000Z",
-  "updated": "2026-11-29T04:50:27.412Z"
+  "feedTime": "2026-11-29T05:10:35.000Z",
+  "updated": "2026-11-29T05:10:40.255Z"
 }
