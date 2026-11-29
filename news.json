@@ -1,6 +1,24 @@
 {
   "syd": [
     {
+      "source": "Pittwater Online News",
+      "title": "Pittwater Online News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUgxcTJ0OEVxT0wxc1A1NjR6c1cyaTFnYUQ4bzFacUtMdS0teDZQc0ZRQTc1X080RXU3TlIyX0tGZnJ1ZGJXbmlUaGo4Q0RwUlJiNHVJTTgwdG5Hek1UT0xadER1NllyeTkzT2s5WFRHQ1NGZUJNR3AwVDgyZnVHdGhUUXRMUkZfY0dFNjNPbW9UUnc?oc=5",
+      "published": "2026-11-29T09:59:28.000Z"
+    },
+    {
+      "source": "Southern Highland News",
+      "title": "Welfare concerns grow as missing 39-year-old believed to be on the South Coast",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUk5qQVllT0I5MFozcHdCUTB3STBOQnZGOXdpZl85YnJTQWtXODFjZ1FNU3VWSWRsXzljMGVXUFFpWEZMNDJ0REFianlpczlOc0JMU2JfV0toeks0aU5CbVA3RE12Q0stR3FZTnhIcnIzTTFPQ2hCaW9XWE9vSnVXN3NXS0ppLTh2YmxYWm9ERUVtcnZIb1I5TDVDNkhnZjRqcG5kMXB1blFtQVk4TDlkclNIbkhtWmRC?oc=5",
+      "published": "2026-11-29T07:10:08.000Z"
+    },
+    {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNd3MyRDBzeEk5NmU0aXdmRURIVEJhZ3Z1ZTlPLUg4bUJORm1BdmVHRGVyWmpxdERyVW10VlMtU2trblRkUGNxS0NQOVNJbmw2NWlxQ2UwNzBNUVdkQ1hCTWl5c083YUJVTEVTbFNVc295eUV4UEQ4R2hUTDZZWWRDLXNxOWVXQ20wRTFGNGZLaFdyWVN3d1FyejNYQ3hSQTN5Vk1SYXppMm43SE4xY0tXRGktRTZWdXhOcm5TWG12T1IyZmNnZk1MSzFPTFQyemprU040aHp1NEljT0hOSUV4Q2hzbWpzOXdGcm9nQw?oc=5",
+      "published": "2026-11-29T01:54:04.000Z"
+    },
+    {
       "source": "The Guardian",
       "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWkyVVpJaUoyLWZNQXVjWFFNVS1LOGF6LU9BcDE1dzlOekdhUWtzMlVpVmlYRE9hUURxbWNpMjVUajc0RW43RV9KRGotZi1QbDFqTk9MaktPc05Ld2RHcWFFbVNRS2xCQ2dVZHRJWkFwajkyX3Zmam4xUGdCSVMtdlJmdWlyUEJqMlVkVnJTeFpyVV83bHcwNmplU0JDWFRWTDBkNkFiZlVpVTFxcDl3?oc=5",
@@ -31,12 +49,6 @@
       "published": "2026-11-28T03:00:51.000Z"
     },
     {
-      "source": "St George & Sutherland Shire Leader",
-      "title": "Lugarno Kids Market - Sat 28 November - Lugarno NSW",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2E1VHh3Z2RBOExnMjF6LXpOa2NlQzJoTDRNcXJTUlNZMV9lX3c0ODBJRUpBbDZoMDhyWlUxS0ZzcXNhU3l2bGZtVl9vWlF6QlpDOXp6VjRoVnhaXzdhLVdWbnNjWmhTZ2oxYkx6UElVcXpXQVpRdk1MNXF3cS1nNlR3?oc=5",
-      "published": "2026-11-27T23:08:12.000Z"
-    },
-    {
       "source": "Northern Beaches Advocate",
       "title": "Public safety round-up",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzBKeGhwYW5YWE1MRXcwNzNSMS1odmowb3MwMHhBOTZ0QndYVFNDZlA3bWhRQ0tvVnc0dVhqSFp1dmI0cmUwa2dNS3NBRWVJem0xUzhBTWIwNkJLQTZMVGd1M3BpWWc2SWZ6Z0sweU1mYUE3ekVaMFkzWUlRZzFEZldheGg2MHB1?oc=5",
@@ -49,10 +61,16 @@
       "published": "2026-11-27T10:27:15.000Z"
     },
     {
-      "source": "Manly Observer",
-      "title": "Dee Why apartment buyers stranded weeks before Christmas over missing deposits",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZEFPalRKU0hkQTZyeXFuMUdPaldxUW95S2FCcmVCSTBHeENvQ25ZQmZHUlFMNlJZenYteXptbF9IRGRKSVNmOVdNTVRsRUszTGxJN1ZyVFlGdU1FZ0szMUtySzRNTWFSTFo5M3FOVzhrTmJJdW9URDdWUzA1YkxJRUoxTkFMMmxQSHdicUkwbnBoT1NzMjlhTS1VWlJJMlBZTl9QYjM1amh6QXZRNFV4QzhvX3I?oc=5",
-      "published": "2026-11-27T04:49:52.000Z"
+      "source": "Northern Beaches Advocate",
+      "title": "Driver trapped after hit-and-run",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa2x2RHJKZzM3S3kyS2dMUXh2MXc1UGdOdWRQanJHYWNrcWIweFFQXzdRY0lNYXRUd0JkYzNBOXlQeFJ6bkhnenVHRENxd1FUZkk5NXpudXdzWXREVkJaSEhOM1l4aTdRZEdVaWYtLXRuREhaMHB1SS1udks5SmdGZDNtUjlKRXF3Rlk2al9pZDg?oc=5",
+      "published": "2026-11-29T09:58:31.000Z"
+    },
+    {
+      "source": "FilmInk",
+      "title": "Blacktown City Mayor welcomes search for second NSW film studio",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUswZDIwVUl3ekN1QXNCQWlhZGpXMVJyZHRaUHd0OGR3Vk9zV1VUQ2M5RHhHcFFvVXlhWDV0LWpkVXJWVUg5ZFJ0ZEhlV1QzT3pGOFhyMzlSS0RidGk0Tk9oRmpZaDdnS0J1eFlPUXRuZzIxUGZLTmJHbmFpdkNfdkE1U0l5eVBBbGNaMzZGSnZFUDM1bjdNS2otcWdZWHV5ZEFGMjBNUXQ?oc=5",
+      "published": "2026-11-29T03:45:30.000Z"
     },
     {
       "source": "NSW Police",
@@ -65,24 +83,6 @@
       "title": "Uralla council tells NSW Government to scrap developer contribution changes",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZEdnbjVVVlZ0Z1hLbGJ5UEUwa2Y0X1FVYjZGMXVLV3h5ZFBIWWtyN3J2X0FOQUcxVkJfTXIwYTRqLTAzM0lieGFhMkZyOVJxaTdmOWw3NGNVN0ZReUhELWxROHJVRk1yRHpPb002Znk1Ynp2RkJVaWhacW4zNlJMU2tnU19FN216bnRsUkY4a0oxUGJDbkEya0MxbnZZSEctVmJTRnZ0VkdPRi1keDZ5aTlITmU?oc=5",
       "published": "2026-11-29T01:46:00.000Z"
-    },
-    {
-      "source": "Redland City Bulletin",
-      "title": "DNA technology empowers scientists to track sharks",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObm9tUEE1anZFa2FDTGd5RXFfWE5Eay1ia05xOWs5YXRLUHFFX2VSSVFqeVdCMksyS1hRMG81VHlQbnhSN1c3bFlzdFpCV0E0dG1DZHYxYWdLSVpRdFRINWZ2ak1LeXlCX253MGZMM0w1V2V2d1h2elA0bGdYUGN4Zy00WVE4R0hndEFXX2JXRE1JOHZSMi1wR3BlY3FJR2hJVXVmLXBCaw?oc=5",
-      "published": "2026-11-29T00:26:47.000Z"
-    },
-    {
-      "source": "cedarnews.net",
-      "title": "Sydney council digs up the kerb in push to cool its streets",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ2FfUnhweVpOcTNyXzE1QXV6SjFJdUVLSjg1bU14TW1mUkQzd09zN2ZGMXpfbkJYZ2FPcGdzeTdQdDhsalpGT1Z4c3VmNG9KejZicWRlMHNrZ1JPdjE2Rkt1dFNlamlVb1J3NnlTckh6dllxQmhTWm1nb2M2V1puVWdXNDE?oc=5",
-      "published": "2026-11-28T22:37:46.000Z"
-    },
-    {
-      "source": "Golf Australia Magazine",
-      "title": "BMW Australian PGA Championship to tee off at The Lakes in Sydney again for 2027",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZDZvN293dGhhbTFQcG1VMDNENFZ1MDFqRzMtMUg3Uktpd1ZUbnB3MHRCU3AxcWF2TGhDdVFjT1hWdU40eERMX1MxZDZWM2U4OF9fc2VmcnpESHNzUU5jWEl5bVd4d0RJRExreWVMMEZjemd3MmlVTnBlLXBFUHdQRTZTVnViS0VtTzB3TG9TSktFRjd2dUtCNFBxRVZTRWxUemdyNl9hOGtIT1Y0TGJCd1lNU3FvZ2FRTGJwUFNNV1FfVE0?oc=5",
-      "published": "2026-11-28T22:20:44.000Z"
     }
   ],
   "uk": [
@@ -131,41 +131,48 @@
     {
       "area": "East Sussex",
       "source": "BBC",
+      "title": "Lewes handbook to help residents plan for floods and power cuts",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xMXZ5Q21tanRELVJXaGp4cFQ3RGFXdFdYcnBlR0g5empWTF9OVmpYLXIyQVVPb21wV3A3MFJUSGxHVEcteTlBdVltSXg5Y1NOWlRSSXBvZ0ozZlZk?oc=5",
+      "published": "2026-11-29T07:09:13.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "The Argus",
+      "title": "Sussex residents urged to visit gingerbread city sharing homelessness stories",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzk3SmoyLUV4RnU3aGl3bUVnWC1YdkQ4U0NnXy1lMVZvcm5xYXRkcl85OG1ldkE3VGs2Z3o0VmNFVGVuNjd4XzdwN29OWFNFd2RDSkdTUkdkemJsQjA3TkhCci1Ca0lBRGFsVWVqb2Z2OHZ4bERHRVF4ZXhEdGhyaFNHalVPNThDemtZVkxQMGxjeW1mY1FPWGtR?oc=5",
+      "published": "2026-11-29T05:00:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "BBC",
+      "title": "Birdham",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GNzdPUFVvb1BTanU2ZU9lcUE0ZjF4WTdLWjVzUkVyWDl4MXRVQzNfdVJ1MXVjWUt2UU1MeDU2bEkxdFJLZkdxM3RjWQ?oc=5",
+      "published": "2026-11-28T14:39:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "BBC",
       "title": "New project to provide free mental health courses",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wRlk0dWt3Z0lhUWxwdEtwaUJWMk10dnBjRGdxa2d5Umh1Nm1KZ0JxVURiMnZ1eEJ3MktTZGFTalBYaFA2SndyRGN5Y2FtOV95MVVkclhNVU5GdTJZRXc?oc=5",
       "published": "2026-11-28T09:45:27.000Z"
     },
     {
-      "area": "East Sussex",
-      "source": "Demokratis.co.id",
-      "title": "East Sussex Council Relocates 28 Hastings Care Home Residents",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HZWZBVXc0Mzl0WXhkbzRJTHlGN1FzS2UwaFFFbHFRamJGV0JKZFVtV3MycWp6UUxScnZEcGFIT0NZMEl0OXYxZDFoWEYzNXRtQ2JjWjRETnlHU3RlQW9yMjgtVURTZmpXR3c?oc=5",
-      "published": "2026-11-28T07:14:10.000Z"
+      "source": "BBC News Sussex",
+      "title": "The Ordinary Boys frontman calls home town 'cool'",
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2ly1n271o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T10:01:39.000Z"
     },
     {
-      "area": "East Sussex",
-      "source": "The Argus",
-      "title": "5 of the best frosty woodland walks to enjoy in Sussex this winter",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZXd4YWhCODd1QzllQldrUHpnV3RRV3FpaHFFRXk2c0p5NUQ1UFM2d0Z0anBVTVlZRTVZYkE2Q2FDcUUwMVp0d194QjhTSTRfdlU4NW0xcG4yY3lQQzFhenhzbXl6RlhJeXNIT0hjM1VNSGx3MzlRbHVKVkpsZ0diMkNONnhVSmx3cnpv?oc=5",
-      "published": "2026-11-28T05:00:00.000Z"
+      "source": "BBC News Sussex",
+      "title": "Family complain over hospital's end-of-life care",
+      "link": "https://www.bbc.co.uk/news/articles/c615eknj7enxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T07:10:04.000Z"
     },
     {
       "source": "BBC News Sussex",
       "title": "Man charged after police officer injured in arrest",
       "link": "https://www.bbc.co.uk/news/articles/cme8740ylexko?at_medium=RSS&at_campaign=rss",
       "published": "2026-11-28T13:45:56.000Z"
-    },
-    {
-      "source": "BBC News Sussex",
-      "title": "Hospitals' plea to public as flu adds to pressure",
-      "link": "https://www.bbc.co.uk/news/articles/cwp9d8yyxymyo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T09:58:48.000Z"
-    },
-    {
-      "source": "BBC News Sussex",
-      "title": "Rail line closes for one day for engineering work",
-      "link": "https://www.bbc.co.uk/news/articles/cmrlgzwryg9no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-11-28T07:15:34.000Z"
     }
   ]
 }
