@@ -3,15 +3,14 @@
   "name": "Dulwich Hill",
   "state": "delays",
   "text": "Delays",
-  "detail": "Up to 11 min late · 3 trips cancelled: 12:48, 13:03, 13:08",
-  "trips": 18,
-  "worstMin": 11,
-  "cancelled": 3,
+  "detail": "Up to 18 min late · 2 trips cancelled: 13:03, 13:08",
+  "trips": 19,
+  "worstMin": 18,
+  "cancelled": 2,
   "cancelledAt": [
-    "12:48",
     "13:03",
     "13:08"
   ],
-  "feedTime": "2026-12-04T02:10:35.000Z",
-  "updated": "2026-12-04T02:10:37.527Z"
+  "feedTime": "2026-12-04T02:20:21.000Z",
+  "updated": "2026-12-04T02:20:27.988Z"
 }
