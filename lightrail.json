@@ -4,9 +4,9 @@
   "state": "minor",
   "text": "Delays",
   "detail": "Up to 7 min late",
-  "trips": 30,
+  "trips": 35,
   "worstMin": 7,
   "cancelled": 0,
-  "feedTime": "2026-12-05T23:20:21.000Z",
-  "updated": "2026-12-05T23:20:33.556Z"
+  "feedTime": "2026-12-05T23:50:21.000Z",
+  "updated": "2026-12-05T23:50:31.312Z"
 }
