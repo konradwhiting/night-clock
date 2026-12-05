@@ -1,6 +1,36 @@
 {
   "syd": [
     {
+      "source": "Brisbane Times",
+      "title": "Sydney private school apologises after anti-abortion speaker tells girls to prioritise marriage",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPem9ZMEdCVEkxQlptVk13TXRZM0ZLN2NRNUgtdUtkS0xNZ1ZwbTYyaUJmNFRoMnRwUm9rdU1zYTRoUDBBTWlodUpvZTBteFJXVUZneS0ydzQyTENOMFE5Mnd3ZThsVkFhREV4ZW9RcmpDVlJ5aTB6NE90TWQ0aGlCX2sxQXVDT0lRRzNLdjByX2lkN2VuMnVFZGVZQU9QQTRSS2dHVVhKazh3ZlN0NDRCQ3hNbU5YZnBwUDlIekU0dTNOZ19ONVhKbi1BQkFXdWtmWExEN0IwYlVkb204bkhJbVc5cjY4X0ktVjR4OGRVbG5ZbnJW?oc=5",
+      "published": "2026-12-05T08:30:00.000Z"
+    },
+    {
+      "source": "Newcastle Herald",
+      "title": "Tribeca Loyal warms up for Sydney-Hobart with win",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQamtsNVdUa0FOeERTNTY4SGVTdDNrZHU1QkU5X2xEVTdKVERlZkpZb2FaSlZIM1l5M2F3Q3d5bDIyV2doUWhldmlPRGJ2anNYUjFrc2JObXRmNjc3SWJfRDV0MTJfMU5aOElfckh4QWVTQXpGUG93X2J5Ui1iMTBrZGJCMnhqZFY2bU1PYkF2Tk9nM1drcGNodUhacVoyTmFi?oc=5",
+      "published": "2026-12-05T07:02:13.000Z"
+    },
+    {
+      "source": "Goulburn Post",
+      "title": "Terror at Bondi: the memories of those who were there",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTzQzRGZsVW5hX3FDYWZlNWw5QUJnRVJHMkxJaXFRY3VRVG5QWjZ5SndlSG9kMTVZMEZvVS1HOWJpM1pEQk1Ub0N2ZTBaQjZKeFI1VVZmQVpwQ1gzZnFhTzZVem0yMkprczFJdk9DdW9fNUZHMTJkR3ZWN2xld3hsVlZvYkVhUzVRY3JXRTlxOTZkTGluRm0wcVpvZV9kMlps?oc=5",
+      "published": "2026-12-05T03:02:54.000Z"
+    },
+    {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMWJtUC1WR2t1c1FyUTF5Wk13SXJpQXg4WExzUEtON1FJRFlwb3VZWnZsdVpwTVM3WEthVzI4VkhGemFVQnJfNXVONlZsWkpwU1kySG5OYmVNWER5eXZnaG1DVUN5Z05lYWZrYkxFSHZLVGI3ak12LWplZWYyV2NPUUl1eDdLeXQ2d3UybkdDZmotMmFJcFI4ck5FMzE3VF9vMU1pS0ViNjJCdWZhMGdCbHVLa1M2Z2tMYThEY1VVUWxHQUppT3B6RW5UNmxOVGIyMS15LUtDNHpSTkVfdFVyZ0EtMEh3LXAtdWlHSGlYZWI2bjhWQzkw?oc=5",
+      "published": "2026-12-05T02:30:05.000Z"
+    },
+    {
+      "source": "Manly Observer",
+      "title": "Our People: Meet local surfer and lifeguard Bella Grainger",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvU1FwejEwcU5HcXE1aDllOFFBb0ZyckdxZWItTmxTQi1kWUVjWjhvNHdnUnFLV1h4N2JPYUg3SHlIcFdZcGY3RVdBUlN0cUNPWmVjNVdUcGJCcUNxdVpHTE1vT3BCQQ?oc=5",
+      "published": "2026-12-04T23:16:20.000Z"
+    },
+    {
       "source": "Northern Beaches Advocate",
       "title": "Public safety round-up",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEhBR0JlU1NVay1IMGhhcEQ0T2VjSTlRLVZOUUlta2g1UUxuTldWY3JGN0QyU2Y3QlVlQ3A5elZNdUFXZkROQnhlMlFXVHRwSmUyVjdINE1kemE5ZXB4ajYyeFVjOEhIOUZvazRJa2ZibkxmUk1uVVpaSlMyVlFST3llVUdJOTNC?oc=5",
@@ -19,18 +49,6 @@
       "published": "2026-12-04T06:28:44.000Z"
     },
     {
-      "source": "BroadwayWorld",
-      "title": "Lessons and Carols at St Philip's Church Australia - Sydney (Dec 17 – Dec 18, 2026)",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11NDdhWXR2N3RSUUh3WU5CaWdjaGR2OER4cFpCVWNFQzNlbkUxOVpXVjJnd0ExM2VJY0VRcTFmMUh0VnBrYnFkN1RrdnFWODZHZWI1UHp3ZnViemhIaEpLUk5rbnVieTBUQ0R5T28tbk9wb0phQkx0cmhLeVhRZw?oc=5",
-      "published": "2026-12-04T06:00:04.000Z"
-    },
-    {
-      "source": "Brisbane Times",
-      "title": "Man shot dead in ‘brazen’ execution in Sydney pub identified",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcWZ1b3RCZ3VrYTUyMkVLZl9RdENRdXY4RWpoMTNsVERmUkVydXAzX1RiTG05U2RzTHNpd1YwLW0tYWFtcC01UmJQMVZJa1VDZzd2d1dMUzVud19vZU5QUjZlTmFyMXJPaWRfLUNSR1EzdXF6LUN1cVNkOEZzQ3NXbEFfUnJMb3JFbEtDb3F4cHRFamx2cDg5N0ZxU1F4c3p6cW92YmJheGt2R1pHT0JyN0JJTnI?oc=5",
-      "published": "2026-12-04T01:33:39.000Z"
-    },
-    {
       "source": "The Guardian",
       "title": "Australia swelters through ‘scorcher’ heatwave with train delays, pet warnings and free pool entry",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUUVxRmVmRVN6MDJLSldyNkZSZzNuZHJXT2pQMGU2T3U1NlVRazB3MUxHSEIxVmJmalNHNUZselRuaG1yZm5VODZmaUpUUU5Yd1UzNV9DNzdXcElDb0E0X2FHclJEX1RjSmNKa2FPNDl2cDN1emVHektNZ0Nva3U3My1BeEFKX3VXSHFpbVFoVWU4UmVpUlpQVWt5Z29UU21WVVNIbjVPOTczODJURXcxZGd3MmFITEh4SE9CR0lORTQ?oc=5",
@@ -43,49 +61,38 @@
       "published": "2026-12-03T20:04:57.000Z"
     },
     {
-      "source": "Northern Beaches Advocate",
-      "title": "Two boys fall from rock face",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT1loSnVMbXEwU3pEU3FybkVGbDV5VThxekFaeksxaWhUZzMydnN4VW14RktQWUtPRElINjZZemMyZWE3UFY1QXV5WWRoTjlqbUhsTFgxWEVLRWlPR0RoY0tGd1g4dW9fUVhSQlEyWDBsTER6ZThYblhlc3VmQWV2NTJTV2FEQUg4S2hR?oc=5",
-      "published": "2026-12-03T14:48:36.000Z"
+      "source": "NSW Environment and Heritage",
+      "title": "Woronora Heights Regional Park",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcXViZkE4UThJcVlrNDIwTGMtR284RkRrdnNIdHhFcVBmelFmOWV0czJRX2MwSkNmQzdmNVJzQTBBNy1ScWR6cEphMTczWEhVeXFGX2oyQlN3VUI5QTE5b0RtWURqMjZzekhrakMyU29HYklSOUtYVDFfY1hTcDIySW9hMm9RcS1YdXBScTJvVFJCSUkzMFZtbGhvUFZWTmVBZDBWQlhMRTU4RlpsTHBtMGdEM1pPa1BZa3RBR0VWbUp6S3ljT2kwM05UbzQ3dFJkRzdLcnM2NkJ3b1pBd01vOU1KMmg2SzdsQlRrLXJVRkNLMXNVemxyQ2REcw?oc=5",
+      "published": "2026-12-05T10:30:32.000Z"
     },
     {
-      "source": "Honi Soit",
-      "title": "Largest coal mine extension in NSW history given final approval amidst urgent climate crisis",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NWnFpTm9NM29BdG5pam5QTXRWWGFjR2VITjZzc1hLdllOVHZoeUJsd0JhWWtZbzBjbkxHbmo4eWsyTkliYk8zTE05UERGcUJjX21MYlNxczNjaXk5Rno4MC1SQklhRDJpLWNZelp1aWd4a2hPVUpTcA?oc=5",
-      "published": "2026-12-03T11:07:05.000Z"
+      "source": "www.suaralandak.co.id",
+      "title": "Police Lock Down Castle Towers After Armed Person Report",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HN3B1TGVBMS04MFhFRjU4bmRhVEtIWUpQZU50UmdEUVVqQ1R6cTZpOGZYNklvNEotUERoZ0ptVkFIeFpHR3ZZdkI5bU5aMTMtSFNyZW9DdnZGVW4yckphYVUwQ2RYQl93QldCY1JyQjkwUmZ2RGRvaw?oc=5",
+      "published": "2026-12-05T10:02:04.000Z"
     },
     {
-      "source": "Newcastle Herald",
-      "title": "Pressure turned up on Hunter Water to give relief to dissatisfied customers",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWGdHTHR3UmZNNjVqVXVSa0xtQ3JzZEFzVFpEMVlWYkxCamc0b2RwejF4anV4c0ZhcHYySzR0SktPbmhKSUdwQlRwRFhGZjlfVlhhSmZPaVNSM1ZTRXVfQk1RaFJQV0tLUjN0MUxGb0dDUkd3dDVxaDVCSGxfOEhPMUpBX3NYUXV6NHl3WVNDbGVtX3FsTFo2ekdfQkZjczFKS0MzaE9ySmRiOXNZY0NzTA?oc=5",
-      "published": "2026-12-03T09:04:09.000Z"
+      "source": "Michael West Media",
+      "title": "How fascism begins. Bondi tragedy harnessed to attack free speech",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnhRWkJPVGZVeXFhdU1VTWdWYnh6ZzNzbU5JZEZFeWhkbFQ2M2toRmJuNXpUNmtKNFB3cjluSkx1V0tfUHVzYVBmUXNvc0ROalAxNVJMN2JPanpaT1pQdjlrTW5TbHo5QVI0OEN0eV9hMlBSaWx0aGF4U0J3OVlBdmcxbnEtMFhocklDZlBwNjZJaUlTNzU4?oc=5",
+      "published": "2026-12-05T06:45:23.000Z"
     },
     {
-      "source": "NSW Government",
-      "title": "Hundreds of children accessing early learning for the first time as Minns Labor Government continues historic public preschool rollout",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMjRPdUZxVHpZUWpGazRUaVZhQ1BiUG5wckhlU3huWkFrVnYxRTJHUXh0MmJQcDJpNnJtaDFhdGhGTzcya0pOUk41UkdKQ2pQX1ZGV1RaeVJKTzV5Y3JBaFc0QnVkZnRrci1PbjJVSl9XR0cwZTRiSzBZVHo0NkVXeE9VMzdjMzVRZXBaZmNEdzZGTnhZQlEwX05NUS1zUlJiTVFKNmlPdEZJMGJYR3h3WFdHVnNRUEJLZVhwX0UzOTV1aXJxYkoybFdGRHhCcVQ2cEJJTmpmSG8xVGRoOTE0bkZWT0hQVmdJTGZhdkVuekFTbk4xeExaUDhIVFRwbTdvaGRnSQ?oc=5",
-      "published": "2026-12-05T00:06:37.000Z"
-    },
-    {
-      "source": "NSW Government",
-      "title": "First Pattern Book homes delivered in just 13 months",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTVpBOG5XY3RlMWV1Ny0tOHJmcDZfSTktVV9EckRlSmYyQkdLX1VKcmNKcTJxMXVIR2lvaU5vMUNHSHBZbFk2U2tuSllKc3U3UFh6Q2cyWWtVVU5GcFhpTnFEUXhuVWIyVkZ4VnQ0UDBhLWJKQTVaaUFiUFh3X0tEdTVxS2lPYlVzX196Y0xZMDRObFRwcEVIRg?oc=5",
-      "published": "2026-12-05T00:00:00.000Z"
-    },
-    {
-      "source": "7NEWS",
-      "title": "Father of youngest Bondi terror attack victim Mathilda meets NSW Police Sergeant Cesar Barraza who fatally shot Sajid Akram",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMXpVVGp2WHJxOXIzTkd3V05qdjRKckh3cE1TNHBNYVJ6TEp6RFpCa1VGOXVxRU1lZzFScHFFWHdLeU1TT2ZubUxLQ1dVT0d1OVlPN0FOTUNOTlJTNnhCVEhmc0k2WXBBUTl4VmNCRHhNcVNBUHBpV3U5dkxqZ3hpSWZJekpWeW9la3luVUJFRUFHNGZPVHNJWjFHMkQ0U1VzN0RXQ1AyUzJ5QmlqU2ZkMTRka0lhcm5ycnVkX2lBc0tMYnVJaVcyVGJoVEFxOExEVXpya0g1Q1FSQ2VycGhOOUVxM2I1a2FxYmhlUTVJX195d9IB9wFBVV95cUxQNm56U093M3N3dU5wbXJYN1VVYTgtLUtfT0dmR1dCQlQ1aklVbTgtb19NZDJqN3hYZjJaOTlkRWZhN3pFSUlPSlV5SEdJRHQ4XzRxQ3FNWml5TkVQUWtVZ1ZGcGx5aGdrM2tkYmdRUi0wSExMSEZpVmVPcHFxNndFRkxJRnFuVVF0NklxbG9NY2hXRjNZc2thNEFnUy1jRnZVMWFQNGRVa203S0Y2Ynd0clRBLUtGaXdrT0tRdm93WFc0SEo3YkVNUjl2M1N4ZHM2UWNJdl9OSWZfdUdyRl9mSmR2alVRci1GS0U2ZjM4b19QTkNXVjRj?oc=5",
-      "published": "2026-12-04T23:35:00.000Z"
-    },
-    {
-      "source": "New England Times",
-      "title": "New building blocks for hemp industry growth",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDdTMlgtbVpMQ3FDRmxjaUdUTGFIQmUtUWdxWFBXVzdTdVVLTkE1TF84MmkxOFFjMzhoVkI4ZG9wdUpURjJDUnVna3FZQWFuVDRJMThuRG41NmNYQkJEQjlWYUtKU1d6LXExM2FxeC1lVXFsLUhpQUp6SjBrNm8tR2ctMmozei1ON0lR?oc=5",
-      "published": "2026-12-04T22:57:00.000Z"
+      "source": "St George & Sutherland Shire Leader",
+      "title": "Community demands moratorium on data centre approvals",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjV6WldJd3VNeG1FOXVvWlNOWUU1MVZlTzZpcEtFSnl6VnBZZS1Cc1pOSnBqX0VFcklxN05uMDNyM2R6LTJhejRkU2loemlBOVFIQ2x2TnR0clozVGpORDNxQ2lCeGZxVC15Z0ZtZUN5bVFaRUNoeTdXcVAxWkFJTVVnbEQ4NmZDcVBvcEFpWEFZVnFTb0NSRWEwUERoZw?oc=5",
+      "published": "2026-12-05T04:56:27.000Z"
     }
   ],
   "uk": [
+    {
+      "area": "Eastbourne",
+      "source": "SussexWorld",
+      "title": "A2270 near Eastbourne closed for crash investigation work after report of vehicle colliding with building",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYW8wQVB5eUx0ck5qWDJybjFYU1Z0TDV0WHFUcFN1UElJbXNIQTB5bTF0eTE5UHFJNE8zUkF2REpDUl83NWtPdHNQT25kNW5KNlhTc1ZPcmtiT1BlaExOYWh5RTExT1BzWk9XVjVGbmdNRUFlY1RQajl4UVY2Zm44eTJoRkVmaVVmQU9sU2x4ZnZuWVo0eFhOUGswcDk3cm5DejRhbGN1a2hkWU9kdVRibWRlLUgtYnR1Z05HZm1YYl9QZVFsdWVsOWFMZmN6bEVPdmlvNUJ0anVuNDFsblhWN1JVT2t6akJ2OXFfVGNpbUNrZw?oc=5",
+      "published": "2026-12-05T10:20:00.000Z"
+    },
     {
       "area": "Eastbourne",
       "source": "SussexWorld",
@@ -117,69 +124,62 @@
     {
       "area": "Eastbourne",
       "source": "SussexWorld",
-      "title": "Victorian-style archway in Eastbourne still ‘an important part of our plan’",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOMzRPRUNMT2ptMkJLU0IzWVVoeG9KTWFyZWNrSHBnNmZWeXh1a09VQzFraWVOY1NTMlRRMWR5X0ozZFRhUWEwV2x6cFowNW1nODI0MHJCUUpuT1VfOUFxQzNIUzVkYzF1MktKQUQwdGEtS2RKM2JGOEM4R2FVRUZnZTVBNXVVNnpBWUNDSTR6Rng0azV4M0drV2ZuMUZmWV9NeWhmZDZ4NFpDRzE5Nzcyalc2VFhZWG1TUlIwUERyUXdSOTRtZ0IzZ3hMdHFLVnZ0TjlSYm84bG1MMFgta1VFSU52WkM2S1FFTDdEN3Q2a05XZzRiM1J5ZGZ0REp6Z09zRi00UlhUZFVjUXBENXNtS1lqbw?oc=5",
-      "published": "2026-12-04T13:35:00.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "SussexWorld",
-      "title": "Police 'urgently seeking to locate' missing teenager from Lewes with links to Eastbourne, Newhaven and Seaford",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaEVPOV9jbktUcVBKX1lJQWNqaklPNG5rRUxaemQxckhFQklxRUkzZTlUY0w2dTBBRklLa2ZydWlVME14b0NfQVlLR1hELWF2cFBoMDE3aWdGM2lfbVNOcnZUZENHSDFtZjFWbkR4YnM3VWJjZ2E5TnBVTzhMbDhhS2I4aFdQMnRXVDh4UG9HcnJrQnE2N3NaajRZOThqLUNValJadnUwT1NGMmdDa3k3UDJTUmlwb3VTanMwSW5vRFhWbmwxU3N4QUsxZU9jQktjNFdqYzVzSGJBVkZXWmpHYS1fc0ZXQTNOeVlXZ2k2cHpnN2diWjBZUlZZcDRhTWo1?oc=5",
-      "published": "2026-12-04T12:56:00.000Z"
-    },
-    {
-      "area": "East Sussex",
-      "source": "cwibc.co.id",
-      "title": "NHS Warns of Rising Flu Cases Across Surrey and Sussex",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TY2p3NDJPNXJRU1ZGOGZaUG84bU5ZbFg1Z1dkOXRhdzQyN0xWcW9EaVpMLW1FZWRVV2dValQtNjA5VWFiYWNNdVBqbk9pUmZuMW9LcnZjRUVVZXFhdVdN?oc=5",
-      "published": "2026-12-05T01:07:47.000Z"
-    },
-    {
-      "area": "East Sussex",
-      "source": "Daily Mail",
-      "title": "Mothers tell of being too frightened to walk the streets after 500 male migrants were moved into ex-army camp - while High Court judge rules against campaigners",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeTRRWGpvVGVVUUtqaEVpNldjbnEzRGFPNUJJMmJGRjkwUzF0UFMxWnFVUmNyOEJKdTgzZ3dEYUhIZW9xY0ZaWU1qVXg0WVJfb2hwN3ZHT29xcDhrdnZtYXJIcGJtUmZVclptdkpSaXY5RUg1V0JNXzZVSFQwNW1VdDNLWWo4T0QyZGstNkNRdkg4S21sbm8xdy1tbVN6UlgtQ3lITUdEbW5sUjd2ZFAzZUVYVjdaUTR4REs5RdIBwgFBVV95cUxQMXdQVkJvZ3AtTWMwRU5qT3JiT1p5bktHUWdSd1JlQUlZR1ZWY3NTVUc2NVppb1d6TmN2WHVMTlNkRHZiMUNfZjV2ejZYcjFtd1pONnlRdXdpamZaWW41ZmdRWmpSNkIzZEM1S3VTZWhQV0EtU1lOVml4amJDN2wzbGh0M3g2V25PWkJwYWRWeGFUdjN5a0diUW9lWTg2MEstUnpyOUhfaG9LSVl6azR4WUt6bVhhLXJ2aHJwTllqeU9sUQ?oc=5",
-      "published": "2026-12-04T22:21:37.000Z"
+      "title": "‘Service that is clearly doing women right’ - Eastbourne maternity services rated good",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOEp2bjZwT2dxOVNzbnRHc2ZaMElMSHZ6MC16NWtWWk9rTENMbFlDNTBKbEQtSXdZN0JsN3VwaTJ3cUl2LUpyQTBJaHhKMm92eEtuNVg3cU92eE42bVNzWlBZVC1hajAyMG1IRmVJOHUwX2htS2xlcFRrU3NDMlU2dVZKc3lLQTV6S25oTlpOSE0zQQ?oc=5",
+      "published": "2026-12-04T13:52:00.000Z"
     },
     {
       "area": "East Sussex",
       "source": "SussexWorld",
-      "title": "Man arrested after two-lorry collision closes A21 in East Sussex",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT1pRXzhEWnlFSWNSLW1LSnVEMFBXY2pFUGdfRVd0M2lKd2FFM2NramRuUTVUNVdidVEyV2tITjZXQlZ6NWdTNHNFN3ljYVUzMDctX0FNdnpNR3pNWlhEUjZUb19pdjRvM3pudmowUU9UeFlRUEdkOXJOZERLQzc3UEdtbm1lR3pQVVB1V0VRR0VXNEhEa1NuSENiZlEwY2NvQTNhX3RHYkV3S1VXcEh5NHZQc2F4TlhNZmk3VjNCU3pyejBhOUFz?oc=5",
-      "published": "2026-12-04T18:23:00.000Z"
+      "title": "TV personality and hotelier takes over lease of historic shop in East Sussex village",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa1BxOVBSRlRtM0RLd3pJTG5QY2VZdjNFcHdaTFVtMFRJRENsd1R0X0ZZbWQ4TUpzU2RSdGNkQUF1aV9nRXlPcXZsclZKYUlCV3JfRy05M3k5VjVrNnVPTERBc1piQU5xcGdWbGt3MExwYkN3YjB3a0Z0bEQ5WFZSeUROR2tmRENpdWJHbnRsRU1nOGtfZTY4OVNPbk04VGU0Ukc5b1NVSGR2WHZmakQ2RWVlVURXZG1qeGZoV1FETkZKbnNjN3dNd1hmQk54Zw?oc=5",
+      "published": "2026-12-05T09:34:00.000Z"
     },
     {
       "area": "East Sussex",
-      "source": "BBC",
-      "title": "NHS warning as hospital flu cases mount up",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jaW4waFNYRlNuV3hFODV1VmZmRFdMbzRVY1c3WTJ5UWhsYkFHeVZOa3E0aklxN3N0eFlSZG4yYmk5RUJRSWZYdkJwcnJJak1HWU5yS280RDZJdTA?oc=5",
-      "published": "2026-12-04T15:41:37.000Z"
+      "source": "SussexWorld",
+      "title": "East Sussex Bach Choir launches into busy December",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHZmbk5YU1V6MERpOXljZnM3UnU1em55LUJnWFhndV9rdDRGZWktb0Z6OUFzZnRDODNydFJpZWV6TjNPTVNmMlBCc2c2aHRwUF9tUG55YmpCZ0NDa3hvNVNtSVJXOEJBdjNwUnBVMDJXdVU3bVQzdTlwTkpxNmRJa0cxdG4yLXlGbUM3VXUxdFZpOU45NHItdzJIMl9OMW5R?oc=5",
+      "published": "2026-12-05T08:05:00.000Z"
     },
     {
       "area": "East Sussex",
-      "source": "Daily Express",
-      "title": "The UK town where mums are 'too scared' to walk children to school - '540 migrants'",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0cjhocjFCS0NIT3p6OGFzMVJaVnoyYUVoNldSaE9lYVZzUDc4YklpTm5WVTdxbVdiS0U4dE1OSUtYczh0bHV0UGR4bWRwSHZ5aV8xenlqemVXa2RIZzFMMVQ4ekdiMkdEcmpyTVRIYXNKZklaV2xZSWRQS0l0Z9IBgwFBVV95cUxQZFBUeG5TWDNMakVNTi1TYXpGcHZZVWFKRGRFRWhmdFFFdVZoRUtqLWZOZXNJdFZ0ZHo3U2F5U2I4UFRUZTJuS3hXeHc0MXRXb211Y05MMmd2T3dZVVEtSzE5T3JIV1BDdkN5Zy02U29VdUpfcF9vZzlsWWhDeEpDYm5HRQ?oc=5",
-      "published": "2026-12-04T14:20:00.000Z"
+      "source": "AOL.com",
+      "title": "Pride and Prejudice showcases South East locations",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1RoYUxRR09aSXRZOGFKRDlzWTMzY0JxSjk5blFfWUtlZnotOUhuM1liVUhPYTY3ZmxKQ3dVamZQNjNxaTJ0UE9TTGJpODlmRHBweEZxazhzR21VLWo1YVRpSlVHdjdkbFhpYXpmMGFkRnlZSF8wRVNEcmlQMy14NzhEcmprZXM?oc=5",
+      "published": "2026-12-05T07:18:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "The Argus",
+      "title": "Mother of girl injured crossing road 'angry and disappointed' by council response",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTi1CMHlTNVZPRW9NWVBIYVpNR1N1cFhuZEFGcVk1NlU0dzNnWFRMeDdYeldMT09KMkxSRm5GZHgzaF9BZlNZYU1hOHBGSDl5a0FrYVpmTUZ5WHBwYzlqbERXSXdSR19yWXQzdEJteWlUWmU0TWpUTk0xNEFaQWdqd3kxZHBSb2ZNaDd2cEEyTE5IMGlzQ2VuZTJZME9TSEsyb1U0?oc=5",
+      "published": "2026-12-05T05:00:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "The Argus",
+      "title": "'Charming' town in Sussex named one of the most beautiful in the world",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY3ZJWE42RUp0QW1wQXBzYTlqSTVBb09OdWlMeE9IZjNWRVJOYTI3bW5CWGZZTExlRS1SckVBT3dIeGhnTDZLemd2UFFsRTJoV3NuWFlfa3JJM0tQZFlfaC1VeXAzVHlWZTRhZVM3ZEs3eFFvb0ViNjVxakZqWW5IaDdEVVpPU1U?oc=5",
+      "published": "2026-12-05T05:00:00.000Z"
     },
     {
       "source": "BBC News Sussex",
-      "title": "Army camp asylum housing challenge dismissed",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm34dlx3rvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T17:46:41.000Z"
+      "title": "'I moved abroad for a dream life - then reality hit'",
+      "link": "https://www.bbc.co.uk/news/articles/cmx27ej6x556o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T07:29:53.000Z"
     },
     {
       "source": "BBC News Sussex",
-      "title": "Whistleblowers reveal 'real mess' that left 24,000 homes without water",
-      "link": "https://www.bbc.co.uk/news/articles/cm8794ryweqvo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T10:14:22.000Z"
+      "title": "Romesh Ranganathan to be honoured by his hometown",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgdnrq7ywlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T07:20:05.000Z"
     },
     {
       "source": "BBC News Sussex",
-      "title": "'Walking bus' pilot being launched in Brighton",
-      "link": "https://www.bbc.co.uk/news/articles/c3vg2nzw0d72o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-04T11:26:30.000Z"
+      "title": "Stray cat who gave birth in shed in Christmas campaign",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gn543dmmzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T08:33:45.000Z"
     }
   ]
 }
