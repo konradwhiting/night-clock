@@ -7,12 +7,12 @@
   "name": "Dulwich Hill",
   "state": "minor",
   "text": "Delays",
-  "detail": "15:23 7 min late · 15:41 6 min late · 15:29, 15:46 on time",
+  "detail": "15:41 6 min late · 15:47, 15:53, 15:59 on time",
   "cancelled": 0,
-  "trips": 35,
+  "trips": 37,
   "worstMin": 7,
   "scope": "yours",
   "label": "Jubilee Park to Dulwich Hill",
-  "feedTime": "2026-12-11T04:30:35.000Z",
-  "updated": "2026-12-11T04:30:43.085Z"
+  "feedTime": "2026-12-11T04:40:21.000Z",
+  "updated": "2026-12-11T04:40:26.552Z"
 }
