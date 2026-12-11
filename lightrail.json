@@ -3,10 +3,10 @@
   "name": "Dulwich Hill",
   "state": "ontime",
   "text": "Running normally",
-  "detail": "37 trams tracked",
-  "trips": 37,
+  "detail": "34 trams tracked",
+  "trips": 34,
   "worstMin": 2,
   "cancelled": 0,
-  "feedTime": "2026-12-11T06:10:21.000Z",
-  "updated": "2026-12-11T06:10:29.887Z"
+  "feedTime": "2026-12-11T06:20:21.000Z",
+  "updated": "2026-12-11T06:20:28.098Z"
 }
