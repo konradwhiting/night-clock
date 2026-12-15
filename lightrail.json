@@ -1,15 +1,18 @@
 {
-  "line": "L1",
+  "line": {
+    "state": "delays",
+    "text": "Cancellations",
+    "detail": "The 13:33 tram was cancelled"
+  },
   "name": "Dulwich Hill",
-  "state": "delays",
-  "text": "Cancellations",
-  "detail": "The 13:33 tram was cancelled",
-  "trips": 21,
+  "state": "ontime",
+  "text": "Running normally",
+  "detail": "15:07 on time",
+  "cancelled": 0,
+  "trips": 22,
   "worstMin": 2,
-  "cancelled": 1,
-  "cancelledAt": [
-    "13:33"
-  ],
-  "feedTime": "2026-12-15T02:40:21.000Z",
-  "updated": "2026-12-15T02:40:26.444Z"
+  "scope": "yours",
+  "label": "Jubilee Park to Dulwich Hill",
+  "feedTime": "2026-12-15T02:50:21.000Z",
+  "updated": "2026-12-15T02:50:26.033Z"
 }
