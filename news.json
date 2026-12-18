@@ -1,91 +1,92 @@
 {
   "syd": [
     {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6NldOSjIxMExISjg0T0xlOWVZVWNTQ0JqbUNZaDBudE9xY3JyYjZobGFyemFacnUybjhXdks2Z0ZhNDRKUUhpTWFjaml3LWtuMkJKS0FHUHFVMDNqSnZuMXZn?oc=5",
-      "published": "2026-12-17T14:23:50.000Z"
-    },
-    {
-      "source": "The AU Review",
-      "title": "Theatre Review: The Choir of Man brings heart and harmony to the Sydney Opera House",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSVVOcVZOeEJPY1NjVEFncVM1TGdRalFYN20xb1JKNUlhdjFsaV91MUtUQ29pZDRNZ2EtUkN1NlpwSjlrMkUtQWNEMWU0aDE3TXNzaEI3NW5scWxVU29raUg3Z0ZGcEZwOWFCOXVsem0xcktxeXFuZ2NrT3NYUjhGc21uWDA0dkdyLW9zdA?oc=5",
-      "published": "2026-12-17T09:18:07.000Z"
-    },
-    {
-      "source": "Illawarra Mercury",
-      "title": "'Worlds collided': ambos heralded for Bondi bravery",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSmxKME5IdFJDNlM0NlplRWFnTTJ5bFp0UDhaNVhWUWVtd1VBUGxPR3RCQkQtbGNDU1B3SFlONklUMmNtWGc3enV5TFhveUZaUE1YaHNTd0stTV9Nb2RFak9LNF83dlZ4YlJNa1FRTlNweEVoRVhwOXlRcWNjcTJHMTY1OW9rREJVdzdEbWdLa1p5cEE4S0lsVUtjQU5haVll?oc=5",
-      "published": "2026-12-17T07:28:04.000Z"
-    },
-    {
-      "source": "BroadwayWorld",
-      "title": "Jennifer Holliday - The Original Dreamgirl Tour at The Concourse Australia - Sydney (Jun 4, 2027)",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckxmc19uc1kzeGN1WGJYdVRDdjloUVh2S2VPdEdCQXVTc05VWDJFaVl1S2hJNmI2bkVJeHRLcWc2Mm44ZGpVWVZmREpqNGFtUGdjbFFPU1NFeGdCVGxRVDYtTXByenRUT0NuOWkwRllJb2VoS2tKWUhpbXVkR1pHV1RYM0otcUwwRmdKU2diajBmWHZXcGNlTTYzY00tSGRj?oc=5",
-      "published": "2026-12-17T07:03:47.000Z"
-    },
-    {
-      "source": "Manly Observer",
-      "title": "Bus drivers, Keolis Northern Beaches",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlTERuRDBaZ2xQRE9jUTZJUHU3cVBjSGFjSEdsZ1RPN2c3NVpVMjZ5djJpZ2h1OUtSVzZGbWVSUUdHRERWUUtkU2RZM3VlbGQ0d2J5bF9QNWt5aEJUcXRmeU5mZWdrSjNTTEtGUUxMT0Z0NXc?oc=5",
-      "published": "2026-12-17T06:17:57.000Z"
-    },
-    {
-      "source": "Northern Beaches Advocate",
-      "title": "Late-night rescue at Dee Why",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa054eWEyaWpqcmEzN3pwR3BxZHd4NWtvQTJNUmJPUTZjTnNwUDA0QUN6bnR3eFk5NFdxNTBuSW1OQnF6WW5NRms0aVZ6ZFZZbnBsaG5Hb2hGMVdoeTVQYVZpQ3NUUnFsWTlyZlU2a2h5LXV3ODlib3ZSZGl1czI5ZHNXV3lKTGxmUGVB?oc=5",
-      "published": "2026-12-17T05:07:31.000Z"
-    },
-    {
-      "source": "Manly Observer",
-      "title": "The two questions everyone asks before a knockdown rebuild",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVVVZMzYydzczcEMtb0xUZnp0OEJ6UnpvRE4wemJyVnpzR2NiTTJLN3Ezcm16YVh6TWRtNmcyOEgyZmFTajF0VXRfaEVLMGlOLXAzallkM1Zic1VjZG5vUDRIQjk2QVA3QTdGWnFaU1JWQzZWQmRubHV6b2RLRGllbUR1cDdEWGZtZFFvLVVoQmhVQQ?oc=5",
-      "published": "2026-12-17T04:44:49.000Z"
-    },
-    {
-      "source": "The Guardian",
-      "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027?",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1RVWWotNFQ2a3pOS1AtaGpWaXNwZW1fd016bVlvNUZabFc0dlhlTFAwVTU0Mzh0U0FaQVE2Z0NtcVFPNzdYcFl3dTBQQ2E0VHVaY29zSlU5UjJlNUJReVRyb0JpT3BKWndLSVVwcnRaQ053cm9oNlQ3WnY1Q1kyQl9sWnlpVzFLeFNzbG9fOVNEMW1IVFd0XzFTN21UQlRvLTY1ZVh5MGthTXVXYW94NnRQaUFwUFN2YXV3V09oTXJrN0N3SXc?oc=5",
-      "published": "2026-12-17T03:28:00.000Z"
-    },
-    {
-      "source": "South West Voice",
-      "title": "Work starts on critical SW Sydney road upgrade",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YdkZjS0h5ZEU4M2FPWkF6Z0ROVTk2a1JBbDdRTndBU19UWGxCOXNqc1BCZzZmdzdUekk1RFh3ZFhySjJQT0RIZzV6YnB4TVhZN0UzbGVzRUpndTBFbFAzWUVzUQ?oc=5",
-      "published": "2026-12-17T02:19:31.000Z"
-    },
-    {
-      "source": "Manly Observer",
-      "title": "Glanville’s Green light for Manly bid",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BcFJJekxfS19DUWxWN2hDNUgzT1d0cV82V0pDdk5QLVRDVEIzTHBhSEQta3hKdHlidEVpZHVPUXZCTFdJTHRKUW5wYzFqNzVJNW02N1BnZXB4YkhGUFBsTUUwelhVLV8tbU1jZHdMaG9SUlFP?oc=5",
-      "published": "2026-12-16T23:52:54.000Z"
-    },
-    {
-      "source": "NSW Police",
-      "title": "Knives, firearms removed from NSW streets during Operation Foil 4",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY2hDdHJoZExQOFQzeURBY0pPVFByQUpaWmxlVXc5a0NLcDVqazI0TFNnOFJrU1NNakxNTEt2LWNZWUwxaTdWY01mSVVDYXcwTW43Z2NsVzJFSGFEVkRkb1FycFQ5bDI3MVVaQ1YtLUliTDR5UXY2RXdPdXB0THBHTUEtRHpWYUdGd2I3LTF6cldzWXRDZmVJaElPMDhyMzZPUjBwNmhSdzBSNUJuQkEwdUt4MTdhRUJuNlozOUluTXFnendCTzNKaUdJOUtYMXdqWlo5cXk3eE83OXBzVm96YXZjNDFaM0dvaVVlUA?oc=5",
-      "published": "2026-12-17T22:18:52.000Z"
+      "source": "The Nightly",
+      "title": "ASIO and police couldn’t prevent Bondi massacre: RC",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjZVR0lIYkpUVWdyRGhYbDZfTjU5WnNyeHJjSzJvRlRiY3ZUUkY4bE84X3piendzeGpqTTdncUgybEpYcmdKMzAycjc1eV8xWW11Xy1lNjdKYUVfclgwbXB2bkxwWUlaeFVMOWtRbkE3Q1BOeHVWOU83RjIxUHEwRmw1VkRpeDJFUTRIVVN3WThHRVdPUlFOSmpVZXBzTWNucURpTHpoNEZzSmRiRV9tRDZVbDE4RTdIc2Q2SkxpVV81Wmd3Q0E?oc=5",
+      "published": "2026-12-18T01:07:25.000Z"
     },
     {
       "source": "NSW Police",
       "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVmFra1hpTHVvRlYxWER0QkdSVGxQTUFrSjJuemE5MlhHNzVxZFFWajR4Mm9LRVJMbjZQbS1WWVhUNEZIaVdiRUozblRsclFRcDhkdjVpVmQyblZuZ09Mei03N25Lcm94eU9sU0ZSN0tjU3E0NENCXzhVUzBYREtBU3lXYnV0dmx3N0N1cngtU0o4VzUtdmlhaTJzejV2aF9uQ2c1R0RLdGZ3SEctckZzdE9FekE1ekdiY3VQdms2VWFHSFRVQi1PUms4VWVQWi1iOXVxekppblpPQ2NFcThPVkRLeE5IR0lKYVREQw?oc=5",
-      "published": "2026-12-17T22:13:53.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RdUFUVGc3N2dCanFaQ3ZTT1lRZnVLLU8xOFQ5bFlNdUtUMEZBVUp1UmZGbHhDcTFDM3Jra3ZwVTUzMjFQRnhfMTVjOF9UeFRNNUNWT1NtMXNQQy1mN0loSkFB?oc=5",
+      "published": "2026-12-18T00:48:53.000Z"
+    },
+    {
+      "source": "Daily Mail",
+      "title": "Royal Commission names failures that led to Bondi terror attack",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU2JfRnhZdEFiUldnSXB6Wlc4dC1yT2hFRWVKY19za1pPMmZRZTVQaFpobGVuNV9rR2hWcTA2dmg2T0ZfNEVheU9mRDhYMVRTVzlOazRRTWowY05kNGpLMzFtNzcyV1NqbVlwWkk4S3NkRjAtM3NDY2tpWG9Nc2NJR0FGcnlhdEVsX1BOc25ud2h4cVVFZExkWVFJT3lmbnBxMFFsdnozUXhlMzl5?oc=5",
+      "published": "2026-12-18T00:28:00.000Z"
+    },
+    {
+      "source": "About Regional",
+      "title": "'Left in the dark': Bega Valley leaders blast NSW Government over native forest logging ban",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaHB1aXVXVE5kZnlVLVIyek44Y3FHQ2RVN1V1Q0p4NjNLY1Q1eE9tanV6bWcyZ01SdGY1RDNLdFhNWXdGcldMSHlKWF9vSjd1bHdVbmxDZU5hTXgwMmEwMllVWDhEZUFzSklPc0hZeGNDcjdra191LW1OWGYyNGc0eU5UNVUxSHFycjNEMkwtUW8zczdwRDZ0T19BSWVrNTZtbExZdG9QVkZSNUdBQjc1cUJHaV9oeERGNmpZSHdLTE1EWVE?oc=5",
+      "published": "2026-12-18T00:24:35.000Z"
+    },
+    {
+      "source": "9Now",
+      "title": "Watch 9News Latest Stories - Season 2026 - Sydney council warns revellers against Christmas beach party",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOclBiVXRpXzlGSzh5Q1pzLUk0R0xVRVBtMks5dVVCTVlyVlFDUjA4dGdwNzAwM1BOZEJ4NXZzWE1UVkJNeHByVVJfN3hobzR1NTBhd1d6Z29LaE9wSjA5M1hTU29OVlFqUmFqRm85SlN4aHdKUkJMZjY0VFJHMzk4RHhVWkZILXEzVmpxdQ?oc=5",
+      "published": "2026-12-18T00:08:32.000Z"
     },
     {
       "source": "NSW Police",
       "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWnlvNDVHTU9IUWQ1UExHMU9ucEJ4X01BZzRnUGNIU3EzVUxNZ0RhMUJGTWVwQzN0MkpId3ZFN0pLaERXOTMwU0J3Um4xMmVsRXd5XzFINWZZVldFc3NBY1NwVVZWWFFvcFJZLWtPQWVBTWcxbDNSMFFkU3c3Uk5IbzNJMG5ITmZmR0RQTzF3YnhhMnl0Qmh4UFg1cm1DZ19yZmhmSVhtVEpPeUZQc2RJZExwQ3ZENXVfMWdGa1lkbW9Na0NNd3ZQSUJzanRFQlhYRmVPZVVheDdmNnlCME9BN2gtYjk0bEF3NWU1TzdKVEpGZFB0UnlZ?oc=5",
-      "published": "2026-12-17T20:23:52.000Z"
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSVF0T0tOYTF4dGctRGZmNWtCRVptSDBGbTFsdTNQVnk3NWxqX1c2Z0dSeFQwSHZLUWxmQmplU3BZVHZ5Qnl3aHBiTi1WbnJrZDJCMWxfeWVwMzlXcUN3R2QyWUdPaXVGR0FCbV9LNlplVHZHMGRaMlZ3djRuUldYLTh0NXIxYm9wZllUSzBEY1pldjBCMUtJUmthM1duR3VXZ283Z25ZbHdWbDA3NlNwZW5RUWR2emtiT3FRcmNzMFY0QXI4R2JVU3lnSVRvVUhhVEh3VVRpa1B0MjctMk9fSFdIVkV4V1pvV3lxVQ?oc=5",
+      "published": "2026-12-17T23:48:51.000Z"
     },
     {
-      "source": "Architecture & Design",
-      "title": "The Wallerawang Power Station site rezoned for 3,500 jobs",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSHJlQkJBclhpbS1sVFhhbWxjeTUxNzh4U0VPUHZoWFJsMHhxMDRybk1qdEFXbnp6R3liTy05QjV0bG1wYzRMZFFULVpoZkFNRVBVLWtHaV9KZWNBUFFrVkNqT1NDbWY1cXNhNUdna3c1bDFkcXBJRWpDSVctOTdDd0xiYUxjajNWT2VFRy13VW9jRVVYUWdYMHBJRUlFRlZORW1ENEQ5ZWNLY3plRnNvSjhhZk9NUnNvOUNmdl80YzhXaXE5RnA0NnpkeUh2bHZXN1VEWExOVGRLTGRxRDRBVjdtbm9xdFdGZWdUQ2M2TXM?oc=5",
-      "published": "2026-12-17T20:12:42.000Z"
+      "source": "NSW Government",
+      "title": "Labor’s $10 million Hunter Central Coast Rail investment",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUkxLenZDN28wbFJOS1JkMHJ2V2F1V05jRk45cFQ4VEptcWJlbGRERU5KeWhXUVg1MkZpY0FwVThjZlNKWVplZnRSZU9QSmhidGFNNlA3a2Z1N2N5MTdsWmM1MEVteGJZdUdOUzlvbXk4WU5OQmdoOVQ4WXotMW9yWklSSnJab0tYci1ObTh6TlMxTlF2T2xCR3VhOGVncFE?oc=5",
+      "published": "2026-12-17T23:03:59.000Z"
+    },
+    {
+      "source": "AussieTheatre.com",
+      "title": "The Lion King",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KX1hhZzUyMm54UzJzb1JvVS11OFZYOGJuM3RpS3YwSmpkdTFxSlVnRVRsRVhyUWJZMno0Z1JKdWZDRlR5V2tOZFNQS1M5YmFhV0pGdmdfSUt3aGp0TDV6dURLdGdPa2E5VE9jWTZuRzRBdw?oc=5",
+      "published": "2026-12-17T23:05:28.000Z"
+    },
+    {
+      "source": "1News",
+      "title": "Australian department store Myer reveals massive new 'beauty hall'",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTJMUnd2U3F0d00xbWtfSzI3c2lqUGZuZzUwYmhCdVh6a010VVdzRk1vaDFyVTJrcXVOaU9lci1mWHB1a25Ua2hTYThnN1hSdjlHZGRxMWFsbmxpMWNwVmp2emN0UVhVSDJLWllpMHZFRi1sN1NCQWJoT3ZMYm9hOEtvWldQLTJxZmlzeVpPWnlsdDYtR09KeVJ2dWdNTjRtTUE?oc=5",
+      "published": "2026-12-17T21:30:23.000Z"
+    },
+    {
+      "source": "AMUST",
+      "title": "Fundraising dinner held for NSW election candidate Masud Khalil",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa1lnSnY1WGJMbGtRZTZBczFRRzFrWHl3ZmIyYjJvdzhnZldmLWpMZF9xVXM1TDU5VGVQTmluRTc3YU03XzlDX1JVaE9SVU1yTW8yVUoxanZ3eG9zc2ppZmZDR01tTzBYY2EtQUxJWlJRdVlqd0FBOGV1R3F6ZFdoaDNEcGxNSS04Nll1WTcySGQzMXZwX3ZEQV9QNW9xdw?oc=5",
+      "published": "2026-12-17T21:02:53.000Z"
+    },
+    {
+      "source": "FilmInk",
+      "title": "Cameras roll in NSW on Chris Hemsworth led feature Kockroach",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUm9FYVViNmROMGZTanVhRFVnektTYWNKQlVjbWZLUl93aThZY0FWd2NuNGM0eGZtWjRGd3RhVmVqVDVFa0FjTk80MVpONmhFNXR2Y3MtVnRDMXJtbWR3cU9ZVWp5U2tnQnVCcWhTVUx0UEZRdUt2emJBd0E2R1dlNy04Vy1wZ25wLTdTc3BMVUVGcTNPX2Q1dnFrdHVXdjFZVkR3Rg?oc=5",
+      "published": "2026-12-17T16:43:04.000Z"
+    },
+    {
+      "source": "Lawyerly",
+      "title": "Police raid Sydney solicitor’s house over $19M in missing trust funds",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEtzMnRhM3p3blAwZGdQekZDVDNucGtHUFpfTWZhNml5bDN1eERQOUhOMGc5OW9sT1FOLUE3eXlsY2kyY3NUMmVJOGRxZlBqb2FzbUpyQnk4ZWJKQVhCaFk5MmpfUXdNYThFVkZzOURpMHRSWTlXdEVreko5blRoam1UOWlFYWhDZ0s1UzNCNUY0NE1BQWNHR3FWLUZQNTBpTThPdmw5V3AwM1M2?oc=5",
+      "published": "2026-12-17T12:45:50.000Z"
+    },
+    {
+      "source": "Western Sydney University",
+      "title": "Bring Back Yesterday: The Hon Bob Carr on Love, Loss, and Memory (Catch up Online)",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQjVOcmZMcVBFbnZZWWh3Tm9qbWpBVklSSFF3STZnUjNySjdHWl9lbHoxMlh2dUtqb1ZJcmZhODFpRGZDRktzWjUxZ09ucVhCZHBIenBxWnlNVzRGM1c0bGdUMGdBUFdjSmNwc0VuTlU5Rkd5MTV3bFRRLW1YcFpMbDFLVk1kVnNyUW1jMUEyazFia042?oc=5",
+      "published": "2026-12-17T11:41:01.000Z"
     }
   ],
   "uk": [
+    {
+      "area": "Eastbourne",
+      "source": "Nacionale",
+      "title": "Why is Eastbourne Pier closed? Inspectors found missing support piles and a risk of collapse",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVTA5dDRwbWVGb2xWVU5iR2lNcF9yRWpHMVE4dXZBT0FNWkdwOW9pVlVELWlkdDcwelUtWXFMMnRZYUJwd0VuZXJVX0ZYM080cEVSVjhnRE5MZ01reG1kV0NKbXUzVXh5NnV2Y3JvQkZDcjR5bFNyVUtnNVJDaUdNai1JMkQzNWVfR3lOWTZhZnRreHVFc00zN1Q2Tlk5YVVycFJJTkZrUGhhZlQ3QjdaUEJWNDZqekZiX0JFdGNR?oc=5",
+      "published": "2026-12-18T01:29:18.000Z"
+    },
     {
       "area": "Eastbourne",
       "source": "SussexWorld",
@@ -103,16 +104,9 @@
     {
       "area": "Eastbourne",
       "source": "BBC",
-      "title": "Eastbourne Pier closed due to safety concerns",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJYVFWSHJoOWJKUDIyTE5HSk5BU19DX2NYaUk1Y19Fb3hRRjdjaFR4SG40T2luNm5RazJ2SWVPcGkzSDVzSmRqdGkxdWlUeXM3WFJQQXhxaGRwOXpYUWc?oc=5",
+      "title": "Eastbourne Pier shut 'until further notice' due to safety concerns",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKZlpGZlloMklFNHVpQ0MzZ0NYaWpBelg1cnJoekRqUXFqeFB4S0xTUmhzQzFKRXlxLTctc1lNckpuYkVENVZCejhkVEdGcnRaWk5HV2VGaFpSUVduYmc?oc=5",
       "published": "2026-12-17T16:58:28.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "SussexWorld",
-      "title": "Review: The Patterson Gallery at Eastbourne’s Lansdowne Hotel",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV2NJMldUN3JZaWJOd1hkaW5xaS1IUUd4M2V4Rk05NjdDVHVwT0pwNUowWDE5Vm1IWDBsR3lMY0twLUhSTGZiU3F6bC1rVi1nU21jbXFhOTcwWkZhT2ktSk1oSlhZZzhKbHRKbFJuYWtTRVljTVFWZ3g4YUl5RjM4T3R2bHZ6dWQwTEdPVUlxd0ZYYXV1a21KTVRTc3BYdmFNRmkxZ3pHaGhlTzJ2bm9V?oc=5",
-      "published": "2026-12-17T16:37:00.000Z"
     },
     {
       "area": "East Sussex",
