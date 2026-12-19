@@ -1,6 +1,18 @@
 {
   "syd": [
     {
+      "source": "St George & Sutherland Shire Leader",
+      "title": "'It will make life safer': Inside the $30m bridge finally rising over Forest Road",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMk9ieFZwa3Z3QzZaenZsYzVDdmp0YkhaVWhiLXJNTFRTdkF2ckJSNG9idEJjd1V6bzBTYlZfVHBzV29zUVJHN0xRWnJIdVU0LVUwYzhCTVF3WGg4V2JVelh4WjV4RlZ1WlY2eG1WOU1nYUtFQkV4WmRwRlFGM1JsR05ZN1dVRENyTlNkQzBEekRIa1JRZ2hWU25yckJXalV2?oc=5",
+      "published": "2026-12-18T20:42:52.000Z"
+    },
+    {
+      "source": "Newcastle Herald",
+      "title": "Here's why valiant police officers deserved credit for their Bondi heroism",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjRJaVh6d0M2OUNpQUZteG9Td2tEZ1B6VzM2ZFBaU28zY3FsYVpXbEtLUDFJWFFjbm9xcHdTR19nemJEOURJRmEzNG1Fb3hobjg5U2xGcVM2V1BfOEhOYXcxcGpUckpENFRVSnBjdkNrblZNTWttNXdJUFFjdnJsZHNQWGFvSTVzRmoxQkV0V0RaazdJanZpVmZvS1A4cjZZalpJOXppNno?oc=5",
+      "published": "2026-12-18T17:02:34.000Z"
+    },
+    {
       "source": "Manly Observer",
       "title": "Seaforth bank manager charged over alleged $8.8 million loan fraud",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbVJzbmFubXlKTTdYZkl4NW1rZ29KWFRrRno5YlRDRmRMSWZjYkt3SU5SR19YNzVVUm1tX0xzeXZad1pHSjdXOURad2pzejJqWXZLYmpWX2d1Q2Y1d1RJUF9pRTlMaFNFNkhoZ3QtMWlZS1ltdlNIRENaa1ZfbUFYd0pIQUFCNGI5ZHhrTWlvSC1qUVFSdzlYb2ZTaw?oc=5",
@@ -31,16 +43,16 @@
       "published": "2026-12-18T06:03:53.000Z"
     },
     {
-      "source": "Destination NSW",
-      "title": "Bumper summer for NSW visitor economy",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLS1HTW5YZnY0ejZ1YzNsRVM1ZmVuYktpZWg1b29YZzQ5dHQwa0JhcE5JS1NxekNwZ0FjRERCMGpGblBzN25UWmZwOXRUM1c2Ynd1TXh4Y3lKdU9hMGI2VnBMV0ZWVzhwaDlNb3VENlNxZFI2UGYzQUY1cTRlUWVVRXNpSnhMZ3M?oc=5",
-      "published": "2026-12-18T03:55:18.000Z"
-    },
-    {
       "source": "Bay Post-Moruya Examiner",
       "title": "Axl Rose defended over heated exchange with Sydney fan",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNck1vbXR1clF2YXhoUEdYUV9HZnRrZXNzai10VWJObGYtcGJNaVc5S0FLWHhPWUFYZGdydW5hR3VIN2RrdXBBcTRCc25sWEZ5QXFDMWZWbXlaeWpueHlLOTUzVXFNUVgxTlRIWVJfOEdLbmdLaGkteTMwS0VLVWdwb1MzZG01bjd5Y2MyTktnSDgyQ0ZJeEZGcGtXckROVFQ2bnVtR2Fycw?oc=5",
       "published": "2026-12-18T01:34:45.000Z"
+    },
+    {
+      "source": "Illawarra Mercury",
+      "title": "Flawed police processes armed Bondi shooters: probe",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbzVwdjdvaUlGMWc5aXRfeG1zdm03NXFxZHUxX3NiZjFucHgxWm1Qam9uVFZZeG1TVURlcHJyclB0R1h1UFpBUXV2QTVFNjdmY3lUaERKdG1nNUFxYXE2RkYzWkNLeTdKN3ZjS01hSEVyQk4zMk95NlJxMTJ0X0tBYkYzaDVWREFZbGxFRjB3aU92eG9keV9WUVp6TTNQZHpETFo0?oc=5",
+      "published": "2026-12-18T01:13:23.000Z"
     },
     {
       "source": "St George & Sutherland Shire Leader",
@@ -50,27 +62,15 @@
     },
     {
       "source": "Northern Beaches Advocate",
-      "title": "Late-night rescue at Dee Why",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa054eWEyaWpqcmEzN3pwR3BxZHd4NWtvQTJNUmJPUTZjTnNwUDA0QUN6bnR3eFk5NFdxNTBuSW1OQnF6WW5NRms0aVZ6ZFZZbnBsaG5Hb2hGMVdoeTVQYVZpQ3NUUnFsWTlyZlU2a2h5LXV3ODlib3ZSZGl1czI5ZHNXV3lKTGxmUGVB?oc=5",
-      "published": "2026-12-17T05:07:31.000Z"
+      "title": "Public safety round-up",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZW5uV2JBOUFqWTJMUk5RRDJ4WW1CM2tfZWI2UEs2QTR6cWV0QlJjMjFNZGphYlRqY2FPRGJNRGZlVnZDemwybFNlNi1OU3V0eFkxYVRXSlFpVWNQSERfUUpCdzA0R1Q4TnlCQm5NVm9CMzgtSlFKam9oQlFSeUhCMzVQN0dDMXBq?oc=5",
+      "published": "2026-12-18T22:33:06.000Z"
     },
     {
-      "source": "The Guardian",
-      "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027?",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU1RVWWotNFQ2a3pOS1AtaGpWaXNwZW1fd016bVlvNUZabFc0dlhlTFAwVTU0Mzh0U0FaQVE2Z0NtcVFPNzdYcFl3dTBQQ2E0VHVaY29zSlU5UjJlNUJReVRyb0JpT3BKWndLSVVwcnRaQ053cm9oNlQ3WnY1Q1kyQl9sWnlpVzFLeFNzbG9fOVNEMW1IVFd0XzFTN21UQlRvLTY1ZVh5MGthTXVXYW94NnRQaUFwUFN2YXV3V09oTXJrN0N3SXc?oc=5",
-      "published": "2026-12-17T03:28:00.000Z"
-    },
-    {
-      "source": "The Northern Daily Leader",
+      "source": "The Inverell Times",
       "title": "Hearing begins for police officer accused of assault and intimidation",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1VGcEtWbEdTQ2t5N2hIN21XQjZITzhUUUZOWnhKbmk0bi1GdzdsdjFlQ2FVYmZrR19mS1ZmakZ2Yjc2aEVwZFRiWHlnVDZib3R1RXRaYTNaa01adXFUM2VNVHlobXJoSDJlTFFsRVRpVHpROVZ3M3BNN0RLdjI0R0hCZmlFVUJNbWdsY1dweW1uUTZXVmRvUk1veVI2Z3U0UHRBQmR2VHh4Y1dYb2ZWNnJXRDc?oc=5",
-      "published": "2026-12-18T18:40:38.000Z"
-    },
-    {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR3pmS3hvWEF1czdvUEw5b1NNa1BxQkU5Q0Vuc2p5R3pDQjB6NkZialRtbE56X1lVTjB3SzBfWlZmVzlONGQtT3dkcUJOSEdpUjI2R0RUM3J3cUwxR3NISTV4THdDX19veF9aaFlLck9uSXVsUWtBMXdMeElvaGkyQ1FZNllBNm9sRzJTaXF6Uk5kbzRQSmdHRS1BNDR5RzdEOXoyY3NMNE15Z3JoWmhFcTc1cFBWUTVVeHZPdUVZcVFuYnN0cGp5VTFkMUhTZWN5dGdZZFg4LTRhd0NqbUdmc2VhdEF0Q3Q0WU1hbg?oc=5",
-      "published": "2026-12-18T15:08:54.000Z"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbTBpUlFBYTFmNXFUWEVPOHR6cVZQSVdKanBHU2FfLXd3V2hOd1JXMGJ1Tm1qYTE1elB2cVVIbkppNVU4MENqcjRGZ01JV1pmRUVaTUdhN0lKQzNqckR2dmhWeElXN3BqR1N3T3FxU0V5U1hkV0FNYzlWbjZfN0h0NExYdk8weWE0a3hsVzJ5a1JaLWpyaDZRdm1SbUQtYUo2MV9YRUZWY2YzdkhW?oc=5",
+      "published": "2026-12-18T18:32:03.000Z"
     },
     {
       "source": "NSW Police",
@@ -81,7 +81,7 @@
     {
       "source": "NSW Police",
       "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMDlINV9xOWdWTEtnNmJkSE1OeXAzSVYxcjdnOGp1M2I2U2ZpeWk1RVJiM1BKUFNKaGRseE9scFJzNGJyaFp6M2g0RXh6T3ZvNFh0YUhBWGViSXlNSjI4N1ZlVnllQm9IUnV4dzJHMkwxUFdybXJVc3BWazBMR0YtWWNJSUsxM0ZIQXcySDV4b3pkSjZBQXBDZ1ZZbFlTWGZMSjVVQU13MURRbE5XZTNrM0VJVjhCNmJ0dVhJaWxWajR2ZjgzT1lQeVRDT1hUX1JRZ0lSMk5lZE9MTVN6YnFrMmxPWFhmQ3RkcVJrcw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUktLaU9BTUtOc3JGSy1EeDg3MnVBam9MZkFwQjRYMEtNVmJQYW1jRUpkSktiUU12blhWV3pIQjVobG5mR0dLUGpXZHlzRVpUWDdpdW5XV2V5RkpvZUlWRHE3Z2xUNnpONE9xcTFnSDBrU2cwRkxLNGNoZzRCMW5QSElObldoVjJMSG8zZTFUdERwbkdZaTJsRXZRM3RFV0k1cFpGV3dnLVBQZWkwdFNQN2ppVTdGQWpQN2hMN1VLeDFIOHp5WC02YlFxZF9nX1NxYTA3V29UQlJpQ3VMNUJIM2VGMFRSY0N3Y3dsd0gyaDVDMVluMWV3?oc=5",
       "published": "2026-12-18T12:53:51.000Z"
     }
   ],
@@ -127,6 +127,13 @@
       "title": "Can you make the Grinch grin this Christmas in this Eastbourne shopping centre",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSlJad281czZnNVRqNG1OanRsdzJObXFaX2ZfajNnd0Q3Z3ZFMmx5akVDOVFYNGRfMnJGZEw1NGJTVHAtb1otMkhNVk01NGl6VU82TXBFXzNWdnlPdmZ5bTR1dXVYQUdGM2VmY2tVYjBRUHJZOWlvcXYtX0owa3h5N1FnaHB1RzdyZVNZdmd6LUlpX01yWnVJZVdWcXp3M0F3dFBaWUE1Vzhza1dTdC05QUllZ0J0YXY5Q2N5d2lYajFHU1BhRWc?oc=5",
       "published": "2026-12-18T15:09:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "freeyork",
+      "title": "Architects Holiday Hand-Builds East Sussex Forest Cabin Around Cold Plunges and Hot Soaks",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52WVVKRXBGaXVfcnJnU0ZDcDFSTktGNF9UVXdkX2ZFT1E3UVdEQ2VZR1lBV3NLbEVWUFJRbEgxZU8tZzc0NDRqeElDNG1GbkNLdGFNRU5FTUhjTWpyZUpoRmZwV3pKeE9DOTZJ?oc=5",
+      "published": "2026-12-18T23:08:34.000Z"
     },
     {
       "area": "East Sussex",
