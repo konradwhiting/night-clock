@@ -1,22 +1,34 @@
 {
   "syd": [
     {
+      "source": "Manly Observer",
+      "title": "Casa Delmar residents start to move in",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4QzFxNlloS1N2cjlxUnpoc3dhTE13eTJFbUpFYlE1VU42V01BVEJGYWh5ZkxPX1pIN1J4MjZFOWV6VW11MGRhT1JEX1NoY29oVHhkTVJmVTVza0l3X0J4R3NqNVc4YlpfVzNVUmEtRWZ3aHVxdEVj?oc=5",
+      "published": "2026-12-19T03:12:31.000Z"
+    },
+    {
+      "source": "Northern Beaches Advocate",
+      "title": "Public safety round-up",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZW5uV2JBOUFqWTJMUk5RRDJ4WW1CM2tfZWI2UEs2QTR6cWV0QlJjMjFNZGphYlRqY2FPRGJNRGZlVnZDemwybFNlNi1OU3V0eFkxYVRXSlFpVWNQSERfUUpCdzA0R1Q4TnlCQm5NVm9CMzgtSlFKam9oQlFSeUhCMzVQN0dDMXBq?oc=5",
+      "published": "2026-12-18T22:33:06.000Z"
+    },
+    {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xU1lUZ0dMdGd6cWhLZVZVZ21YeS1WN0VMY3VtNWlJZGFhX0lCdVVJNjExVTNTTEh5Q25iVkFOc3FmaXNPelhvemp2MkF6dl9HVDZ2VGNKWUdPMlV0eHlYOFBR?oc=5",
+      "published": "2026-12-18T22:03:54.000Z"
+    },
+    {
       "source": "St George & Sutherland Shire Leader",
       "title": "'It will make life safer': Inside the $30m bridge finally rising over Forest Road",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMk9ieFZwa3Z3QzZaenZsYzVDdmp0YkhaVWhiLXJNTFRTdkF2ckJSNG9idEJjd1V6bzBTYlZfVHBzV29zUVJHN0xRWnJIdVU0LVUwYzhCTVF3WGg4V2JVelh4WjV4RlZ1WlY2eG1WOU1nYUtFQkV4WmRwRlFGM1JsR05ZN1dVRENyTlNkQzBEekRIa1JRZ2hWU25yckJXalV2?oc=5",
-      "published": "2026-12-18T20:42:52.000Z"
+      "published": "2026-12-18T20:34:47.000Z"
     },
     {
       "source": "Newcastle Herald",
       "title": "Here's why valiant police officers deserved credit for their Bondi heroism",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjRJaVh6d0M2OUNpQUZteG9Td2tEZ1B6VzM2ZFBaU28zY3FsYVpXbEtLUDFJWFFjbm9xcHdTR19nemJEOURJRmEzNG1Fb3hobjg5U2xGcVM2V1BfOEhOYXcxcGpUckpENFRVSnBjdkNrblZNTWttNXdJUFFjdnJsZHNQWGFvSTVzRmoxQkV0V0RaazdJanZpVmZvS1A4cjZZalpJOXppNno?oc=5",
       "published": "2026-12-18T17:02:34.000Z"
-    },
-    {
-      "source": "Manly Observer",
-      "title": "Seaforth bank manager charged over alleged $8.8 million loan fraud",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbVJzbmFubXlKTTdYZkl4NW1rZ29KWFRrRno5YlRDRmRMSWZjYkt3SU5SR19YNzVVUm1tX0xzeXZad1pHSjdXOURad2pzejJqWXZLYmpWX2d1Q2Y1d1RJUF9pRTlMaFNFNkhoZ3QtMWlZS1ltdlNIRENaa1ZfbUFYd0pIQUFCNGI5ZHhrTWlvSC1qUVFSdzlYb2ZTaw?oc=5",
-      "published": "2026-12-18T10:23:05.000Z"
     },
     {
       "source": "Northern Beaches Advocate",
@@ -26,7 +38,7 @@
     },
     {
       "source": "St George & Sutherland Shire Leader",
-      "title": "'Don't take our homes': elderly Kogarah residents' plea over plan to turn their properties into a park",
+      "title": "'Don't take our homes': Elderly Kogarah residents' plea over plan to turn their properties into a park",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2ZzYWtILTZoOFprWWpmTHE0VGFyMmFsdUhaSUszLUs1Y3pXZTdsTVAwMDdyTGMtU2VUSEtkV2syMmJkT0VEYm9ud1RSLTFjUjVwSnpYWUprOGwzN2dmZ1Z0dExtQ3BUbExKY0o2Q0toM25RUEtZUnJNS2ttMWlEa2NRdWlmbXVXNFBYajZFWF9vaTkzRGtsMVVpLVZVbzRfVXc?oc=5",
       "published": "2026-12-18T07:11:11.000Z"
     },
@@ -35,18 +47,6 @@
       "title": "Western Sydney Airport to the Blue Mountains: Fly-drive tips for holidays",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzhpYzY5US1HR3pKYm0xX1NmN1VqSmlwMm5HN2R3TWstQUhZUTVIWVN4SFdlUFNpRG5nMWY4M2pDQkRqaERGbjRRYmV0X25jWjlFUlBkSm1aZ2hzNmVaTXRxbkF1QXpFdDdxV2VxeGMyTmN6VU0tZnNMdk9pR0oxc190MmQ2RXNJN2tVYjV2VkFLQjZ0SHdnbEtHVzNYVmRSWGE2MUNiSmVkdE5tbHczbVFBWQ?oc=5",
       "published": "2026-12-18T06:24:15.000Z"
-    },
-    {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xU1lUZ0dMdGd6cWhLZVZVZ21YeS1WN0VMY3VtNWlJZGFhX0lCdVVJNjExVTNTTEh5Q25iVkFOc3FmaXNPelhvemp2MkF6dl9HVDZ2VGNKWUdPMlV0eHlYOFBR?oc=5",
-      "published": "2026-12-18T06:03:53.000Z"
-    },
-    {
-      "source": "Bay Post-Moruya Examiner",
-      "title": "Axl Rose defended over heated exchange with Sydney fan",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNck1vbXR1clF2YXhoUEdYUV9HZnRrZXNzai10VWJObGYtcGJNaVc5S0FLWHhPWUFYZGdydW5hR3VIN2RrdXBBcTRCc25sWEZ5QXFDMWZWbXlaeWpueHlLOTUzVXFNUVgxTlRIWVJfOEdLbmdLaGkteTMwS0VLVWdwb1MzZG01bjd5Y2MyTktnSDgyQ0ZJeEZGcGtXckROVFQ2bnVtR2Fycw?oc=5",
-      "published": "2026-12-18T01:34:45.000Z"
     },
     {
       "source": "Illawarra Mercury",
@@ -61,28 +61,28 @@
       "published": "2026-12-18T00:02:54.000Z"
     },
     {
-      "source": "Northern Beaches Advocate",
-      "title": "Public safety round-up",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZW5uV2JBOUFqWTJMUk5RRDJ4WW1CM2tfZWI2UEs2QTR6cWV0QlJjMjFNZGphYlRqY2FPRGJNRGZlVnZDemwybFNlNi1OU3V0eFkxYVRXSlFpVWNQSERfUUpCdzA0R1Q4TnlCQm5NVm9CMzgtSlFKam9oQlFSeUhCMzVQN0dDMXBq?oc=5",
-      "published": "2026-12-18T22:33:06.000Z"
+      "source": "Newcastle Herald",
+      "title": "Driver arrested after passenger dies in car crash on major Hunter Region road",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ1lBazBiYlB3ZXdCZ2FYcG5tcDZUNTJ3TG1UMHY2aXFCaWFDc0tyWVVjYWhFU2ZrdTlQaE1VZkg3ZGJfLV9Kc2JTLXJmSHRteEJ3bFRaa1NMbEltQUFGM2FLNlpoQXhWb29XSWRuUUhuLURCZjd3Z3hYTl9QRWZ3QjNEcnlRX3dycXViTTJWZE5hcVpGMGN3N3pnWENtZE5iSDNQbnlWY0ZyRkU?oc=5",
+      "published": "2026-12-19T03:37:58.000Z"
     },
     {
-      "source": "The Inverell Times",
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMFJkcHJMa3pSYjgxNW1JRU5ZR1ZvX2lWVFVlRUdreGM2aDNyaFJXdHltNTNiMHc3alNLZWU5OU1LejJqR1FWS2l3WS1PQXhCc3BQZ1o3QjJqNWp1aDFKcmFxTlJEaVVCMFlSQ1c1dHNscThjQV92Q0FQR2JlcER6Z1FVcEdyY2FEdkMtS0xOUVg0R2tVaUJJbDdhcHVQbEJaUHZWYTBkR1ZpbmczMzc5YTRjVkk5Sjhxc29FQkhtMHNpLUphU1hRS21Jbnh5aDZqdF8xUTlZbVd2dFBvWDJKandxSXhzWFhDaDlnMg?oc=5",
+      "published": "2026-12-19T01:33:54.000Z"
+    },
+    {
+      "source": "The Maitland Mercury",
+      "title": "Highway rollover claims young life as police investigate cause",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFY3UlY0bUo0dFdnR3VjMEZyMnVfdHFnQWhjakJJaE9QVGg0dEFCZUZqU3h1d1RibGRUWUs0YWt0Q0ZTU2k5OTVUcENBRmZfN04zOEU5UkIzLUdmYzF0UkV6RndOVEZ6M290NTQ1OVRibHUyZzhJNzd0YzBwc2VZd2JaX1JPRVlyWGZrUjdOWkpGQ3gwSjlSb0NlcUVvXzdTcXhlVlJwOXg?oc=5",
+      "published": "2026-12-18T21:21:52.000Z"
+    },
+    {
+      "source": "Glen Innes Examiner",
       "title": "Hearing begins for police officer accused of assault and intimidation",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbTBpUlFBYTFmNXFUWEVPOHR6cVZQSVdKanBHU2FfLXd3V2hOd1JXMGJ1Tm1qYTE1elB2cVVIbkppNVU4MENqcjRGZ01JV1pmRUVaTUdhN0lKQzNqckR2dmhWeElXN3BqR1N3T3FxU0V5U1hkV0FNYzlWbjZfN0h0NExYdk8weWE0a3hsVzJ5a1JaLWpyaDZRdm1SbUQtYUo2MV9YRUZWY2YzdkhW?oc=5",
-      "published": "2026-12-18T18:32:03.000Z"
-    },
-    {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QdDNrSEFiRzhqdXBjVVpFRC12OC16eEYzRXpUc3hkcU0za1lNc1lJcWtKdGkxWXpZN3BONzQ5dGVIdDdqRUZMbFA4WHJGWm5IZlNtZzVLVk41Rjh3UXkweXBn?oc=5",
-      "published": "2026-12-18T13:23:51.000Z"
-    },
-    {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUktLaU9BTUtOc3JGSy1EeDg3MnVBam9MZkFwQjRYMEtNVmJQYW1jRUpkSktiUU12blhWV3pIQjVobG5mR0dLUGpXZHlzRVpUWDdpdW5XV2V5RkpvZUlWRHE3Z2xUNnpONE9xcTFnSDBrU2cwRkxLNGNoZzRCMW5QSElObldoVjJMSG8zZTFUdERwbkdZaTJsRXZRM3RFV0k1cFpGV3dnLVBQZWkwdFNQN2ppVTdGQWpQN2hMN1VLeDFIOHp5WC02YlFxZF9nX1NxYTA3V29UQlJpQ3VMNUJIM2VGMFRSY0N3Y3dsd0gyaDVDMVluMWV3?oc=5",
-      "published": "2026-12-18T12:53:51.000Z"
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbExscnV5eHh6YnVsOUwxeG5ucDBuc2tNQTBuOUtGV0d0SDY1cUV0S1VhNWVqdkUyZmNSbUpkendyUlBtZWVjX0NWVG8yRUU5N240YzZ6T2ZsdHRMWGdSN0ZVd2d5WmhFaXpfdW1nS0dKWEdWQTczbTc0MDNueUJiYjhMT1VfV05RYWw3b3dNcHpWZ2QwVzZuODNWZlVkdUFLaVNQY3ZrUkRyYWlJSkJyY01B?oc=5",
+      "published": "2026-12-18T18:34:18.000Z"
     }
   ],
   "uk": [
@@ -137,6 +137,13 @@
     },
     {
       "area": "East Sussex",
+      "source": "Rayo",
+      "title": "Retail crime crackdown sees arrests and charges across Sussex | News - Hits Radio (Sussex)",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd3RCdWNta1RXbDhnVzhkVDlWU3VPUXIydTV6dzlvUlFZRTNlYkxmYXFIa2kwWU5KYU9lRHUzQkFFX010a040OWNGSUsyaUxjSThtWWtQcmUxWVVRQkNJUXpaakE4QVJ1dHk5cUl5LVhkOG9SY2ZubWxOakwzOG9zbDlmcWtFZ00wS05tT0xwTXlaVVhQRTdORGlaYmlTdw?oc=5",
+      "published": "2026-12-18T18:49:56.000Z"
+    },
+    {
+      "area": "East Sussex",
       "source": "Sussex.News - Sussex.News",
       "title": "Lewes Boxing Day hunt parade cancelled for 2026 amid safety concerns",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OVURkV1NPQ0xRRWpoTGxGRGlDakJPRjF6WUh4aHJCZV9TcXBSaDVNZkdVaUZhVWxUVm1wdGlKMTZIQ2FMWDFNeW9RcWlWUzIzVzE1S3RTUWdfQ01YS244MFFoUEItWHlVNzhMcEwxbWQ5UEZ4dFE?oc=5",
@@ -155,13 +162,6 @@
       "title": "Uckfield Mayor calls for continued strong relationship between town and East Grinstead during carol service",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdndyOUQzVVIybFRtSlFrVlUzSzViMFZoZnFmcjZWNHVScGtyT0dWSkE5MGNUVXNlY0w4UnVWeHhCZWNFUldpQVNFbmlUT2FPU3VIU0pOZmVaSjUtX0U2Y3lnUWw2LWNsdWtkYXZoNElVUTFMRWZycWJTcXZfTi1wY2Y5NHZLZmJaSDhIRUYtSk1Hdm5YRDNyZ0FWdm5zcXVhOFRGaG4tWm9qWkF2cTF3VmkyX1NCZlZ0ODViSW9VRlhaQmY4cVp2OTZCaDk1eWQ1RXBORU9JVWFtcDJiaXN6VGRJN05nNGJobExBQ29B?oc=5",
       "published": "2026-12-18T17:07:00.000Z"
-    },
-    {
-      "area": "East Sussex",
-      "source": "SussexWorld",
-      "title": "East Sussex road to reopen after vehicle crashed into building",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDNxOE5lS29ic05Db1lWQ05oTEM1Qm5JekFCTThpVTFTNVdGNzUwQ1pFR0pJY1pPSExEY3RzSFFPckQ3Q1Y1UXNYZVFKNDdJQkd4SnlpSUFzM3dpenlYVEFKZ2VGOEZncnZZUktURUdYeWh5SGJvUi1oSnp0RUVYQ0pXekFhZnhSNWlJOFNBeHBFLXVwcFV3RHFieTNWVGVpWlZ3d1N2bUFsVXBrXzdPMVRVWGtUNklHMllGZHpRUHppVEp5?oc=5",
-      "published": "2026-12-18T16:14:00.000Z"
     },
     {
       "source": "BBC News Sussex",
