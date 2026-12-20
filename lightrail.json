@@ -1,8 +1,12 @@
 {
   "line": "L1",
   "name": "Dulwich Hill",
-  "state": "error",
-  "text": "Status unavailable",
-  "detail": "Feed problem: HTTP 403",
-  "updated": "2026-12-20T02:20:27.888Z"
+  "state": "ontime",
+  "text": "Running normally",
+  "detail": "37 trams tracked",
+  "trips": 37,
+  "worstMin": 1,
+  "cancelled": 0,
+  "feedTime": "2026-12-20T02:30:35.000Z",
+  "updated": "2026-12-20T02:30:49.309Z"
 }
