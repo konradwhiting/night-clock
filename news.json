@@ -1,6 +1,36 @@
 {
   "syd": [
     {
+      "source": "St George & Sutherland Shire Leader",
+      "title": "24-storey tower proposed to replace old shops next to Miranda train station",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSm9Sejk2U0ZZSGkydmpwdlZKUjk4TFpZNGZUQzBRWWM1a3hhbGhrSjFrX3E3LURNWDgzcnU0UmZ0dTVfQXJ5Wm55NlFoaWd5dV9Nem9POVRYdkd5WW5sRkFyWFhpSG1RN2E2WmNFcktpT01wcnR3dlEyT2xGZ3R0NXQwNlJfNVh4WXd2TjdIVk10YTFUSW85azFsUnh1b2JmN2dFZw?oc=5",
+      "published": "2026-12-22T05:05:54.000Z"
+    },
+    {
+      "source": "Honi Soit",
+      "title": "‘Impoverished experience’: USyd staff strike on Info Day",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GTHhya21CUFpQS0pXcE1DcDlhUkwxV0R4Rm10ZG1laWgwWlFNRk00RXp1cExEd0RfT01UVGZFNHRQSzFOLXZ0R3lfdW9POHdrY0VUcGpxYTEyN3ZWb01LLXBZZ0RmZllNQnZKeS1n?oc=5",
+      "published": "2026-12-22T04:06:30.000Z"
+    },
+    {
+      "source": "The Guardian",
+      "title": "Sydney mother charged with murder of her one-year-old son allegedly waited 11 hours to take him to hospital",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONHVDb1FjRDRpTWdMTndfVFlHSVhUTlRIY0VlUWhQWXpfRFptVUlqSjFMTkNLWENGbXNaU2N4WGdidG9nR1l2alB4VEw1UFd5UVU4Tm1GT0Y3VEZUYkRPM1d6dzNxQTVqZXFhQ2RkUGxaYmthWWhmelBWbjBQZjJwZmdjOEJqQXYzdTJCVXhlaTBabG02MHM4aXZsMHFTdzFQV05kNWVWWUxlLTRrdnZvZS0yaHZ6NGI2MkE?oc=5",
+      "published": "2026-12-22T03:44:00.000Z"
+    },
+    {
+      "source": "BroadwayWorld",
+      "title": "Final Weeks To Vote For The 2026 BroadwayWorld Australia - Sydney Awards: WEST SIDE STORY Leads Best Musical",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORFg0NVN3ZHBGV2ZhUEtNQUxGZnpObURJRDRCUFlZTWZmYUlVd2twSFQyVjRSRzA4bElGVDlQRE1QSlplcF8wT3ctZ2hPZWdjeUNzNERUcVhNel96U3g2NE13dzRCZFFJNlp0X1FSUEJwWHFFd2JLRVkwMVM2UW9xdEViYjRFcTFhWFc1ajFRdVI0Y045dlJaMEpLSXBZai02R3M3dE0wVjNSVUx5YlFFNVhCMmo2amZPb1VzQ3U1eTZ6X3FqaXdkTE5sZ01LbjE0OWt3VUozaWNmVlFqSl8xdUF4Z1J4d1VtdmhjOEJsX0U?oc=5",
+      "published": "2026-12-21T17:20:53.000Z"
+    },
+    {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMmljM3JHWWFaS2I0RWlnWXdOeTY4MjFNdjVvSzM3UEliTTFHcXJrSUc2U2xCMEtzQmRuWllKcnQyY2RjaVZCQWt4ZklhYWNEQ01yYlk3M21yWS14LThxOE5TQnNIOVJrRWlvMzBIbFVzUWI1bGdnQ1JUMG5oUWljelFmeGxHMXFtWkJ6enlNbWNqOXlENWJXdkNUOW9saE1qUC1zTk1HcHZhcGMtcGVHZGc3WWYzNW1VeWtXb3dWYXZvSTNwQVV4cy1zTzZKYk5mWFVzejNyc1AwVU5Iak9EMFVfV0txZlRLcGxkMg?oc=5",
+      "published": "2026-12-21T12:49:37.000Z"
+    },
+    {
       "source": "Manly Observer",
       "title": "Confessions of a chippy chaser: Sam Cotton",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xaGhxWlByaVhRVGlSNGZkVjl2UWVIcXNjeDFxUm1HelRPMGp4N0lxNXdJbjB1YlpDQlh3N1d4ZTBDTWwzV2sxeWlTbXBKUWVrX2FFVS04clloVE1EV1Bqck9UT1lkR21vNGcyU2FsaVMwQzZCWm1uWHNhUQ?oc=5",
@@ -19,73 +49,71 @@
       "published": "2026-12-21T03:46:45.000Z"
     },
     {
-      "source": "2GB",
-      "title": "Beetaloo Energy: A biblical scale gas basin – production imminent",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1dHQnI1X1VEX0ZVRXhhRGc1YjJZX0hhb21HRmFPTHZkQzkxWGZOV3lFb1NpSmJIa1RoSDZBY25pMTBTcXFfLUFsUXpKNVdXU0FRSmdCSDBZMlJNNm5Gd1ZSaXB5cDBQQ0VySEVyVjQtY3VxOVNnaUxxM2lwOWk4ZVNvelAzVU1NZ0tr?oc=5",
-      "published": "2026-12-21T02:31:45.000Z"
-    },
-    {
-      "source": "The Mercury",
-      "title": "Foil-mula 1: Inside radical transformation of a Sydney to Hobart legend",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxON0I1bm9pTnhOb2RSRVZfTG54OHpYWVgwTzNkSUlBNkwyNHhxS296SnNvMVFybThjTEpNMkktd0l6eHFYeVZzWkR6ZFhpUXlMSXNVbFBlbUI2Z0FJOXNIbnRBS0VOYVhVT3YzSFJHakhaWWhER2ZtT0t1S3FzclNGSUU4ZU8zQ3NsSG9iQXhCbm1MeEx1TENValJtQkZNQkhUMGthUC1Xc1RtWGZiOEI5Sk5oZmdyQUtIaU91WXdBYWJMMDNMc1ZtNHUwa0JYYzVBdkhZR2cybDNUNzljNmV2dDloUGhaN2RZR3p0ck96X0JzS1FWTzgxeExnTFJiNHFpcXc?oc=5",
-      "published": "2026-12-21T02:02:27.000Z"
-    },
-    {
-      "source": "Sydney Criminal Lawyers",
-      "title": "Sydney Criminal Lawyers® Weekly Rundown – Articles from 14 to 20 December 2026",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaDVfQzdOWVAzVHQ1ZUZUbUU0WlNKUXRsUzVtRU5wLXpRa2JCOFZRNTh0R1ZDSHJQMEVoWklDUUNKT19iYjVha25YekVfZHFkX0M4RHAwQ2VhenpUUldVNzVEXzlsOXRzM2c3TUEzenVUMFk3TXc4eEE2MG9kbmdZbnM2a2hqV2FfNW5oMmdqUXlYeUhsZWhBN0h3b2lnMlhUU0tjd1U1R1Zxa1o4UnA5XzZrUVdDOWVYekYtS3JmQQ?oc=5",
-      "published": "2026-12-20T23:48:31.000Z"
-    },
-    {
-      "source": "The Shout",
-      "title": "The MiTCH is making every month Ausmusic Month",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOS1iREwtLTl1SlhpRnZ6eXI0ZS1IYWQ3a0RjN3FUM0kxbklralREWGsxSkxsMlZkXzVnRC1pLW5tMHJkOXp0dUpLTmhvWkFhSF9Gb1RQRjRYT1ZUQzEtVHFncll0dDlpV043WmFVTXdCa25zR0c4UDhaR0xHNW9LNERrR2FaN1VMUmtEVFdxZzRydkNQdHc?oc=5",
-      "published": "2026-12-20T23:19:24.000Z"
-    },
-    {
       "source": "Northern Beaches Advocate",
       "title": "Arrest after pub brawl at Manly",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOci1LU1hnd0xBMVE4MzRyVmczakJPUVdfLTRVQUp6U0M2TXJMYmR4d0N5dTFiMWxiZVBsZG1WNUdJWnRDNlFSVGRTZU90SGUwSEFndlYwSHhaTlNWckp2dGU3c3J5Z2swRV9wWXVOZ19rcnY3eEI3LVJ1TU1yTTdVaG1pSnM0R0VySkR4MXZucw?oc=5",
       "published": "2026-12-20T11:58:22.000Z"
     },
     {
-      "source": "Sydney Criminal Lawyers",
-      "title": "Laws Introduced to Reposition ACIC as a Domestic Intelligence Agency",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVJGaEJjNVVaT1d3NWxNeHk3OGkwVWNNd0VScWZyNWwybW9EaVFIZGhEMXU3Y1YwTXE1Y0g5QWVkU0FRMVBTZnM0MU1RenhOMGppNHExRnJhcGlCaV9xTTdiYmNqV19FN2NpaG8zU29lbVRld2xxeVRrMURuWTFJQVdfQzFFa3Z2V2k4ZHJzYVl1eWF2d3JLVm5CejBWN1BsTnBqZTZfc29kLVpDSU5nTTFLaUdNQQ?oc=5",
-      "published": "2026-12-20T03:11:54.000Z"
+      "source": "NSW Government",
+      "title": "$50 million funding package to support New Lambton residents",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXNEbGdRcjB6TDgtZXRaSWF0dnhGMkQ0TkFkU0RlX0VQQzZCNEk4VmRXdTZiYVFzNTk5MHk4VDJXOGVpelJKaGJkYmxUZzkwcDA3S2hYTTNlaHNSaEkwMG1POTN1UnFNR2NiSFd4aFhWb2w4WjU3a3cwaDlydWU4NDlpOXBLZlYwUUs3RW1BdnVoVUkzN1V4TTl4Uk1VUjRzQXY2QW5n?oc=5",
+      "published": "2026-12-22T07:04:04.000Z"
     },
     {
-      "source": "Cessnock Advertiser",
-      "title": "Spy funding boosted as Bondi findings raise questions",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNEZHR1VrYkJrel9HczFENTFrbGsyNGZOQ1dLVmdkclhXdFBWSG50UTRjZnZJR0R1UEE0VmJxeUloOTJHd082YXlvSjl1LVlQN2V4TUZrejBVU2RhZVUxOERESUpPclBRWmRqZ3Z6NVg5bVo4R1BFc1NyTEktelZYTTl5SmxvT2d1eTVWU2JZbmdfNjVhTEFHWHEzM0w2Vm5JdlVtMGdRazhEdw?oc=5",
-      "published": "2026-12-20T00:08:48.000Z"
+      "source": "NSW Government",
+      "title": "Investing in solutions to make life easier for unpaid carers",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbUM2LTdvd0ZvMUVQVzUtRVBlQmJhYlFvN0phTERzb08wUWU5R3piV2NlSUl3eWxyVXZkV2JlSzBfZHJVcHlFSS1TYml4ZlFGbi1wd3VUcmdQdTlST0U5S3ZDa3NJWkJiRzVPYnM5Qk56Q2RiT0t3TDdMakhOdmM0Nk5fd0pYb3d1bUlPd1hITkZ5anRZdEQxZDFtR1NjUEgxLTRB?oc=5",
+      "published": "2026-12-22T07:04:04.000Z"
     },
     {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ3VnbXE1bE5mMjdtc2RqU251Q05Qbi1kNE1mdG84ZUUzUGIzMGFLSnRQcE44WGdBY2Jlb3JpQTF4eHotWHNHUUQtY056Z3JpcWFiY09Zdkl3Uk5iUlVHS3NWQlVHblFJNlZQcENITmFsWHZWMEcwUEdKWXg3blRibzBvZzR4Sm1tQlVRRmllVVUtVEpfU1BTTk1vMi1fa1Q1UjRHT2RSd295RG5mSVFEckdSTVFycGpBclBJazBXRXNOY3BYbDZvZXVjTTdHN1hXNEQ1Q0NsTmtUZXozaWFnaDU2QVNFR1JPUDNZeg?oc=5",
-      "published": "2026-12-21T17:44:46.000Z"
+      "source": "NSW Government",
+      "title": "More than 1,200 homes declared State Significant",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTc4YnEyNGFXYXM5bVpWbENPUmQzYk5RWHlmTkNBaTAySWhpQW1abFFQcHFUZkhMR2RGREVDN3dEQWRZY3FUak50Z1Mwa1FtdHU1bU5MeW41TnowaDNXalJZZXIyMDdMVGFLTV9aNUd1bHRSYjBFRVJkMFVlMUtZZllHSVNoR1l6cVVWeUlCWjRXbUlJdGc?oc=5",
+      "published": "2026-12-22T07:04:04.000Z"
     },
     {
-      "source": "The Nightly",
-      "title": "The breakdown that allowed Bondi shooter to get gun licence",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjZVR0lIYkpUVWdyRGhYbDZfTjU5WnNyeHJjSzJvRlRiY3ZUUkY4bE84X3piendzeGpqTTdncUgybEpYcmdKMzAycjc1eV8xWW11Xy1lNjdKYUVfclgwbXB2bkxwWUlaeFVMOWtRbkE3Q1BOeHVWOU83RjIxUHEwRmw1VkRpeDJFUTRIVVN3WThHRVdPUlFOSmpVZXBzTWNucURpTHpoNEZzSmRiRV9tRDZVbDE4RTdIc2Q2SkxpVV81Wmd3Q0E?oc=5",
-      "published": "2026-12-21T15:25:49.000Z"
+      "source": "Illawarra Mercury",
+      "title": "Call to cull corporate appointments to UOW council knocked back",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmFMYm9lWlR3Ym1SYWhIVzM1WEhQYXJtUFNiVWpaLVUxd1Z6V1FBdkNpMGhTa2MxUlJPeC15c3NNY21qRnZ6bkVfZEllb3Qwem43WHNMYjBEMktxOTNpX3NJcDRIb1lnbnJPTXpyNlMzczRNNWhKRUFqSDYxdTZ3V0ZQNVlmWGpHZzFGdTBQaTlTWm1wZHUwUVo2Q0VnNS1TZ1VPU0dhYlRyZHNPY2s5ZExubTc?oc=5",
+      "published": "2026-12-22T04:31:00.000Z"
     },
     {
       "source": "1News",
       "title": "'No answers' about Aus toddler William Tyrrell after 12 years",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNck84ZzJ4WkNqMGxZZGhhTDRqVUpaSmp4Sm9yV0JnbGtuTDItTDBIU0o3Z1FfTy1UNW15WkJMSlF3b0V6Um1uWk9hOWN1QWVPWVdJd3Q0b2FMaTlzUjl3cmpZd2pvZkw2R3UzV09rZ3lLWWFyWFRhdmk5eC0wazZrZ0hRRUZfeVdJZEd3VmtrQ1o2Yl90eWdscnZRaw?oc=5",
-      "published": "2026-12-21T13:43:08.000Z"
-    },
-    {
-      "source": "The Guardian",
-      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzdYcUE3S0hJbTF0LU16RDlfU3RkU3d1UGZFejZYYVFIc3lYbjgtWXpmbDlEdzZSbTdQbkxZWTVja1U5b081VnJFS2pRV3k0dWpsZXhvM2VCOFhDU3NOUUNNd2YySlJkMC1CSkQ1c08xejV1eXNaazJJczBKNVppSUg0czZEN2cyd2xvNGFpUmJNTFJTem5LR1NoWklGdVZSYUNWendmSXFqUQ?oc=5",
-      "published": "2026-12-21T13:03:00.000Z"
+      "published": "2026-12-22T02:15:36.000Z"
     }
   ],
   "uk": [
+    {
+      "area": "Eastbourne",
+      "source": "SussexWorld",
+      "title": "Ellie is back as Eastbourne’s Diva of the Bells",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUZtQjU4TWZZZDVTZTI3QkFlZUp5WTlNdVV3b0xIN2QzNm1jdzdfdGJ5a3ZjbVp3eGFaamZuU3RLUUhxeGNOeVd0bVdVd3BKLVZ1YzZXV0RxaFd4VGhXUUxhcFA2c0Uwb2FhdVlHNmF1YTRNRDU0QTRyZFVXWlFqTHpSVVR5YWRqS2d5N3JRclgtSTBFX09uRXF3MA?oc=5",
+      "published": "2026-12-22T07:05:00.000Z"
+    },
+    {
+      "area": "Eastbourne",
+      "source": "fish4news.co.uk",
+      "title": "Search Dog Loki Dies While Looking for a Missing Person Near Eastbourne",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oZ0RwU2M5cUtSeWpsUkZQLTVTbVRjb3c4enpsQVV6TVItN3g2TEVDMjVRQUxJbkZZLUtkbUFlUTFZQnFEdS1ROW9ZdE5sVkpXZm8wVVlHZ2l5bE9ZblZPdlpyRVNGdVE?oc=5",
+      "published": "2026-12-22T06:21:39.000Z"
+    },
+    {
+      "area": "Eastbourne",
+      "source": "SussexWorld",
+      "title": "Eastbourne's new coffee shop Trading Post opens tomorrow with free coffee all day!",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU0QwRjdUdjhQY2taWDFDMGJqcVhkeU1IdjRJdWNrbjAtcl9GWnp3WTJWVWtoSHFSV3dmX2lhZDZrcGhCelhPRU8ySUlnQmJKdmpmamVPcXZ4VnREZFNPSjk3U29qdlRWZzJMY2c1anJ1N3FpaXoyNE1QVU1rSlUzcnIxR1lIWjN4d3VILVhwUF84ZHFHN1diQ2ZPTnR0SER6bTVsSWgtTmt3RnEteml1VDFDYklMZ1VyaDN1ZjV5ZEhESE91RjhfY3BqbEtkd09OQ083TzQ2and6RE01TVE?oc=5",
+      "published": "2026-12-21T20:15:00.000Z"
+    },
+    {
+      "area": "Eastbourne",
+      "source": "SussexWorld",
+      "title": "Police issue appeal for wanted 37-year-old man with links to Eastbourne",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3JnU0o3THhQS1E3UFYxT0FIZFZzT2FWTHRsV3lmLXdZQUJCZkFGRkJ3bXptQVcxZkhQOE9tUWIyX1NlWWt1YnhaNEJlTHFFa0tTS2FZZG5NOWoxcEw2ZnhFY0FXeUU3N3BZaEdiRzRlbzkwYjczYzMxRU42ZFlPanAzb0MwTHpfNEU3VFpQbVZTdmlKM1Etb3I3Uk1vQnVqLS1MdzNETmQ3NHlrdzNsS09aVnI4UHFTYkpXVTZKZw?oc=5",
+      "published": "2026-12-21T18:49:00.000Z"
+    },
     {
       "area": "Eastbourne",
       "source": "SussexWorld",
@@ -94,77 +122,63 @@
       "published": "2026-12-21T16:54:00.000Z"
     },
     {
-      "area": "Eastbourne",
-      "source": "Rayo",
-      "title": "Search dog dies during Eastbourne rescue operation | News - Hits Radio (Sussex)",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDU4X25GZWpzel9YRzJpXzYzVVNiUmlwZWxZeEpvS00wT0Z1M2IyQTU5X08zQUNyYjllWloxY2pfaEo0aW5LNS1qSm5lUkNBS19kbFNxNm5RZm1jM0l1NGhoZ2J2VjNUWGhUMGFSYWxMZmtWVHZHMVJneF9BaGl3U3V3RWxoQ2lWOWtaQjVmdWlpTVYya0RRMg?oc=5",
-      "published": "2026-12-21T16:47:12.000Z"
-    },
-    {
-      "area": "Eastbourne",
+      "area": "East Sussex",
       "source": "SussexWorld",
-      "title": "In pictures looking back at Eastbourne Pier after the closure of the 'icon of the town'",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUHhqS2VEQldYMzBtTkRDajg3Nzk3eEo2SEVWOWIwRHFmNkZpVmxudUFHT1ZCVVdsZk9ZWGpXNXViOXJyTzdES1RqM3JxZkRnMEdvcnRsazJEbjkyanNJN3FkdnJlNXBQcHN4MEY3dFBzZjZTdTc0ZUNOblFSRExiYWFRWHY5aTZWZUNjdG5CaFJ0Ti1XZXc3YWJBN3R1SmxQQjUxbnBSM2lWRDRhYWxqSVVHLWtRbWNNam1KdTFqVm4xVkVUbzRUYzdld0VFcWI5TEpWZDRmWTNDTWE3dF82alRmSzQ?oc=5",
-      "published": "2026-12-21T16:29:00.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "SussexWorld",
-      "title": "Eastbourne Police reveal 10 people arrested over the weekend including for assault",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZHczRTJzc2pRV2xLUDJoVVpUVV9jYWlHLVhKRXZabWtDcDB4eE9NQm1XalJEUXdGVEEzd0FOcDk3Sk1Ka1RTMk14RWtxN3JMSVJjd3lhd0N4eEhwRnROMVVNNEhUWnZvYVAxLWpUczF5eUhrRGVyV2RkWEV4VmRUbDk1ZHVNZ01MSmI3WVJVZkxpUUN0cTFCTzZienVxNS15ZTNham9WNA?oc=5",
-      "published": "2026-12-21T15:24:00.000Z"
+      "title": "Political Opinion with Alison Bennett MP: Another Mid Sussex Christmas",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnU0QThDWWhlenlmeElKVTlfUWhROWJpSFhqTXNjLWhMSmJVRlhaZ0NLQkdyOGRBbTlYUlFjdHJsdzBhVVVBNS0tSGw5dTZZZTRlQTl4a3p3MlJuNW1uNF9jaFhsTlpqdUJZelhHR0dDSy0zbHRMTlRFNDNtQzJjVVNKVFFUa194WEY1Y2FmQ0duTDZ0SklseUVOYjJmRG93QUNoc1NYdWhqRzNDYUFhdGpMdS13aHN4bUp2cjBSTQ?oc=5",
+      "published": "2026-12-22T07:00:00.000Z"
     },
     {
       "area": "East Sussex",
       "source": "SussexWorld",
-      "title": "Bringing East Sussex together: Celebrating the unsung heroes of dementia support",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMmptc3JqVm93b3lBS0Q3Z2ZhdXRmdC1VWFlPdUt3dU8tWjdNd3BSSTdrV2F2d21oYUtEZWhkVDJET20tQTZMdHpyYjJvUzV4VU4xbUNsV09scnZvR05QMlh1UVBPdUU5QWppa0FMRS02MFlrYWlSUU4zMXRCWUtfY01sVkQ3NWRtWkMzZ0U1cWtMbzNIdjlnajdvMEJteEFoQmtST3l0cGJ5RHhnTC1qal9ybWFySHZZeHJUZTZmc1VETnFlU3VIU2pn?oc=5",
-      "published": "2026-12-21T16:47:00.000Z"
-    },
-    {
-      "area": "East Sussex",
-      "source": "ICB - Surrey and Sussex",
-      "title": "Spotlight Newsletter: 21 December 2026",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU0xRNDBFYU1KZG1kaFR4UDhSQ09xaWlzdHpXSTJUZjFGWm94bU95WkYxNWZCdUh6dzloTXdCNktmeENWWEtsWlFwSFhhMWx1VW5zdFV5dUlUMDNGSXpQXzctRGJVQm1la0NaNzk4ckE0TzR2cDNnUXVwRmptY1R5eUg0Y1MzNDNjcS0yRmdreUxEUWlCMW9sVXlWRHkwQ3lMUi1Z?oc=5",
-      "published": "2026-12-21T16:20:03.000Z"
+      "title": "The Mid Sussex Times of 100 years ago",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmdBb1RWQk1fTU1KS2pyaTJzMXRDWmJpeGNiWFFjcnY0aGQwaVFVcG9YSlN1VmhhRXQ5bElrN2wyME54ZndwSjhnMU5XallGV2drTUJTb25IWF80dWtwSkJQSTFYS0czZDJHM25KMmVOMWt6RmJMYTVQbE9GMVdQWUU0SW1TTEhvTzNWUEN1akdDQnpQck1Yb3FrYnRqWUMxRC04WA?oc=5",
+      "published": "2026-12-22T06:00:00.000Z"
     },
     {
       "area": "East Sussex",
       "source": "SussexWorld",
-      "title": "Drinking water restored in East Sussex town after burst water pipe",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSkhyOWIxWXNmN0M4RU9INlVscjlCSE5VNmpHRV9IRDQzN0RDb0Z3V1B6M0NTRjJRek9VTXRLTVZGODhmUS1vZ2xPMEE2WVJlWVlGTUtlLTd0UVphWEQxSlFRQkE2QUotTG1sbUJLdEVnNzVCYThpTFpfLWZZTE1IT01yTzlfVTdua2RB?oc=5",
-      "published": "2026-12-21T15:40:00.000Z"
+      "title": "Animal Magic: Pet portrait competition winner revealed",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcW9ZV1J6dEpNN0hzVkItcXdmUlIzR2VTaHBXVE1jbWlFdTRLSDlGVzRYQ3J4V1pLTUdXUFZVTTI3YzFlUVpmSkQtbnRvcm4yejdmcHN1VUtlQU5YbC04eWpOMzQzN1p3aVFCOUlkREoxWkFBd1dTeXRXTkU0RGpNZUoxYnBOWjZ5RkJwdktiMzNDSzVEZ0lIZm5uSEZaZFI0NUdBTGtnRXhGUQ?oc=5",
+      "published": "2026-12-22T06:00:00.000Z"
     },
     {
       "area": "East Sussex",
-      "source": "SussexWorld",
-      "title": "Reported flooding in East Sussex village, road now blocked",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcHVrUmZJSkl1c3dsSGRXdUFSNzZPY0l0NWJDZjBPZHBJY1pXeWw2NzE3Nzk2MjdDUExLSEFIVnIxSTAwQVlIQ1dGWDRrY29rcHdDdFdrRmVwd3JLVDFwMnFsd2UycXNYc1B5MDhjNmxkZHVvMkFoTUI2UXZRaVZ1MzNIWi1VU0FpakRCUDhYNTlXVnZDeE5HYk15MF9yYVlVS1oxejhUbGZsS1ZlX2E3N1ZrQW9SX2tKVG5xWWF3?oc=5",
-      "published": "2026-12-21T15:02:00.000Z"
+      "source": "British Guild of Beer Writers",
+      "title": "Harvey’s Heritage Ale brings generations of brewing full circle",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPemI4d0FpbFZKQ3dTRmRnU1dPbm56ZVROUjUteUJ4WkllNDNaWUMtMVVrbnBWZm1GN3lxYThwLVJhSnI4LVViOWlKdDVNel90RzYzRnROWDNxQldhVGIwVko5Q0h2ZE5GZkpiQnBDUlVQLUlHR0NnZTJhUlU2cngtLTRsd241SlFHeGIzcnBFQTEyQ3dTc08xV2FQbjY?oc=5",
+      "published": "2026-12-22T05:59:34.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "HUB-4.COM",
+      "title": "SANY Announces Crawfords Group as New Dealer in South East & Home Counties",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2tFRXJIeVA5NlVsV00xZllDcElhM3I2QVJCSUVBMEthRGpmRXJqNThiZkFZcXBDQUNyM1JHRlp3V2FMMWJEWmVyZ2NkRE54X0haYVZSN1NpXzVRV3dBV2VtbmFoSFRPamx0WnJkZ2dHRmxvcEoweEZNR0RTOVFwMGdROEpyeW9zU3dCT3ZSSDE5dVFSQWNRakpjYlZlUy1F?oc=5",
+      "published": "2026-12-22T00:02:44.000Z"
+    },
+    {
+      "source": "BBC News Sussex",
+      "title": "Team unmasking NHS fraudsters discovers crimes worth £190m",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gj1ngwpdyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T08:33:06.000Z"
+    },
+    {
+      "source": "BBC News Sussex",
+      "title": "The Snowman statue restored in Repair Shop special",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgg54212dqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T06:20:02.000Z"
+    },
+    {
+      "source": "BBC News Sussex",
+      "title": "GP practice must improve care safety, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cx244p2zr4j5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T06:20:45.000Z"
     },
     {
       "source": "BBC News Sussex",
       "title": "Wife dies after crash which also killed husband",
       "link": "https://www.bbc.co.uk/news/articles/ck5yypr9gjp2o?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-21T16:30:58.000Z"
-    },
-    {
-      "source": "BBC News Sussex",
-      "title": "Hastings Pier to undergo structural inspection",
-      "link": "https://www.bbc.co.uk/news/articles/cr866lde4w6no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T15:45:33.000Z"
-    },
-    {
-      "source": "BBC News Sussex",
-      "title": "More than a million flu vaccines given out",
-      "link": "https://www.bbc.co.uk/news/articles/cx244py416njo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T17:09:11.000Z"
-    },
-    {
-      "source": "BBC News Sussex",
-      "title": "Biggest Wetherspoon in UK set to open at holiday park",
-      "link": "https://www.bbc.co.uk/news/articles/c6d773jjpg87o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-21T13:53:31.000Z"
     }
   ]
 }
