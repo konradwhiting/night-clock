@@ -4,13 +4,13 @@
   "state": "delays",
   "text": "Cancellations",
   "detail": "2 trips cancelled: 11:33, 11:34",
-  "trips": 36,
-  "worstMin": 1,
+  "trips": 32,
+  "worstMin": 5,
   "cancelled": 2,
   "cancelledAt": [
     "11:33",
     "11:34"
   ],
-  "feedTime": "2026-12-23T00:40:21.000Z",
-  "updated": "2026-12-23T00:40:30.210Z"
+  "feedTime": "2026-12-23T01:00:35.000Z",
+  "updated": "2026-12-23T01:00:50.159Z"
 }
