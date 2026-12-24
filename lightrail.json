@@ -7,12 +7,12 @@
   "name": "Dulwich Hill",
   "state": "ontime",
   "text": "Running normally",
-  "detail": "07:30 on time",
+  "detail": "07:15, 07:29, 07:45 on time",
   "cancelled": 0,
   "trips": 14,
   "worstMin": 1,
   "scope": "yours",
   "label": "Dulwich Hill to Jubilee Park",
-  "feedTime": "2026-12-24T19:40:35.000Z",
-  "updated": "2026-12-24T19:40:46.398Z"
+  "feedTime": "2026-12-24T19:50:20.000Z",
+  "updated": "2026-12-24T19:50:30.338Z"
 }
