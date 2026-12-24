@@ -1,52 +1,88 @@
 {
   "syd": [
     {
-      "source": "1News",
-      "title": "Sydney hit by devastating pre-Christmas deluge with more on the way",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3NlaF81N0FKQnJtak11OHpjU1EtZ2oxOEJCbGdRdTJtbVZwMmJtelhRMkFjNl94aGdRejdDUkdPMEVwNHVtLWhMd3Z6c09uS3pMeXRGeklWOVpCR1dhV3p2RG5OdjJ2Ykh4a3lfWGFtdDJSR09hS0txUUZzcDZPV3BWVko5THhkOFZhZFBya05vSjIwZ2ZXUXpRZndYWjVXZU9WZHVR?oc=5",
-      "published": "2026-12-23T21:54:55.000Z"
+      "source": "The Guardian",
+      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODA3WkJxbk91VXhMVWRuS0JCSk9Fb0FfZ1gwbGpiZ290WlRpNEZKb3F1T3llNFFBSmRabWUtOE1RSm1Hc1BsQlRsMjdCSVZPMnJIb2Z5a0RoaWNpNTlFeEZIXzViUXdQalNCclU5UFZBNXV0dEEyQlRUN09CempHNmNwTTNtRXlBV1lZSjY1OEZRSjB5NENJTVhoT2ZIVmNWckdlVVpUNzUtR2ZjOGZrUzFiMlJSb2QyeFZ3WWxOZGtITWk1OFE?oc=5",
+      "published": "2026-12-24T01:07:00.000Z"
     },
     {
-      "source": "Yahoo News Australia",
-      "title": "Man posts 300km/h joy ride online",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vV1M2OU9DVUlNM3hOYWVoR04wdkJENmlIRXphQWc0TnhNN25Ja1VqWW1zSHE4dDFrWDE5QnV5aWZxc3FESzh6OFRydXFaQWFWZFhoT0Z0b0NkUklzbnE5aXVTNUN0cXM2RkoxeUJIRQ?oc=5",
-      "published": "2026-12-23T21:14:50.000Z"
+      "source": "2GB",
+      "title": "’27 Hours’ – Local Sydney Bakery’s mission after power outages almost stops Christmas",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0xyYkpaMlBoZ1lMUmRBbDNmTnJqTU9NdzlzNWl6WmNTNGlrcFpkSG5EMWJKSkRxYnVNekxTc2loNnV2NmJQaV9vRE5sTHRLNlJDVGRBXzdnX1RrdWsyQ1hnT0tTRVkxX21EeFZGNWxIeTMzMlFqMW5Ta1EyMDFRZlNoU3ZGd0xidzVFUlR2WkNlVXk4ZXRYQi1KWVBNbGduMkdV?oc=5",
+      "published": "2026-12-23T23:46:47.000Z"
     },
     {
-      "source": "Coffs Coast News Of The Area",
-      "title": "New NSW Government reforms ensure that taxpayers will not foot the bill for energy and infrastructure required by new data centres",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ2haZ3pBcUtqQnBrcDhxZ1JFOTBYRUlsQU84MnpJRzl1WVU0YlFEYWNseU5sbUpSeFl5MUZUYVZJVTVwUnpfV0F4Ym5FSVdyN2JWQlZxNjFhSGhRNFpoS3pWWHQwMnlORUZ1bDh0WEkxclBvRkYxakhRZ3ROQzBtZkNQXy1FMG5vZUhkdFdLM2dPQnZ2aWpQNkFEZ1BWX1ZJejZUeVhzLWxoblNSYi1IY0RwcVJiQUhGb3hHTE9QTEI4N3Vkd1dKclhOSzV6dmQxUDF3c0lZQnBKdmlod2k2VDFnMWhLUm5wZnBuczZ6aDliSW1vOEEydGotNkoxekE?oc=5",
-      "published": "2026-12-23T20:33:01.000Z"
+      "source": "Blue Mountains Gazette",
+      "title": "Devastating pre-Christmas deluge with more on the way",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHNfZ1dQaUZ5R2lLcHFYem4tanpNX21BbGNDVzdUbkgxZUhISkJSOVJ3UXFEREJ1MVBBNWhvS2xaM1BNMU52TFI2TGVFMXVVS1d3SDg4Nmg5NzBBcmhVcWZHQWNxSEI1WWV4eXkzLXE3d0VZYnBQLWNYNlhZdmhmRlZKczVHcGZuLXhNeW43b19CLWZDMjRiWDVrRGNQbDhvdXZMcVRtTU54UHdZ?oc=5",
+      "published": "2026-12-23T18:35:44.000Z"
+    },
+    {
+      "source": "Manly Observer",
+      "title": "WOTSO doubles down in Manly with new beachfront location",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0xaUHEtbHZybFBycUhEUDMzNnlWZndkVXhaT0VWVzV3NFNrWUQ0a2tNdHBNTkdIMU04aDR5WERjWVZQNVZSTzBXSE5xVTRlaVBrcWFwTURvSkZiSTQwejBDV2tNTno4S2ZWYUJaWkxNRVJqTmNGT0NTYkJrUjl4U29lOHJsZDdWdkRXMG41cw?oc=5",
+      "published": "2026-12-23T10:27:24.000Z"
+    },
+    {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaHg4SkZ0a1NDZEUwdC1hOGU1YjBTS2xqZ2ZQbkx5T0hjZm5GODBqSVV3am4ybUQ5aUg5QnZDZC1QWC1Ya0Z2ZjFGUDBPM2FONzFKSDl6azU2QzU5VXJiZkJCVkMyRDdXMUgwem5mUk5mMWxuOWhOMENmRWFPMFJfUXQ2cEZRRHMwNzFXV2hkbmUyQW9Xd1VWOU9tNHFDbkN5LUt3RDQyajFHVVVpNk1tUFhMRWljNnBuNzNPdnZ1ZjkwYV92OTBJNHRBVDNBWG9rME9TTlpDLUxmRTZIaFpzNWlBUUxVWTVVeVRXUQ?oc=5",
+      "published": "2026-12-23T06:33:52.000Z"
+    },
+    {
+      "source": "St George & Sutherland Shire Leader",
+      "title": "Old Sutherland servo site wins 16-storey approval, but knock-back at Cronulla",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSm9Sejk2U0ZZSGkydmpwdlZKUjk4TFpZNGZUQzBRWWM1a3hhbGhrSjFrX3E3LURNWDgzcnU0UmZ0dTVfQXJ5Wm55NlFoaWd5dV9Nem9POVRYdkd5WW5sRkFyWFhpSG1RN2E2WmNFcktpT01wcnR3dlEyT2xGZ3R0NXQwNlJfNVh4WXd2TjdIVk10YTFUSW85azFsUnh1b2JmN2dFZw?oc=5",
+      "published": "2026-12-23T04:55:38.000Z"
+    },
+    {
+      "source": "V8 Sleuth",
+      "title": "V8 Sleuth partners with Enthusiast Motor Insurance",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlBpNlVQcWUxWWdQMWxuU1dQcFJoSFN5eHBzLTF5QWdEckNOa1pQZnZkbzFGTjhGNmVPS1otNzM0S1pUS2YwSFl0WTAzSDZ2eFFvLWhWaHNxNHluMlpod0xMbUx6U2hhbWtfZU5Ib1RXSDBkcURNQmx3V3RZdllrcGlSVVJvQQ?oc=5",
+      "published": "2026-12-23T03:00:00.000Z"
+    },
+    {
+      "source": "Manly Observer",
+      "title": "Maccas returns to Manly - and its heading to the Corso, and more in this week's DA round up",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXBSdmNkNjhKV1FwRkpOV051Zzh6WW80ZEFuWTRBN1BBU0FPTjlRZHlQamV0YnJYX0tyUlRacENNLWd4bGpiejE0VnhIVkZNQVNhamZPZnlBN1JjTURCVHllSGgza1NBMDBKb3FYZVVkMi1DLW8tR09xVnE3RHozOHNHbUN0ak5CMk1HRGt1MlpQRS1XbW0tUm5zUHhqT0l2YVJzSUFYZVNyemQxVlBoUHBpOU1RRE15?oc=5",
+      "published": "2026-12-23T00:41:30.000Z"
+    },
+    {
+      "source": "Manly Observer",
+      "title": "Restrictive Covenant extinguished, Balgowlah Heights",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDc3aFo1cDgzalNGSktHd1Brbm5ZcGJ0amdFQUVKbkVOd3RjSzJUNVhCcEREOUtGVjMyZ3FVVkRkNHdSYVFQLUl2eVA0YlFaVnd4R3Z6ajBBdm9odVAxUjItQVVja0NoRExDcFRMUlY3RFVjdXhsbXJFNUE5eFhLdjMxNEVVSUZZ?oc=5",
+      "published": "2026-12-22T23:55:23.000Z"
+    },
+    {
+      "source": "The Guardian",
+      "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNkU4S3FFbHRTRjUyVjVva2hIbE9Telk4VW0tTDFna2F5dzlLSEZIYUd0UjJ1anB4UU9oUnV5V3ozczVTLVQya2wyTFRMa0M4dzFmZV9yZ3R0blRXaE45MzRjNzFlQWpjRE56R3BjUFRxWEVhV1piUFUxeEFzb2dNREo4cEp6djdJNUZxdmNrVWpMVXRjRVlNblhYT2tEUGJkWkk1MjFYdU80Z3llc0hFVHY4cmRxSVF6SVZnOU1uOA?oc=5",
+      "published": "2026-12-22T21:05:00.000Z"
+    },
+    {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQa2hURDNtNzMxRm92MTBTZWpPUTV6QVpsMDZhNmxVd0pPTDVVNGxtZ0swNjhQRmhhREJGWThXNHhqXy12UjIxS1cwMnVoWFFJRVNjc1piRGkxcFNsa2k0UzI5bEI3c1ZJbDkxZXl6VzdkZmtXZWpfa0JXOXFDTGt3MHp5b2VPbFV5UHlRVEtBRnExa0ZXVm4yYmtJQzJseFhlYVFpSGxGZk04RS10QUk2YVdGQTM1dnZwQnR3azdxNmtUU0NhMDFac0dmUkdObXQzZmJ3ZTg5X0M1d2ZYckdQVG93TFROelNKX1VIV0ZtU2JWSjl3TlpV?oc=5",
+      "published": "2026-12-24T03:04:42.000Z"
+    },
+    {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EODZrMmMyQzk2SXRyZEJfWDNRcW1QUV9Pc1FmTWMwcDBlS1Z4SnhBZU5DRXlpTXZ5dndUQlpvdGM0MWdySXJXNDN2bnlPdHdrMWg4b1VkaDE1bThrMlFFc0ln?oc=5",
+      "published": "2026-12-24T00:54:31.000Z"
     },
     {
       "source": "1News",
       "title": "Two charged after man gunned down while having lunch at Sydney pub",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXJUcmxIRUpwTFJjMXF1NnBtYWFsQV9NTm1PdHU5TWdDWU41UVFvLTFLTWJxaUlWa3NKVU1pY0RBZUprZkVqWmI2YUU3VjV3ajlfdkh2YnozaHJPdjZmNHlKVU14QVlveFlwZVFLbVBGN1dneGM2NFZfRXhPUFNuWGFJNkVMazZBSW4zTWNfRHl5ak1Eb1Z2bHdDUGg1cThYaVh3NA?oc=5",
-      "published": "2026-12-23T18:39:21.000Z"
-    },
-    {
-      "source": "Glam Adelaide",
-      "title": "COMING SOON: Harvey Norman set to open huge new location for bargains in booming inner west",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdzN1MjY2dDh1NGZBSndLLW5mQ0xTR2tIX0lvTU15Y0h1elZzLVJIUElTelZYdzFfMWk4VWZZNmp2RmxFTkUxOFM1RlZHalMzLUlTVDBwb3RlQzdYTFlQbWk1VzF2eDYzX0x1Zzhndm5mVldzVGRtOFRiS1NwUkFhekFQOEt6UWpwXzgxUDBRQVhCUW45MEo3Q1BzN0hZTm1rZGRmb3N3QU1VSXpzMDdIdWg0S09tR2ttc2Iw?oc=5",
-      "published": "2026-12-23T18:16:17.000Z"
+      "published": "2026-12-24T00:14:03.000Z"
     },
     {
       "source": "NSW Police",
       "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaaG1odEt6bFRuNW16Y0VJU1U5WUV4TE5iVWloU1F5Nngyc0hmR1NSQm81M05ZNTFQQl9ZWm5zS25fbTgwanJMSXd6Y1dtblNfYzdhY0R0YmxZMmlrS04wR2JR?oc=5",
-      "published": "2026-12-23T17:00:51.000Z"
-    },
-    {
-      "source": "Desi Australia",
-      "title": "Auburn Families Welcome New Inclusive Duck River Playground Ahead of Christmas Holidays",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd3M5ZEZNSjdtQk56bkRHal9GZW5SVVZyWDdGYS1fdHlEbjJRYXhxaU9KVU8yQzBnV2k3cW5tUEdSX3N6WjZ2azMtZ3pXX3ZlcHh3dXhnRUloVEtveWNVM3hfV1NyRkwtb0swdl9zbElvaC1FeTNsREM5azMwS2hNMFQ4MkMxRlZlT0RHckM5RzROZDdpUDN0aGgyeUM1S2RvbnUxOUdkM0laWDV1TTJUdXAwdGpsa05vdE9rbEhOdmQyQVEzZ3hzOVZEcjFNS250Unlr?oc=5",
-      "published": "2026-12-23T14:11:22.000Z"
-    },
-    {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwWTNZdThWeVdUbE5zdllTdjl2bGlnSEdXMXRhNXhGT2NPa2kzS09rRmE3a2M3Q1lIM3c3dTE5cFgyUG40Mm12cDN0dnJzRVluZ1Yyd1JobnMwdVU5SXFSX0d3?oc=5",
-      "published": "2026-12-23T10:44:32.000Z"
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ENURDV09WWmpFMXlZSkNIWjM4czJDc0JoQUNNNzdTbmI4eG9qc2xpQ3AzTTRwT1NVUzY3SkhheFRnVUJ4ZWpaTG1ZckhfRWNXUmFlZFBWYUw3R2xPSEdULXJ3?oc=5",
+      "published": "2026-12-23T23:38:52.000Z"
     }
   ],
   "uk": [
@@ -54,7 +90,7 @@
       "area": "Eastbourne",
       "source": "BBC",
       "title": "Eastbourne Pier traders given temporary homes after closure",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKaF9FNFpCaElpRVpVQ1NUYTVQZ2xybGVmYlB3eGNxU0x3cGlwMm8zWjlaTEYxb2tOWFJ3TXR0SldZS1pkWTlicWN4UzBMMXRBZE5CbnYzS2FOR25Qemc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iTmtkMkxqcXM0aGZrYkltTTBJRVdRV3hENC1MLTR0elBSSE5pZkpKYTBYM3NSXy1ON2Jjb1ViWWdORVc1ZzJXbWU5SmpXUlkyLVRwLVpwc0xyT2c?oc=5",
       "published": "2026-12-23T20:04:30.000Z"
     },
     {
@@ -79,11 +115,39 @@
       "published": "2026-12-23T15:14:00.000Z"
     },
     {
-      "area": "Eastbourne",
+      "area": "East Sussex",
+      "source": "Sussex.News - Sussex.News",
+      "title": "East Grinstead man arrested on drug and driving offences after fleeing police",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vMkdoR2Q1UDRLV2tTUUJwb0Q3R0J1R2dqUHJrcENRZ2thSW9Bb0FEalo2Wlk2QlBXRllpeEdYQ05SUjZrNFRvbWUzN25FSm1QZE8xOUVrbC1NWjA0SHJmWGs1eTJzM3JMLTctZDd4bnFVQ09j?oc=5",
+      "published": "2026-12-23T21:47:21.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "InYourArea",
+      "title": "Festive laughter and carols crown three Sussex cadets with special honours",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmYzVEY5elVVZEVST0VKdm1NNzdfYmVzbXN1M0NPRlVyZ0ViMG1lR3VWak5WRkVwakY1b1otUHJlejN2cWVVVzEtdnhZSzVrZHJENzBxbktCdTNGWGtYSWlRYThIcU05bTRWaTVFcHNHUjBLTDBuOVdjRlZhc1pkbnhrQTNjVzhBS1V3Z19SeUxsYnQ5NDUxZ25ZLTBVa0JsQU9hMjVpUDg4RC1T?oc=5",
+      "published": "2026-12-23T17:12:18.000Z"
+    },
+    {
+      "area": "East Sussex",
       "source": "SussexWorld",
-      "title": "Council serves four improvement notices to Eastbourne Pier owner",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVW0xUnhXMkRzT0I3b1NpY2ZyOVJWclZ6aFd6cWlCM3VXOVMxMktNZUxUSTZGUmlQRnI3dE1CbDh5blBwbEZGbnpwdEdQR1hnZFJDZUlRYnhGYjN0SndRYWpoek80bDFpaXBMT2hFYUtITmFhNXhVODBtNmtWVXJ1V0dCQTFaVXB5TjF6dmlJcXNrZlVaT0pmWmwtcGRad01YUEhfMmhVd2hMUDN5ZnZSd3VIZWZ5T2ptY25fVjdpSllFZVJk?oc=5",
-      "published": "2026-12-23T14:09:00.000Z"
+      "title": "Rail services between Brighton and London delayed due to ‘incident under investigation’",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNT0hlMktBSnRfVGVPY19hV1VmWGJIMm1OQ1BXUHBWbktRMmpQejVHM01XV2FOdzJwekVHT2NQeDlxVzgtQWJZSkcybnpCNUw3d3Iwdm96M2lWZnNnVlV3ckJzNUl5Zk96SzhyRHUwVTNjeW05RVJ0bTgySmwzZ0ZXaUtqZlI0b0I5b3E0WWR3WWdOX2k0NHpnMVctUUhRdTFHRDVLN29HenVMLXB5ZmZIUUFpa0RTSFpPU1FsOVA2Ql83Y1M1VnlYZzM5U2VrWDQ5VVg1RXR1ZEw1UFZDamVYRUxBS242dVRTbExtQ1N5QUF5TThyOVVEcEZ2QQ?oc=5",
+      "published": "2026-12-23T16:14:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "SussexWorld",
+      "title": "East Sussex hospice team invited to Princess Catherine’s Christmas carol service",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObXBHdE5VWHV3bFp0aFEwc0NnX29wamd3LVZnMkdHM3NWZ2ZaRi1pMFV0TEhydG93VXgxQlBqMlotRklSU2JfTzMtNmpzM1BsVm9aNGQ2YzNIdFB2V05mQmVaZEE1TTBsRkczSm5BVURRX0RiWG1wWUFzX0xoNGNXeXRuUE9GOWZUZHJsbEZ4RWozeEF4OFpqZnktTkJNTS12c1J1U1J1ZFJJOHZFU2ZPT3d6amdUb0xZbW1YSWoyeXVRc3JjcmJpMkVn?oc=5",
+      "published": "2026-12-23T16:05:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "Daily Mail",
+      "title": "Lorna Luxe on her first Christmas without her beloved husband John",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMTI1NzUwV2hUVmVORHZPM2RlNjM0aVdQRXdOcDJwMzZiOWl3NmM3N2xJUF9ONzVwNmVDN29aQkVFZktRbzBnRWlyc3JkcVNvaHFEcEtLcmczakhPS2NjdTI4VXh6OTFQRzUtRnMtcVc5TU80X2hLaG5pRWJQSGpLWl9TbTVBQUl0al9fZE1ObkdBMXRoZFNDWnpjbURpRDhYLWllMA?oc=5",
+      "published": "2026-12-23T15:52:51.000Z"
     },
     {
       "source": "BBC News Sussex",
