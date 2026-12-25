@@ -25,12 +25,6 @@
       "published": "2026-12-24T05:29:11.000Z"
     },
     {
-      "source": "Brisbane Times",
-      "title": "‘It’s about carefully adapting’: Botanic Gardens’ top 10 plants to survive a hotter Sydney",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY19rcHZFTmN4dGtSbVdPNWNDRW9fTEo3cmNCVlFxZHFUeVk1aUhYaTlGQ1FIWnBUZF9JVl8ycHhNQXRtNUs3dlE5Qmhza2ItSXJIcDQ4dVE4RGpsa1NlNEoxUm9kYy12amVnQmdleXF4MDBiUXNsb2J3bWVQRnBnalFPM0xuSE9TVmtTMDRQbTlGQ0VGWDk3eEFNMUFOY2RLbmo2dHU2Q2xIOE5udkxndlRHcnp2NmRLdFBLRlg4RDlsWmZQODhkLWNaNzhacTh6bzZzM1FPb3l3M3M2TV95SWZtZHJEdXZT?oc=5",
-      "published": "2026-12-24T02:30:00.000Z"
-    },
-    {
       "source": "2GB",
       "title": "’27 Hours’ – Local Sydney Bakery’s mission after power outages almost stops Christmas",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0xyYkpaMlBoZ1lMUmRBbDNmTnJqTU9NdzlzNWl6WmNTNGlrcFpkSG5EMWJKSkRxYnVNekxTc2loNnV2NmJQaV9vRE5sTHRLNlJDVGRBXzdnX1RrdWsyQ1hnT0tTRVkxX21EeFZGNWxIeTMzMlFqMW5Ta1EyMDFRZlNoU3ZGd0xidzVFUlR2WkNlVXk4ZXRYQi1KWVBNbGduMkdV?oc=5",
@@ -55,34 +49,40 @@
       "published": "2026-12-22T21:05:00.000Z"
     },
     {
+      "source": "AussieTheatre.com",
+      "title": "The Lion King",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FWlhYVG82Q25oVGcyRGNwejlZb1RLQmpTUVFuVE5uM1NfWnY3c2JaTTdHakp2emg0QjhaZ2RJZUZ5R0NJMGdMa195WE45MGFJX0Q3VTktNlU4VWpDaUpqbGVycVBPR2s3WHdZNkxScE5Gdw?oc=5",
+      "published": "2026-12-25T11:01:12.000Z"
+    },
+    {
+      "source": "Region Riverina",
+      "title": "Bangers and burnouts: The worst and best movies of 2026",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONUtLc3ZaemtVZVVmOS1iT25Jd2FIb2I0ajdlaWtPampib2tvTk1LdHcwSUFYYVdYRnhoX2pDa2F1S2d0QlI1NHJKdVhYQ3g2YWttY1RfeUEzdUZyNExBbVRodzBGLUtXR0xOcmtYak1oN2dNV1NtZWFmWlhVT0ZFZ3BlLVJlcXlneWdCcjdoWmlRdWxiOUk4?oc=5",
+      "published": "2026-12-25T09:40:57.000Z"
+    },
+    {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM1BRZ1NUOGxPVDZTWHZJTDlvd2dlbnBkOW1aYVotTFpoXzkyUnc3LUYzTndYQkJoNjU3c0hHMXVsSm9NMVhVd2VYWTRxanJLekE1YXNqRWREQzBGU2x6OHZHNjNIZUFaRF9KYTVXUjRJNm5FQmFnNXR1d2htb1B0c3NodzVaalgwWWxDdk1WdDc4V1lObXBRSl9TWXR3cndnQ2ZHdDZpUlVQTGRnX0ZqdC1YUE1CaGd4ZkU3UHpBUnBJdXYtOXdfcFIyNWRZV3JtX2gzVlpIM0V2RlVHU3Z1U1I2Y2l5WFZRR252bWhIOGVNZjFBek93?oc=5",
+      "published": "2026-12-25T09:00:00.000Z"
+    },
+    {
+      "source": "Nacionale",
+      "title": "Does car insurance cover flood damage? What Wolli Creek and Sydney drivers should do now",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQkZZTnY4SWthVFN3cF9VRFVib25ldkJtQVQ0YklCRWswZGV2RE1HLU9XSUNkWjVCUjhoMVlfUUFMdlVNMDkyMl84VGEtOUdfakxJNFRjUUM4cmk4QzZCN1RDWjBxYk1uRVVxSVN1bmtybEJLaVlEYkdsTnpvYjJkZ29mbmFzZVp2cEdDSjFnNnJpY1huS0tJdUhNZ245Y3BnT2ExaHFtckF2aFE2elE?oc=5",
+      "published": "2026-12-25T06:11:10.000Z"
+    },
+    {
+      "source": "Northern Beaches Advocate",
+      "title": "2026 NSW RFS Awards",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0N3d6RWN1dTZ3VHlQdTItYjVyV29vOUVuSEIyOV9yMmJkWkRxTFo1NkI2aTRpa0JlcnBtQ3VNcmtwc3JXVzRMVjJTd19Qd3BNYjZzR1JVekRWNHFFSHJYbF93NTJLUktnQnMtdF96NWNiaDd4a1NWUFdnNWlwclk?oc=5",
+      "published": "2026-12-25T05:44:32.000Z"
+    },
+    {
       "source": "NSW Police",
       "title": "Latest News",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1LTRaNHo5Q1RWNnVLLUplU3IwWTRaTGJBb1FMcTBxVllrd1pSOXlqUExDUTZmNEFka1Q4S2ZycnpQNjI0aDdibmcwY2FKYldUclQ3QXBUYjAzMDVCeUhxMVZR?oc=5",
       "published": "2026-12-25T02:29:06.000Z"
-    },
-    {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JV0Jnd1lpc0VrZ0k1RTFLMXlab2Z0d0hYY1kzczZDeDFQZjZhM1JKX3gybXFwTXhkRENwQzd1Q2lKaG9hZGJRektOVW8zdC1pUGpjWE9yS1dwUTZ3OFZOTzdB?oc=5",
-      "published": "2026-12-25T01:44:06.000Z"
-    },
-    {
-      "source": "The Nightly",
-      "title": "The breakdown that allowed Bondi shooter to get gun licence",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjZVR0lIYkpUVWdyRGhYbDZfTjU5WnNyeHJjSzJvRlRiY3ZUUkY4bE84X3piendzeGpqTTdncUgybEpYcmdKMzAycjc1eV8xWW11Xy1lNjdKYUVfclgwbXB2bkxwWUlaeFVMOWtRbkE3Q1BOeHVWOU83RjIxUHEwRmw1VkRpeDJFUTRIVVN3WThHRVdPUlFOSmpVZXBzTWNucURpTHpoNEZzSmRiRV9tRDZVbDE4RTdIc2Q2SkxpVV81Wmd3Q0E?oc=5",
-      "published": "2026-12-25T01:14:39.000Z"
-    },
-    {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcGJqWTN0eEgxS1JPSUc2TlcwcnZNXzZpOXRGNHY5Y2FDazBoQjFkZlFxaWhqSGZKdVlGNWFJQ2JaOXEtV0swdlpVRWNwSlNwZE9zVnd5Mm1EbnJ1Sl9QVGY0Zm9VeXFIbmNvOHY3RmN5MHBoRzZoQUNkcUFncDJfQWtiTTUycWFSeE5IeDdYYkFxNGNtR0JOUjhTTUJEWkJWNDRfWm81UWhTQkxlajZVVkk3SWFzOG1tdmdJOFlrZDVpX3p6LXVuOHExcGYtYUU1MWZOYThPY3RDUGxLcTV1Zm1NQXVzQ2twZHBjcHNZS2drQTljRW80?oc=5",
-      "published": "2026-12-25T00:39:06.000Z"
-    },
-    {
-      "source": "NSW Government",
-      "title": "Fewer NSW public sector staff planning to leave, engagement up, as Minns Labor Government rebuilds essential services",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRzItYjE0NUhlS0E3YkNIQjhtX0c3UXRmSmY5QW5aM2toMDFQcGRhS3VZakpOXzdFWUI0T050el80empqRFZhX3hNcnFuM0ZZSDFQVlE1TmwyOWtGdFpRYmNtbkVBYWxlejkzUndCdHpLSVJmNEZBazFEMWE4MVRsanZsenhXYW56VFRPelViZGZwaU0tQldyZFNuZGo4bF9wVkF2ZWwwMzFRbEh2Szh3QWdBYjVLVzVpc0RRWkQxYkxmU3g4U0VaQm1LUjBjZDlENHpQeFAyNFVzdElfeGUwU2MtN2Zod0lBZWdYMTJfTXI?oc=5",
-      "published": "2026-12-25T00:31:20.000Z"
     }
   ],
   "uk": [
@@ -95,17 +95,17 @@
     },
     {
       "area": "Eastbourne",
+      "source": "Rayo",
+      "title": "Eastbourne Pier businesses will not pay rent while it is closed, says Josh Babarinde",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQjVMOFhRa2otMWUzQWdLTkZIZHBzV1lhRVotai1wcGZka0gxclBoVzQ3MUE5aXNMTW5tQ1daazl6M29SZ0FqRE9lVGF2ME5XZ0ljY2hNMmVObW9JTkFmUWhiMEN3RmVldUVacDJCdnkwRFpyNDlCVk5WbUNkajFabF9fT29fT1lmT2w0SlhNQUs2Q0lXRHBDRHR0b0dldW12TFBfNmdYcWNwLWxTSkZ0eFRiMkZRNnNNWGZqel9ERVVMMFozMlppM0k3TjRscDUwNTFF?oc=5",
+      "published": "2026-12-24T11:25:25.000Z"
+    },
+    {
+      "area": "Eastbourne",
       "source": "SussexWorld",
       "title": "'Eastbourne gave me the most fantastic welcome' - David Jason thanks local florist for 'beautiful' flowers",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd2RTX1NhVnVxVFMwQVNnTHNlWWdsaUZOYTd4X1Q5c2RhMjdPcFZVM083eHc1bWlvcE1ScUZLbVFtbjVlQTlOZnV0aXhRbS1maVZqckdUU1ZMOUhUWld6NTdXYVZQM2pER2xBazVUMXdmcVU0NFFwWXhha3djQXZMUnd3R1daajhXRkF5NXJYTUlhNWZRRFBTMXF3aWtDWlZ6V3Z1aUQwQmFHX0JjUnViSUctUE1ubG5zWWZEQWJ1QlA5ZU12UDhQeEZ1bXNLclFtY3FrUm44akYyV01nUnF6eE9acy1mMDg?oc=5",
       "published": "2026-12-24T11:21:00.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "Rayo",
-      "title": "Eastbourne Pier businesses will not pay rent while it is closed, says Josh Babarinde | News - Hits Radio (Sussex)",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWlpPNF9KRjN4X3l2WktlUXdZdl9NRmFoVVotWkt2aHNCY0ZJX3NWcVFxNk83eDV5YksweUNlbVN4NmVOX0dOMkwybHNuOHRhb1FxRGR1amdUSUtiaTF1STdrUDdFZlRFRHYxYUhKcXNIT19KMWE2YU05MDZ1MFJOUGpfdDBVWmZhUmN0cVFMQ1l3V2ZwbERCeGUxeFpMSU1rcTdSRFBnN3JzOTVMRFRDVVoxbVJLVHhtTXJQbFNFak1OaWgxSlFPZTJqZHdYaTg?oc=5",
-      "published": "2026-12-24T10:45:12.000Z"
     },
     {
       "area": "Eastbourne",
@@ -144,10 +144,16 @@
     },
     {
       "area": "East Sussex",
-      "source": "SussexWorld",
-      "title": "Concerns raised over supertrawlers amid reports of dead marine mammals",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObW14RWh6UXVodl92VzhnWFBSWlpzSFhqcTg5WnpDSmM3YUI1ZnRvSGpCaDd4TU5oZWw2dE1fQnhzb0tXaDZWOGNmZVNBT184YWhvblFaeXI4TG1tUkJ5QUpsOWMyM29PYVRFY2ZMeFdzTHJkSVBybUVnejRVYWZwaUo3NVltU2dyN3hCZ2E5anZvV3ZzU3JaSDdSdUY1STdIaWp6d21kamdCLWF4aUZUVVFwbDUwVEh6UHFsN1BWdHdwTkM1aVE?oc=5",
-      "published": "2026-12-24T13:42:00.000Z"
+      "source": "Daily Mail",
+      "title": "The English villages voting to leave the UK over migration",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY0t1VmlHT0lrSzBuXzljRG5kZ19xUmxQcFptcVRuZFZpN0R2UE55RG44Qk42TVREd0VJeXlrOWJQQ3AwNWNoRkRyZFFudnoybFBFc1JVcVpOV2w5Z1lXN2h0WTV3V1ZZODVxVGdwR08ybGctSlA2T1ZIV2tTendrMkd6TjFzbHRvRkVqSlprR3R3Q2wwSVVfdUZmU2FqUVlqbFBkUURsUlJhRnlZYkkzaC11Qlo?oc=5",
+      "published": "2026-12-24T13:56:16.000Z"
+    },
+    {
+      "source": "BBC News Sussex",
+      "title": "Our favourite images from across Sussex in 2026",
+      "link": "https://www.bbc.co.uk/news/articles/c6vggxrlggdno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T07:23:09.000Z"
     },
     {
       "source": "BBC News Sussex",
@@ -160,12 +166,6 @@
       "title": "Working on Christmas Day a privilege, say nurses",
       "link": "https://www.bbc.co.uk/news/articles/cmwyyl434nlwo?at_medium=RSS&at_campaign=rss",
       "published": "2026-12-24T06:12:07.000Z"
-    },
-    {
-      "source": "BBC News Sussex",
-      "title": "'I feel like an alien' says Zoella as she returns to YouTube",
-      "link": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-24T11:35:53.000Z"
     }
   ]
 }
