@@ -7,16 +7,16 @@
       "published": "2026-12-27T06:14:59.000Z"
     },
     {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdmlVS1FSdVUzV3RtazRjaGFTSU5GaHlyZ0tqSlBDZy0wU2xMTVdPX0pSNktqc0tTZ2JMaEQ5VTF5WU9KdS1fcy1RS1V0QnppRDI4S19GaDdSS21vbWZjY1UxM1hKWmpCcjlsVzhZcld4WnM2NExCYm5BQ0RQUTFDQS1ITUFPRFBESTVvaC0zMHc1bWtQN25mODBycGtZdFEwazBSWWV0YTh5UkFXMzY5VXpndzZRN2JscVNqejNBR1dQYXZoM3VseFFNekwyTXFnTmZJZWhlWmFxVHVVM2xFWlJfYkY3cThReXpHekloX3BrRnpzU3Rj?oc=5",
+      "published": "2026-12-26T20:54:09.000Z"
+    },
+    {
       "source": "Northern Beaches Advocate",
       "title": "Christmas crash at Frenchs Forest",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWUNXM1oyTHJMcE1rU25WVloyX25yZ2hfbEd3aV9LSVNvWTR4SW1qTjl2ZV9RckVTN1Z5V3FIRmlkZHF4TmpNQVF6TUNEM3A3UEh5NndZTGZ1ZHBLSFN4dnhvTjZzMGtPV2JLb2VPdlVLV3hWZ2hBNExvNEViQzJIMXZZZ04zUGg3cURDaVl4S1VDdw?oc=5",
       "published": "2026-12-26T05:54:35.000Z"
-    },
-    {
-      "source": "Central Western Daily",
-      "title": "Fears that 'barking dogs' will disturb neighbours brushed aside as animal holding facility approved",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGtQZWZPbTQ4bEFQTHh2OHhaSnMwUXpac3BzUTdYZmtwellQVlNsUGFqc0FrTFg5eXNnUjBXaFhKYXFhYlB3eGVRQ2hUdndGelZtOGJaMGt1TnlBdnVDeHg4VC1MRE9VZDNYai13YlZtSU1TN0pwSFlkVkowc3h1VGZMNmxObTRYWHNRa0Y2TFo4N0czS1Z4Y0M4ZC15Q0xNMTQ3UXBmNTAzRk0?oc=5",
-      "published": "2026-12-25T21:29:57.000Z"
     },
     {
       "source": "The Guardian",
@@ -25,10 +25,16 @@
       "published": "2026-12-25T14:01:00.000Z"
     },
     {
-      "source": "Northern Beaches Advocate",
-      "title": "2026 NSW RFS Awards",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0N3d6RWN1dTZ3VHlQdTItYjVyV29vOUVuSEIyOV9yMmJkWkRxTFo1NkI2aTRpa0JlcnBtQ3VNcmtwc3JXVzRMVjJTd19Qd3BNYjZzR1JVekRWNHFFSHJYbF93NTJLUktnQnMtdF96NWNiaDd4a1NWUFdnNWlwclk?oc=5",
-      "published": "2026-12-25T05:44:32.000Z"
+      "source": "Central Coast Community News",
+      "title": "Drive safe over holiday period",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1hrZDVCQjNKLUN3dlh0Szg4N0swOTVUcnFtVTIwc29KRUtGbzJfb3Y2QWMxclQ0VXB1VV9LbFlRZXZpbThEWGFxelFfLV85bzFMZFJQcFlXNDgyNTlxNmNUcklGb2JlMGRqZDZ4Z3UxUFlwVG1MeW56N2YxS1lYVnJVY3I1OWkyaldiVWdiSHpsMmJCanAw?oc=5",
+      "published": "2026-12-27T10:30:00.000Z"
+    },
+    {
+      "source": "The Peninsula Qatar",
+      "title": "Driver killed in head-on crash in southeast Australia",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSzZMeHliRkZIRUF1ZTBNOVpfLVNCejlDcTNJVl9MS21qZl9NcHdXdGhrbWgtMmRYTEpHdTl2RXpZbFRNd3ZRYUF3dC1hcHc5UGRDejl1eGVic2dFV2swblhDYXRjYjdPMnVMY3VLa2xEQXNrZk56OFZ5YS1mYzRlakJQRklyeUFYYjhHN08xQ05DQlJ1Rzg1NE1CSkhMMlQwN1ZHSg?oc=5",
+      "published": "2026-12-27T10:11:17.000Z"
     },
     {
       "source": "City Hub Sydney",
@@ -37,16 +43,22 @@
       "published": "2026-12-27T08:05:04.000Z"
     },
     {
+      "source": "Region Riverina",
+      "title": "2026 Year in Review: 14 Food and Wine stories to sink your teeth into",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVTZNUFBjQmhvZWxxU0NPamVuWERaeXcyaTR5RnFNbnlTZ1hYS01KbGZWb0d5ZWhTSEdaREVIWFVhaWVlNEJYSTNTQjVBUXQ3TGRiZ1RTWkR3cXZ6a0JLZUxKVHpFcEV1ZWM0VFhVN0xrQzh6MklzWFZJTUNWWlAwZkZ4cHJiRWxhejhoUU15QXNXM1BjS2ZZNGhEbVJKdXlKYzdSRDFLOTdxQQ?oc=5",
+      "published": "2026-12-27T08:04:56.000Z"
+    },
+    {
+      "source": "Riverine Herald",
+      "title": "Minor local case on a deadly weekend",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS0x1QnpVclFvVlhEWkFLczk5Z3NjTjJKbUtrRmM2SzFKNGRNZDdVeXExVlZ0emlXSXlCdDE0WjZCWHlHSFhoSXJDS2hYb2xsdF9zcmFVMmFMczVuX00yaFNjYXdxQ0QwWnhiekx1OFE5eUh4OWNiTGFONXZmMTU3cVhR?oc=5",
+      "published": "2026-12-27T05:22:45.000Z"
+    },
+    {
       "source": "NSW Police",
       "title": "Latest News",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMkVTemNoa2d3Mktnc2o2ZTdwbVNJOVp2LUt6TTd5azZjZVpIRW5xVjIyNFVvRU54bW9DSWNuWDZRSFRDSWI3eThRaC1odHV2UzM5WTFBeXlKQ2JQMzVzVTV4dWRQcVY1ZXdPYnIxWWVfS0ZRUTk3ODFzNUFWVnJSTldKQWFPVE9NT1hGTXdJSVVlR2U0WkJxcHVZZnVWdEZRbHBzUDlHaEduZkdWRE1PblYxOV9KcWZnQVp2c1l2czJPMXlYUUtTVFB5dFBOdFZzd1BWaTMzLWNhM1dZNm5IcVFCdUVvZXdjOUtWT0ZYNmwxR2luQ3ZZ?oc=5",
       "published": "2026-12-27T05:03:53.000Z"
-    },
-    {
-      "source": "newy.com.au",
-      "title": "Man arrested after alleged spear gun stabbing at Wallsend service station",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWXg1WXY1WTlybGZqUjRRVmFYbklENVpNdU43aldPalljb05BZHluMXlDQnpNVm1ieVh4T0lSdUlvekZTaVlQWHY2WTdRa203UVdqNHcySXMySXhFRkw3SEFQcHM0M2ZCamlWdnY2WUd2MVRCeF8tVldEX1BTQXNpMHJhVjhVRU9VZ0VRVnNsTE1QaW5KWTVJR240YWtMN0VwNlJHb0JfcFo?oc=5",
-      "published": "2026-12-27T04:25:51.000Z"
     },
     {
       "source": "NSW Police",
@@ -55,37 +67,32 @@
       "published": "2026-12-27T01:54:06.000Z"
     },
     {
-      "source": "The Macleay Argus",
-      "title": "The 88 coastal deaths behind urgent plea for rock fishers to wear life jackets",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS29WOV80bklJRmxUeUF3ZklfWk9YZGFhOGx2OGZNaFRZUk5QV1p4V3FIMEw2SERYNE81Q1JvWnRLVnlfbkZaNXhiamIyaGFFaFNaZnBDX1Z5R29ZLWhpbS0yenJ5UmFEbTB4a0Zna0t2NHZhbXpGVUUyY3U2LXVqcnA0d29Jc0xXaVUxY2pjQVByZEJ2Skg5U2pMQ25hMlNJUzFZNjh2NHpTUQ?oc=5",
-      "published": "2026-12-27T00:52:04.000Z"
+      "source": "Man of Many",
+      "title": "9 Best Vintage Watch Stores in Sydney",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zcElVa2tXWXpjQVQ1N1R6NnYwYm9kejZYclpPUkhEbXJNNURSQjRjZl9vQnR2VEJiQW1Zb203SGtwdURfZ0c4ZUVDMVhhYkdIX1p6Rlg3a01NQUVtODV1QUthTXZWUQ?oc=5",
+      "published": "2026-12-27T10:38:51.000Z"
     },
     {
-      "source": "City Hub Sydney",
-      "title": "Inner West residents plagued by rotten egg stench after wastewater blockage",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KYU1ITmF6UkRyUmtwTnhyWV9oRFZyYWxFaFo1aEYwcUVCTVRlOWFGRHVsczAxaU9lNWs5aXN5U1NkbS1WaG9rVXl4YzM2YVEwRHhyMVE3aw?oc=5",
-      "published": "2026-12-27T00:39:07.000Z"
-    },
-    {
-      "source": "The Fiji Times",
-      "title": "Two Fijians charged with Sydney pub murder",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UQzhXRC1ob0hkX041ZWdkM1g4ZFp6eEFxajRjV1BKUzBVM2gxQW9lcnRCSVdvUUpKVW1qTVBodjF3MG9rVVdaWUk4VWNGYm5paTBLRzdBWVJyamVXWDFsOVJrVVIwNDZVSXJsWklkZE5LTXJWZ2htRVp1cm8?oc=5",
-      "published": "2026-12-27T00:00:52.000Z"
+      "source": "www.mltzm.com",
+      "title": "NSW severe heatwave warning: Sydney and Hunter told to prepare as temperatures climb this week",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9qWlBHczRZMVZHZUhCc2pwVjhnQXBhRDRmRWxMWWFpbmtwbGFHNHRseUFQRUtFSnFXX2J3cDA4UG04N1hW?oc=5",
+      "published": "2026-12-27T10:01:00.000Z"
     },
     {
       "source": "Newcastle Herald",
       "title": "Young gun's double sparks City past struggling Sydney",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbVFIT3pBNnZycVFqakd4TVZ3RFBZSmhaUjEyTTl5eHpkaERzX2EzYjV6WjEwMzNLT1FWZ193d1RuSEFhZkdMRUR5cUVlaFNGWDVoWDdwTDVNaVN1OTB1ekZGWWpDZWNycGxDQUVNN1FPdWFKakFNS2FGSEQ4R3FhMDZ6d2VTUExVNFVJQjFkTk1CVkROUFp5VHZISmZPcUk5ajIzNw?oc=5",
       "published": "2026-12-27T08:23:43.000Z"
-    },
-    {
-      "source": "Sail-World.com",
-      "title": "Stay safe on the water for the Rolex Sydney Hobart start",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPanl4ZkozMUpEUkI0V2FEQzFWdW8zX0NLRVR4NGpfTFNxd3kzUjZ2YmtpT25ZamhxMmtCeVlHSVVNeXF4ekR2eHpLd2xKU2I0OGU2R05ENjItTmVTeVJLQk9oc0M2eVhERU1xOXZNWldTNGFGWUdtS3hhT19ZcFRvTG84QllqaklERFFJY09rR3QzYUU?oc=5",
-      "published": "2026-12-27T07:08:00.000Z"
     }
   ],
   "uk": [
+    {
+      "area": "Eastbourne",
+      "source": "UKNIP",
+      "title": "Missing James in Eastbourne: Family renew appeal on day 15",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWhIYnFZYVg2dFhEaFlhQ0MtbUNWSTlBWllkMDVYSjVfT3ZBakZpQWxjWlMyNHlXb2h5cGJjcHMtMXc4Z2hSYVg2dkZ0anNncmk2WkdoT1JKUnNZNXlBN3MzQlVmVFpkNG44TGJpTFFETy03ODhsYWFnbHlhaWNlZ3o3cFhva2pZaWowMFlPeXNydDMtc2hVOXpB?oc=5",
+      "published": "2026-12-27T15:33:00.000Z"
+    },
     {
       "area": "Eastbourne",
       "source": "The Argus",
@@ -110,13 +117,6 @@
     {
       "area": "Eastbourne",
       "source": "The Argus",
-      "title": "Sussex menswear business sees sales spike after Katie Price's son wears suit",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObE1oZ1M3R0F4NTl6cmxGMlNzZUVuRUdRYVhkdVlDdE1rajF3eXdvaERvampDU2VaLTNsVHdvX0xoQVZZbVBPcjkzWmpIc0cyR3hJUUlOQWVyMmpJTmxIMGhYcXFXNVFOQXVHTWNIckdHZGJnakFMY3kwcVZWWmpjZlpNX1l0R0lNV2Z4cURnUlhqeWw2N24xYTZOYnlOdGRzaUZCUA?oc=5",
-      "published": "2026-12-26T17:00:00.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "The Argus",
       "title": "Eastbourne Pier traders get town centre shop after closure forces them out of work",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGdRbjhRZFRfbXgwYW1kT0QyRlpueDJGOEs0aXpZSTBZWWR5dXhwQjBpcGdrTWZwOEw5Ykhrd2dFTV9CZFpNMm9FcHdsd0hxZFVCaDlKakh2Z2FnemNEUHpNdE9VdXpqb3FhcGExZ3FVNVF6TzVoVzVCWXFySEU3T2ZlUTFjY1lOVzFINkZoWjhHbVVpbjM5cGdUbng1ZEE?oc=5",
       "published": "2026-12-26T17:00:00.000Z"
@@ -124,9 +124,37 @@
     {
       "area": "Eastbourne",
       "source": "The Argus",
-      "title": "Council tax to be slashed by up to 80 per cent for 3,500 residents in Sussex town",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVy1WZzNlakxaMVQxX0hCWmREdFZfeGJmTGszNllZcldnbTlWSkZVazB6VVNlWlVQSUExX0FYWjlFUmZ4Q0RvU1dFS0VHd19QNkpaY1ZkMXhJTU9KRnFGNnAza01kZmNmZ1g5Q0wxcTlzbnBWZEpQbmo2RWNzbUp3TWRHZ1BWd1gyeHMtS2Jva05wS2laS19r?oc=5",
+      "title": "Sussex menswear business sees sales spike after Katie Price's son wears suit",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObE1oZ1M3R0F4NTl6cmxGMlNzZUVuRUdRYVhkdVlDdE1rajF3eXdvaERvampDU2VaLTNsVHdvX0xoQVZZbVBPcjkzWmpIc0cyR3hJUUlOQWVyMmpJTmxIMGhYcXFXNVFOQXVHTWNIckdHZGJnakFMY3kwcVZWWmpjZlpNX1l0R0lNV2Z4cURnUlhqeWw2N24xYTZOYnlOdGRzaUZCUA?oc=5",
       "published": "2026-12-26T17:00:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "The i Paper",
+      "title": "The millions of homes at risk of water rationing next summer",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd21HakszUm5WMDlRU0I4UGdnS2JxaVJlQXBQc0I5NE5oaDhXZE9tM0hRbWdHbG1COWprLUNEUVdSRDNxaVdMemlTZ3FtdXItZTJ3T1NhUGI2UUh0U0RIWENCWnA0anUyVmR0N1hPMFZCRVFZMmM3MG1JV0pWV0ZHOQ?oc=5",
+      "published": "2026-12-27T14:01:08.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "AOL.co.uk",
+      "title": "The 8 best cosy inns for winter breaks from Highlands to Lake District and East Sussex",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NNjNmUG1zaW9EWm9VeEJEMEM3MjljR3RwU3VpNk1qSW1naHo5a1N2YVl1dkZ4RXVmLVQtTGl4TTd0UjBmM1lxYl8yR3A3VzNBTzVvQkhMNUZDLW9EU1dIeTY5VFlfc1ZQS243N0JQM0FjekxDZFplWQ?oc=5",
+      "published": "2026-12-27T12:01:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "The Mirror",
+      "title": "Corrie's Rowan star Emrhys Cooper strips off for chilly sea swim alongside husband",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjN4NFRQeVl6SEFqd1F5UFQyN1hGamE2ZlJrdkJkOTh5dTNCY3pwTEpRTjZPWnBMNUhZQXdGXzJzZnBNeDR5TnZodk1aNWNzemRFbVdualRwejdaU2xmN0pfVThxTWVIY0swOWwzT0wxckhYVlF3UzZJSTRSNGFjS1EzRF9kV3hqeDZNdWNn?oc=5",
+      "published": "2026-12-27T11:27:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "SussexWorld",
+      "title": "East Hoathly’s Boxing Day Pram Race – in photos",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFZtMGxuak1Ob2lLSGNUWW1HcEkwNWdUTkNGNUNtY2Q0RlFLOEFxdVhWUWtxcDVaVi1vSTVQRktvckJLSmdGNmNuZUlVU1BHbC1OQ1NUWmtPOHBIcjU4aTd1akFIMWZra0Z0b3FIcFd2NWRyVktXb2tLSUpqWDZZLUFlUHU5MHBURTN3U2JDek9yOEM0bE90ZnVObkY?oc=5",
+      "published": "2026-12-27T10:48:00.000Z"
     },
     {
       "area": "East Sussex",
@@ -136,43 +164,22 @@
       "published": "2026-12-26T17:00:00.000Z"
     },
     {
-      "area": "East Sussex",
-      "source": "The Argus",
-      "title": "A look into the the TV shows and films shot in Sussex this year",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNendZZVZZVkNQRVUteWk5SFh6bkFvZjEwTS1RUk1SblZZaC1ueFNkajF4U0R3MlAwSkIzT29VdFZpVlppOFN2YmVqSXBlODc0MzdhR3A2TDMzcFFQWWxmYnVDcnljN0luUXZSZ01Pa0FGTHhOQWprLXJDN3NBcV9YN0x1MWVqdXpQdV9n?oc=5",
-      "published": "2026-12-26T17:00:00.000Z"
-    },
-    {
-      "area": "East Sussex",
-      "source": "BBC",
-      "title": "Crowds for trail hunts after government ban pledge",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GU1JCR2FnSkd1WHNZOUxEZjZyb1ptVUVhNl82S3g0QUw4dEduOXZHZ0U4aS1pZGhIY1o3ekJPbnJiSE96QkRBM1dUN2dZMnhxNnl1ZUJHZjZhVTQ?oc=5",
-      "published": "2026-12-26T15:57:12.000Z"
-    },
-    {
-      "area": "East Sussex",
-      "source": "SussexWorld",
-      "title": "Worthing and Horsham get Sussex's festive non-league programme under way with Boxing Day clashes",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2xzdnlqSER1VTVfcWRxb3l0MjFHRnhzcXRJNmJJM3owTzJEUUtLRjFxNFUxQ0lUSnhGdGo2V3NEems1QzFpZ2Y0Ti05WUZ1dE1oVmItMk1uM3h5WTJidW16TWR4d29Yb3NZRmpUNG53eTF6aFdYWkZTcWUwNnJhWnRnVUt6c3d1NUpPVlFiYXVVNU82Vnd2VkFSa1BXWXlzOU5YSVVieGtEYmpfdlFuNGo3UlBPbGlqRkt1c3hkVy0zdldL?oc=5",
-      "published": "2026-12-26T11:02:00.000Z"
+      "source": "BBC News Sussex",
+      "title": "Woman hit by car suffers life-threatening injuries",
+      "link": "https://www.bbc.co.uk/news/articles/c54gg9rg3zkgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T15:42:01.000Z"
     },
     {
       "source": "BBC News Sussex",
-      "title": "Rail services disrupted due to track obstruction",
-      "link": "https://www.bbc.co.uk/news/articles/cklyyng6qd0zo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T08:04:59.000Z"
+      "title": "Train services disrupted due to crew shortage",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99nnn0lxlo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T10:59:51.000Z"
     },
     {
       "source": "BBC News Sussex",
-      "title": "England faces more water restrictions this summer unless heavy rain falls",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T05:08:33.000Z"
-    },
-    {
-      "source": "BBC News Sussex",
-      "title": "Hope of marking Blake anniversary at restored home",
-      "link": "https://www.bbc.co.uk/news/articles/c32ll9g1p2kjo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-27T07:29:04.000Z"
+      "title": "Pram race's 80th year the best yet, organisers say",
+      "link": "https://www.bbc.co.uk/news/articles/ckvgg858rjgqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T14:31:57.000Z"
     }
   ]
 }
