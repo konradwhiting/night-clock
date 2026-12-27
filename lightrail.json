@@ -1,15 +1,8 @@
 {
   "line": "L1",
   "name": "Dulwich Hill",
-  "state": "delays",
-  "text": "Cancellations",
-  "detail": "The 16:04 tram was cancelled",
-  "trips": 33,
-  "worstMin": 1,
-  "cancelled": 1,
-  "cancelledAt": [
-    "16:04"
-  ],
-  "feedTime": "2026-12-27T05:20:21.000Z",
-  "updated": "2026-12-27T05:20:33.501Z"
+  "state": "error",
+  "text": "Status unavailable",
+  "detail": "Feed problem: HTTP 401",
+  "updated": "2026-12-27T05:30:39.819Z"
 }
