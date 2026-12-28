@@ -2,11 +2,14 @@
   "line": "L1",
   "name": "Dulwich Hill",
   "state": "delays",
-  "text": "Delays",
-  "detail": "Up to 23 min late",
-  "trips": 20,
-  "worstMin": 23,
-  "cancelled": 0,
-  "feedTime": "2026-12-28T10:30:35.000Z",
-  "updated": "2026-12-28T10:30:39.988Z"
+  "text": "Cancellations",
+  "detail": "The 21:31 tram was cancelled",
+  "trips": 15,
+  "worstMin": 1,
+  "cancelled": 1,
+  "cancelledAt": [
+    "21:31"
+  ],
+  "feedTime": "2026-12-28T10:40:21.000Z",
+  "updated": "2026-12-28T10:40:30.742Z"
 }
