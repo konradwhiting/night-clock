@@ -2,17 +2,17 @@
   "line": {
     "state": "ontime",
     "text": "Running normally",
-    "detail": "36 trams tracked"
+    "detail": "38 trams tracked"
   },
   "name": "Dulwich Hill",
   "state": "ontime",
   "text": "Running normally",
-  "detail": "15:29, 15:35, 15:41, 15:47 on time",
+  "detail": "15:35, 15:41, 15:47, 15:53 on time",
   "cancelled": 0,
-  "trips": 36,
+  "trips": 38,
   "worstMin": 2,
   "scope": "yours",
   "label": "Jubilee Park to Dulwich Hill",
-  "feedTime": "2026-12-28T04:30:35.000Z",
-  "updated": "2026-12-28T04:30:44.934Z"
+  "feedTime": "2026-12-28T04:40:22.000Z",
+  "updated": "2026-12-28T04:40:30.362Z"
 }
