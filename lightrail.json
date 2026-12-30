@@ -2,17 +2,17 @@
   "line": {
     "state": "delays",
     "text": "Delays",
-    "detail": "Up to 37 min late · 7 trips cancelled: 15:45, 15:46, 15:51…"
+    "detail": "Up to 47 min late · 6 trips cancelled: 15:51, 15:52, 15:57…"
   },
   "name": "Dulwich Hill",
   "state": "delays",
   "text": "Delays",
-  "detail": "15:23 44 min late · 15:29 44 min late · 15:59 15 min late",
+  "detail": "15:59 16 min late",
   "cancelled": 0,
-  "trips": 31,
-  "worstMin": 37,
+  "trips": 32,
+  "worstMin": 47,
   "scope": "yours",
   "label": "Jubilee Park to Dulwich Hill",
-  "feedTime": "2026-12-30T05:10:23.000Z",
-  "updated": "2026-12-30T05:10:34.376Z"
+  "feedTime": "2026-12-30T05:20:23.000Z",
+  "updated": "2026-12-30T05:20:34.290Z"
 }
