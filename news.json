@@ -1,6 +1,18 @@
 {
   "syd": [
     {
+      "source": "St George & Sutherland Shire Leader",
+      "title": "Australia puts on a show as millions step into 2027",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRnVKWGpyWUZzRklNX1hhcER5a3RPWXhvY2NMeFZBTi0tNGNocUl1WnJtVkZiQXZpVFJrTkJRVE9kVnNPOWxrLUZvR29EajAteG0zNTgybUsyWEFKNkhZRHU2dHJpZDZUYnJUbHF5M285SU9sMWdWSElRWS1zTHZfa1RKSXlUeC1rYWljOFE2eFh5TWZYS213aHhSWQ?oc=5",
+      "published": "2026-12-31T14:05:53.000Z"
+    },
+    {
+      "source": "Lithgow Mercury",
+      "title": "'So excited': early fireworks dazzle New Year revellers",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdW93S0dyUklhNm95UThUcE9JQmhSdGg1Qk9rZk1Pa0s5Tk53eHM2T1ktNkxocUFMUU9QNlBwMWZpMzBMdllTd1UxVWltU25GWGtPcnpUeFZFcUhWZWNUWkJvcnZKY2wtUmUtdmFVdWg0X2NKZGpQRXhQeXktZGtSR2p5dEtKZEJlREpXalAxbDU0TGFZSG1OOXVYWjZ3N0I0UWtJ?oc=5",
+      "published": "2026-12-31T11:24:35.000Z"
+    },
+    {
       "source": "Illawarra Mercury",
       "title": "Eager fans camp out for world's best fireworks show",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZU9DX0t6YVhQR3V3RWtiSzd6SldPaTlMUWdlclpiQWpveDJKaXpTYlFucHZ6blZVb29FZFJqTWRSY0Q1SXRqanBRMzliVC1jSTZ2WnlIdkZSOEk1MXdJOV9TcDZYX1d0ZDd1aFlQenpFZ1R2UDRRMFYyQm14TGw0c0x1NTQzcXBSYUtYY1JReXBxRVUwcE5DWExUUTJnSUY3ZE9j?oc=5",
@@ -19,12 +31,6 @@
       "published": "2026-12-30T10:40:37.000Z"
     },
     {
-      "source": "St George & Sutherland Shire Leader",
-      "title": "Driver dies after car 'engulfed in flames' on bridge",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWlocVNJeldXWlN0OWJHWlM0R0VSVmJkaHJyZ0lEZVZOZUM1YmcxdXJTUlFwS2dhRkRXUXFDTjlXd1BLbnFMYkRjSmR0eVJndENlX19vTDVJRGx0eVU3NzZjLXdmMHBPODFudEQxam9JbnJEUTBYdWd5TjRNdjFsMTAzd2x0NlR6c2hMaVNXZWVGaHBRYjhsSmd3?oc=5",
-      "published": "2026-12-30T07:37:16.000Z"
-    },
-    {
       "source": "Northern Beaches Advocate",
       "title": "Gaol for man arrested at gunpoint",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzhZZGZrZU5QN3NnWTJZMWV1NDNvTkxtU1pTYjAxUE15NDRkLV9VUk9reDFrY3FXMWQwTWJUUEhJdVZNb2sta19DeDZNS1RHSmlpaE9YY3daelBKdU9vaG16cTVuLXVmal9aV1YxMjR1MTNlQXZROGNrS1Q1eW9vbXhJSURnc1EyT3Z1VzNVRWhDdw?oc=5",
@@ -38,116 +44,103 @@
     },
     {
       "source": "The Guardian",
+      "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY3hVaFFDLWNwZ0pad2lDSVFRUTlFV0htZ2dxV0o3MEdXTUVqa1BxdjhxbmtXdGNsZFNVbXhjcklpdUUtMkE1T0RFakR6MEFNWms3OGZ0MmpNd3ltOGhCNGh5SWNkZERsdU5ydkNIWnVqRFBMX0Nhci0xUkFicVJ6UzRjcGEzUWVXMV8yUGh6SlF2eVFjRkpvdGxhdjlfVmlVV21IRC0ybmNxLU5FcDRvdFhLTGpyQlI0?oc=5",
+      "published": "2026-12-30T01:26:00.000Z"
+    },
+    {
+      "source": "The Guardian",
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdXc5UXppQnF5Q2NOOGZrOEJwOW92VXZNWnJXSFQ2MmZPNVY4bDZXNkZibzFvUWNyelh5b1dURjNhaFlJbGIyejFER0tmVHhKSi1TYjVCSThRRjViSkZHUVMwSTdVeWZHRm9NU1hIUjVUSUY0Y0F2SWc0RmZlbWNVS0JNNUtyLWJ4MUZoeUhHd0h0Y3QzbWY5OE9KMnc4Unh0M3ZzQmlxZ1IySTMwdHhQVzBRRVFhTWUwSDVka1JoNHFvcVd2d1pjNllMMWV4VWpRX1FNekhPUzhiWkZhM0lvd3pkQnFmcHVNcG42ZQ?oc=5",
       "published": "2026-12-30T00:59:00.000Z"
     },
     {
-      "source": "Northern Beaches Advocate",
-      "title": "Bloody trail left by suspect",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYjZZYW8zMEdEa1k4ZDNKbzVwaW0yTjg2Q1dFYkFpbU5TM21WUXpDRVFQbC11anVEVGFMRU1BYW9rdzJicTJZN094cjl2MEh3R2VCOF9LczFxbklJM2lkOGxzVW1aUWw0Uy1Rd2pRUWNCMUlEM2JRNkRIckVqbnlNNjBXNU1ZbGxQUTVj?oc=5",
-      "published": "2026-12-29T09:13:39.000Z"
-    },
-    {
       "source": "Nine.com.au",
       "title": "$45,000 worth of designer goods allegedly stolen in Sydney heist days before Christmas",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXgybVVxMTNSNWtLZVFwWXViRUY4ZGxjU3UxakJ3UnN6STVWX1I1S3pTWl90ejdWQ1Qxanp4aWx5YjFfZldnRXA3RmNUSHd3WDJBdHBFV0pNNW96QkJMNERRVTBaOHgyeC1lLTI1Z2FNbHNOdGV5T2NXWmtDbG1lWUM2ZU1DaC1McEE1UmVGNUd0dkRxTnZpWUNwQS0yM2dxSldmMF9TUzRTLXQ3QXFGOTU2OA?oc=5",
-      "published": "2026-12-31T10:29:39.000Z"
+      "published": "2026-12-31T16:51:55.000Z"
+    },
+    {
+      "source": "Peradaban.id",
+      "title": "Australian Cities Prepare Free New Year Fireworks for 2027",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdFd5SnpySTI5THRMcWdjWnQ1U2pTVFE0RGI0NndvWk1PWUVKenNtWFpWTWp4Y2hOa3hTc05KeWFYRnBUN3U0TGh0NjNPNWR0YzhvbzQ4a0kzQjdXcFlwYkpvWWJmdV9q?oc=5",
+      "published": "2026-12-31T14:16:36.000Z"
+    },
+    {
+      "source": "FilmInk",
+      "title": "Blacktown City Mayor welcomes search for second NSW film studio",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUswZDIwVUl3ekN1QXNCQWlhZGpXMVJyZHRaUHd0OGR3Vk9zV1VUQ2M5RHhHcFFvVXlhWDV0LWpkVXJWVUg5ZFJ0ZEhlV1QzT3pGOFhyMzlSS0RidGk0Tk9oRmpZaDdnS0J1eFlPUXRuZzIxUGZLTmJHbmFpdkNfdkE1U0l5eVBBbGNaMzZGSnZFUDM1bjdNS2otcWdZWHV5ZEFGMjBNUXQ?oc=5",
+      "published": "2026-12-31T13:45:24.000Z"
+    },
+    {
+      "source": "Bega District News",
+      "title": "'I'm coughing up blood, I need an ambulance': fisherman first to reach injured skydiver",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMUEyM1RzUm9Wei1ZMW5ack4yVTA5ZklvcVBSR09RTHJiWHA4YmpUUTNkajd0WFBtU3gzb29xOHBXZC1VbGc0aVBvdXF3RmFiM0pmRGNxYTVqeVhuX2pvNlJGR0JXTG1sZmZOMWMxQWJ0cUpiWGlpaUhJYkZRNmFoS1JHRnBhWEdkMlI0OVg4ZGxsaVJCcnY5ZHphdVhpSVNJWkNYR0JFV3R3Nm9tb250LUJ3?oc=5",
+      "published": "2026-12-31T10:47:50.000Z"
     },
     {
       "source": "www.mcgoo.com.au",
       "title": "Holbrook Fraud Charge: Woman Faces 18 Counts Over Alleged $1m Loss",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTjZlaDI4aml6M1BITmhMdTNtWTFFaEgwb1pJLV91YVA0Tk1PMEMxd3pZdW9SOHJ6NkQwQmw4Y1UtczJBQjRsbU9LTnliYzA2RzluOHBpX2tDVF95TjhMenZ6Wlc5c3Z4TUVaOVRlcFlyTDVZVERXZ3liUFZZeEVlQ08tWGFZM3p3cGdxeG9MUHJJTDRY?oc=5",
       "published": "2026-12-31T09:47:46.000Z"
-    },
-    {
-      "source": "FilmInk",
-      "title": "\"Shot On Shit\" Film Festival - The new location for emerging filmmakers to showcase, experiment and see some serious shit...",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSjhOZEhKZ1JUN2FCUElmSU5zZzhzaXVjMHM3azB0cUc5YUZOQUl4ZzJOeTVnaXNYQzRnZlRVZkpBeVRZc0M2aldWQ205QjM3VHNOMGw4Z2tROFBib1FFV2V1SkcxTVg5bWNNYTFSRW1VSGd4bmtNbkpwSll0ZHdsbF9XdTE0bWxEQVpTQUM5T0dlb05URFpqaDcwRzl2VE12QTlsOVJHQk1DeGdJY0F2bGgtUl83UDJlaWdZWW5sMkxkdlZISXIxSUluT283NDNiZkVpdnZYbmZ5LXdNSEd5dmFnZzlKRmxGTWF4T3VWMA?oc=5",
-      "published": "2026-12-31T07:47:33.000Z"
-    },
-    {
-      "source": "7NEWS",
-      "title": "The unsolved cases that gripped NSW in 2026",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR3ZCdy1XUTVMd3lpSkVkOHA2V3dtZWZ5WjQ3cGp2VTI0SmhyRWVBQXllSFlwLXdMOE51cDFDTnUwZmEyRnBGSk9EMHBQS3J1QzMzSDdkSWgyQktOSERsOWpYQzdlNG9IM1BDOWM0QWRIY01lUGpWT0lYNFk0ZzZDOGdqLW9US05fX0RRS1pUZ0FpSUdzaFdDONIBngFBVV95cUxPUXZCemlRVWFKNGM4bTFVXzhyUE1STWk3cE9NTmZQYzFoaGdPWUMxZlM1LUtXODhlNFZLVHBrclhwTGRNdE83SjhNTEpRQlp2WkNnVDg5QnlVNUs3WXNrTHJBbTBQcENlU2VXUDhUQ2N6UXVVbkphRTN6WEVUellyNW9DazktY2hMd29vQTdMUTVIVThnemFwb2FvV0YxUQ?oc=5",
-      "published": "2026-12-31T07:34:00.000Z"
-    },
-    {
-      "source": "Blayney Chronicle",
-      "title": "Transport reveals its roadwork plans for detour over Christmas holidays",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd21LSFhXaGstNGszamZyMzhxWFVXamRqNmJRb0ZQd0Z4SE1BRUdBdHJXWjJKV1c4WkVjaE9YS1lRXzRaM1VrUUFQenF3dXlkaFllc05jYTE0cWJUZ0QweENrU1VmV0QzeTRaNU5TbVJ4MDV0R0NHb3pURzR6dkNfaUJLaEtXM0w0OUstUC1mZlMyUnlxbjNaYXotRWl0MzNSSXZpZnFnaVRnSDMzVnNocDBtcllRM0sycmpieUdzcw?oc=5",
-      "published": "2026-12-31T05:39:03.000Z"
-    },
-    {
-      "source": "Bega District News",
-      "title": "'I'm coughing up blood, I need an ambulance': fisherman first to reach injured skydiver",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMUEyM1RzUm9Wei1ZMW5ack4yVTA5ZklvcVBSR09RTHJiWHA4YmpUUTNkajd0WFBtU3gzb29xOHBXZC1VbGc0aVBvdXF3RmFiM0pmRGNxYTVqeVhuX2pvNlJGR0JXTG1sZmZOMWMxQWJ0cUpiWGlpaUhJYkZRNmFoS1JHRnBhWEdkMlI0OVg4ZGxsaVJCcnY5ZHphdVhpSVNJWkNYR0JFV3R3Nm9tb250LUJ3?oc=5",
-      "published": "2026-12-31T04:53:12.000Z"
     }
   ],
   "uk": [
     {
       "area": "Eastbourne",
-      "source": "SussexWorld",
-      "title": "Eastbourne MP calls for residents to nominate for next New Years’ honours list",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOajUyWGpWcHc4NlFMWmE4aFJfU2pZVThjN0JQeHBNMThyR1M2U1ZqRU9WMDNNOGx6VnNuMElKWUJhSGJWczJDNjhYZEdiSVpydno0VUJLQVJmZ2l2eHByeWdaWno3Y1ItR3JMQ0VyNHBPdTZXODFtV1RQaU1zUUk1eEwxeU1XYmRfaE1JeG9sdnhVU19JTDZqLXVjOFF2MUVrUEtYc1dQSUNJTGR0SmNDT3BHOVRWeFVmRERvZ3dyZEgyWTdWcDFFRw?oc=5",
-      "published": "2026-12-31T10:29:00.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "SussexWorld",
-      "title": "Eastbourne welcomes the “ultimate tribute to Rammstein”",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVjM1SkN2UC1ibHgxa3VOMXJtTUF6ZDhpSE5VYUo5akpKdUNkdmp4aFJURllVZlk2Q0FnVzdTSi01MzRLVWw3ZWdab3ZmOEl5VkxmRDZuaUxXbmRTNktybE1scmlXWVJTcXlTV19TNnhMUnNLbW9IS1dGTEowVjZrc0x5RUxtQXN4bk8xd1JLdWRkY3ZCYnk1dnhiZHpkTnBGa3dQRw?oc=5",
-      "published": "2026-12-31T07:05:00.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "The Argus",
-      "title": "Eastbourne road to close for highway works as parking rules change citywide",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMnZ1STlJOW1yYmFCbUU0akNUZ21FYjhpUEFGUXpfQ2xJQlBQQTFmdU1Ec18tQThwZEZhWHFSVm54SE50dnBBc1gwRkFyNk1sMElQa1k0SHE5SEJUcHhvOXp1dTlBT2ttcTBHcDVZYVZPVEl6V2pDTWk3RWhZd1NFVnVRNVEtb3kwWFpj?oc=5",
-      "published": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "Sussex.News - Sussex.News",
-      "title": "Where to see New Year’s Eve fireworks in Sussex",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Uclp1VnZpNlN6dVRHVDBDWDFTRU5KRGdkNnNOUGNMakNpU192VC1ucnJKOUhZUS1neE1mdzZlR216cjlnNFVRUHB2X2RSVlBxOWZTTlB6VmpYN1puZEJhMXAxTUQyS1ZZaThVWDRqUzJDUThmZjF5b20tdW5BbDQ?oc=5",
-      "published": "2026-12-31T00:06:19.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "SussexWorld",
-      "title": "'Accident investigation work' underway after bus involved in East Sussex collision",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcDF2RGtQNXd2MzgxUGg2VzBpLWtHZmpTaG1DaFgtT2RObHpjYU1FdTZaenRMellhSWl2UlpsUXBwMHExbHNpOGtLWjhqa2JiSGZVaHpkUWJENkxWekVUaVhObG1fVUEzZFFCS2pYV29kQ1M2Y1FFSFloZ0lyYTBqV2dVZFVNR0tQQnBDZzlzYjZJSXEyRmFfSHJBZDJzOTNPT3ZKNmEza3MyODY2RGNfaXlkVlY5ZFUweENUSC0wTDJGU2t5WU13Q2l4Tk13Zm0wTGhXOGNKOEE0UzVH?oc=5",
-      "published": "2026-12-30T18:32:00.000Z"
-    },
-    {
-      "area": "Eastbourne",
       "source": "Bournefree Live",
-      "title": "Frazer to Take on 10 Ultramarathons in 10 Days to Honour Family Members Lost to Suicide",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQTlF5ZHRKMG5vcmJwR1BrM3d0LUh6aUlDa0tVUURuWW92Ynd1VjRnRS1sSDBQZVRZaXFxTkRreFVvWERYYjZMNGNpN196VTg2TmlqeC1xZHBWemN6VUFNenBiOVZydzhaSFNlT2I5eEZ1RHdqSGFoWmNDSWVhZGxIb0ItOUNMWm5KbGdvd05PZGg3NGdZX3Q0MHIyX3RYRDdIb19hdFFJNjhaNzBEQnE5cUk2QXp3UGd4bm1ueVhwUWRobEdMNXczSmdqaEpEbDZvYlFrTlc0ZGF2VG1Dczk2cTgycE00TWFRV2dJMUhBVFl4ajRxTzByM3JPUVVhWmxjSFNjV3V0SnJ2clV6WTZKNVFtX0NGZTZ2Z0N0UjRTNzc4a3JWYnc?oc=5",
-      "published": "2026-12-30T17:51:06.000Z"
+      "title": "Eastbourne Neighbourhood Board launches new 10 year tourism strategy and action plan",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWszSF9TRS1tNExlRjFhUFJ1VU9CRmtaNlF4N09rNjZ0TEpXTTlwTldMeklCTmpLUjVTN0lQcTlYemQtR3lLYlpUal9leXhNdmZ0Vk1TZ0dRLTgxM2IzQlV3S3lzcmRnNUtOQXNKNTloM2pGVmZBVktUNTBnd3RXLVM2V09icXNVZ3pHcGZVYi1Lcm15bmNLcUNzTGRsZENhXzlQWFl6V0N6ZHdQVGo1amVLNi0?oc=5",
+      "published": "2026-12-31T17:28:20.000Z"
+    },
+    {
+      "area": "Eastbourne",
+      "source": "BBC",
+      "title": "Man hit by car outside Eastbourne train station last month has died, say police",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMX1NCUVNzemJXa1BYdV9iS3JLYzdsanlibUR0cVJmcVpNTjdrVnNLdVRNU3ZGOXdtRVAxUHdIbTQwNlZUeTFVLVVTTDVUaXZrMnpaNEFOeG1Zam1mVnc?oc=5",
+      "published": "2026-12-31T13:44:21.000Z"
+    },
+    {
+      "area": "Eastbourne",
+      "source": "SussexWorld",
+      "title": "Recycle your Christmas tree this year for charity in East Sussex",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbUktaUpLNV9rVGNWQk1XRWhLai1VRzdwdW94bmtTbjFhbWJfLV9kVUtEaUNlcS0xQXRKanlmSTUwSGQxZURjUmJ0UVhGZDA4cVlJYmxVa3JZWDhvSFBNdkMweF85M1FlaTFNOGhsYzFUb0xuZmlhV2ZvOENYVWtkY1g1cll0UVlmZ1BzaUlhWElMVnBIbXdPM2g0dUN2MU9tU21SWTRLVENqdTZ3aVI3X3BJb2h2WnhtUTdmMHluSkZsQQ?oc=5",
+      "published": "2026-12-31T13:24:00.000Z"
+    },
+    {
+      "area": "Eastbourne",
+      "source": "UKNIP",
+      "title": "Eastbourne pedestrian dies after Brassey Avenue collision",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3FGX290NUpkYUJEa2xIYXBMeXkzYml1S0FWX0ZWZURGTGJZYjM3ekhDU2pNaFBCVmhVdzhBRE1oOXk5bkZfVHk2SDdncEFxTklVUTd6dUZzSzRvdkFkMkd5R0ZaUmMxRTh3VHZrQnV5MjZKYnBZQUJBUjRIWHllelZmVVcwVXRaUDhGT0FXSVdqdzBZOGFxWkJoRUwxb2tTeUlaMXFnM0lnU3NadVFvSjNIYw?oc=5",
+      "published": "2026-12-31T12:13:00.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "Facebook",
+      "title": "A yellow snow warning has been issued covering parts of Kent, Surrey and West Sussex for New Year's Day, with the Met Office warning of possible travel disruption. More here: https://bbc.in/4ulBGeI",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZW50QS1XaXVudG5ySnhDVFRDT2ROZ184TWFlRXpPaE0ta0Z4NVdXRlQ4Q2ktWnRud2lfbktyczdSQkR0YWpsM2g0M1pBUHU0MS0tRjhfQnIteFZEYi1lNlo2UVNVTUllbENUMS1pZGVueU1XNFdMSXdhay1oLUMwMk82NkZ0djF6WU9aZVVDVlB3MUxDUE1xaUc0cWlIVVptTFlZNTRCNjJxcnNKU0RWeGlPSHREaXMzc25uUGs4bi10dV90ckJvdW9WSFh6d0M3NjFNcWEwYw?oc=5",
+      "published": "2026-12-31T15:15:05.000Z"
+    },
+    {
+      "area": "East Sussex",
+      "source": "Sussex.News - Sussex.News",
+      "title": "Bexhill teenagers rewarded for helping solve murder case",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oS1ZWcElHWGp1NGZJSFFLMUtGaEhBUlQyY1VNUmZJNWl3bU9GRHB5Tm11YUU1OFgtNUdGeXhMQUc3dW84NzZuUENFYVBRUS1rOVNuR1Z4MGRyaEVycjRHTlZNbEF5UjJHdDZ3LXRxTzdwY1NHNkE?oc=5",
+      "published": "2026-12-31T13:47:47.000Z"
     },
     {
       "area": "East Sussex",
       "source": "SussexWorld",
-      "title": "Sussex residents urged to think twice before calling 999 this New Year’s Eve after almost 103,000 emergency calls",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOR2hFUWZEQl9JREYwYS1GNUx5Tmx0c01mT01iWlcwVTFiRjhVUDhaODAxc0dFSTlNZms1QVBTRDkxZWNTQXZONzIwUkVaeGxCek1icktWVF8zRlQ1S3QxcXRBOE1VMk9kTXNhTDdYbFRBUnQ4NGNiTEFxVXo4ZnV1TkZNOVZRRXhNODRibmhkNnVFZzRIc093bGpSamMzOUh4aDAwNzJycTBlOXdEaHBpdDgtWG8wLXdtclRqeDVSVkJqa3ZrUzNnaTJsSEkyQUpDdkVsbE1kVUFrRTRHT1QxdDB1RWppX1VWb0ZrU3YtRkIwRTl0eHktcFdhc3JvX2VqV0xsZ3hB?oc=5",
-      "published": "2026-12-31T08:13:00.000Z"
+      "title": "Chailey road closure in East Sussex could last a week so UKPN can carry out works",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORWlUcTZIWWN4VU5JLVFuWnlxSGstSzFUU0dJTi1oa3Z2YmltYVVhNzlIYWhGempmQmJ5OGktbERFb2NNOG54WUdJYjVvb2pCQzBDNDJCaG9XZ09mcTdEZE51eWtXZXpwdjNCYVpGbEtjTHZkNUtHSEp0d1VtYjNMUWVXWm51YnZfcEg4bDVCQWxsdGM0UDVDOHVma2Z0RWp3RXBiT3hNaXlCLV8xbFF3dTRRS3kzQmxyUUhnd1RtSVF1QlZyNXAxQXRXVW93bmxWYWc?oc=5",
+      "published": "2026-12-31T12:23:00.000Z"
     },
     {
       "area": "East Sussex",
-      "source": "The Argus",
-      "title": "Sussex traders face months of spot checks as tobacco ban set to come into force",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnNja2RlMWxicmJXamd3U3hmcEM1ZTZFcEU5NkctQk1jQWZCUDVXY3FUZUlsTjY1UFpyYUVVdEQtbTh3TlhvZHAzTFhmb01LUHB4ejNORzN3Q3M2aS03YWZiQk5hZ2Z4WTltbUZwaTBwSjdRUURudnQ0MFI2dkNiZkhnZWpSZnFUQkVYT3oxd0xPcmd2YUpoS3ItRjllUTRTWkkzbnpn?oc=5",
-      "published": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "area": "East Sussex",
-      "source": "The Argus",
-      "title": "Council announces January road closures, diversions and parking changes",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1ZIWVJBUlVSMndqNGNqbmFEOUNkVFE1aUQ0V1FwU09pT05kQkhLSzQ4S09ZOU5QNF8xMjFlVEhqQU9RMFZ4Ympyd25nTUc1cExRYXhxRlNJTGNxOFV5MDRUVmdWVFBVQ2JSMTdWVDdtSHNNVWVHSFV1ZHN3Mm9aWjRiR3BpbUdmUjBvaDUzcElFbVNIdjc0?oc=5",
-      "published": "2026-12-31T05:00:00.000Z"
+      "source": "SussexWorld",
+      "title": "Sussex café-bars offer free space for community clubs in new 'Try January' initiative",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORUtJN01TcXdHOWtsYzBaV3d3c0xxdXFtODJMbUNMQnRnbnNPSEpTZnRaMHBROFk1ZmZmbm5aZmstMksxWUhRNm1PdUhyY096WEtoeTB4TC1IZzZ2c1ZzRkdZRWdacGFYVy1BRFAteW9kczF1QWxEdnNzbkhuV0lfMlowMDdXRXd2Z1RtVlEybmd0WVoyS1h6R3RlWW44Ul81X1VQbWtkSGhVckRnMEEtZWt1N0FCSXo0V1loMmg0R3o4VzJJUFI5S1dORjRZUQ?oc=5",
+      "published": "2026-12-31T11:58:00.000Z"
     },
     {
       "source": "BBC News Sussex",
@@ -157,21 +150,9 @@
     },
     {
       "source": "BBC News Sussex",
-      "title": "NYE partygoers urged to be 'safe and responsible'",
-      "link": "https://www.bbc.co.uk/news/articles/cmqll6zq9p9no?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T09:34:08.000Z"
-    },
-    {
-      "source": "BBC News Sussex",
-      "title": "Astronaut wants to inspire more girls into space",
-      "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T06:14:43.000Z"
-    },
-    {
-      "source": "BBC News Sussex",
-      "title": "What hit the headlines in Sussex this year?",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-31T06:13:34.000Z"
+      "title": "Fears 120 new homes could strain village services",
+      "link": "https://www.bbc.co.uk/news/articles/crgqqvgp4ywwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T16:47:49.000Z"
     }
   ]
 }
