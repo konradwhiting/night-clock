@@ -4,12 +4,12 @@
   "state": "delays",
   "text": "Cancellations",
   "detail": "The 12:09 tram was cancelled",
-  "trips": 36,
+  "trips": 37,
   "worstMin": 1,
   "cancelled": 1,
   "cancelledAt": [
     "12:09"
   ],
-  "feedTime": "2027-01-02T01:10:21.000Z",
-  "updated": "2027-01-02T01:10:26.665Z"
+  "feedTime": "2027-01-02T01:30:21.000Z",
+  "updated": "2027-01-02T01:30:35.468Z"
 }
