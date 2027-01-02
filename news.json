@@ -1,10 +1,16 @@
 {
   "syd": [
     {
-      "source": "WAtoday",
+      "source": "Brisbane Times",
       "title": "Bankrupt to stay behind bars over $6 million vanishing act",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeUhWOTh4OHhtZWVGaUhsS1l5cWhkcHd4Rkx6dDI3UnlzZFZmZVF6Wl8tU2l6S2pQdGp6NDEyWjl2VFlwVkZIc29jVnBVU1hWRHB4TDVnckNkY0pzeUFleGx3V2hrMzBjVjAwOUpCckU2S0tkN29faTRvOWNWd3U3eHJCZThkeFlodGYyTkw4akVfVE5kZWlteG80dzR5SUdrSmxESG1UTG8zWDF6SFd6UTRrbVFnZG93Q3c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMTVsaC1lRXVGY3ZOU3ZuNmtiZzAwWUgtSk1jRXh3OEN2NTN4akpmZXNKb2g2VFJpMmcxbjM1enZiZTdlREYtLUxmaFlhTHZnSDhoc18zOWtRVV9lb3RfWHJMZnlUMDR3Y1UtMmhrUGNDendhQUxlWEtLT1JGTUVUYWtLTGM3ekk0bkJfYVVqN05qMWZuZmtoVXljeE9ldFBFU3lwRVM0dXlBN0U2VFRSTU9hZ3FfVl9JX0U3X29NZUpxQQ?oc=5",
       "published": "2027-01-01T18:00:00.000Z"
+    },
+    {
+      "source": "NSW Police",
+      "title": "Latest News",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM1h2ZUtaSGxFM3BMY1hKblU0Tml6MDRjYUhUWjZobmVkR1J1aVQxajVrS2VqbE5IRjJJdjFGU2lKdmpUREVHeXJ5ank5YVZvUXNDTlVIX2ZLbmFDZV9maEhhV2pQZVM0Z2JOOXhsZ0ROT2d6QUVmRDBzY0dCMURXSktRdjFOQzh3b3ZqWTVJMnNqbHpLRmJ4RjFKYTRtaHFmallCcS1HLUdfNC1CRVpjQnBfRVpkUnJuVG5HMHNvWmlTa2cyV0JObHF6TDlVaDltYUJYdWlmOUhmOGw4UFBjSjBpOXNPV1BKUGF4QnNJdkIzc2JybTY4?oc=5",
+      "published": "2027-01-01T10:54:37.000Z"
     },
     {
       "source": "Northern Beaches Advocate",
@@ -13,22 +19,34 @@
       "published": "2027-01-01T07:10:42.000Z"
     },
     {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbU9zQWlaT1FCV0tidEZKVjYzVkdzaDI5aFVySG1WcXhUOXhwbXpyQkR4MUh2NXdiRW56ZTNISmV4UkhZU2hnRDlOZk9PTTI5UWYtMHk1RC1lTDhNLWRhMDlob2VnMERKb3ZlSlYwcHZ3cUl2XzY5VUhsbFZ4bmpISFhBRTh5clJmbWtLcHluSTI0MHo4cWZ0TjdlaWRWQzRBMTZuMi1YOXlSRzhURFl3b0YySWF6MGR2aDFDSG9UNDRlbEhGemRjMWNRQk9fWlBnQzNEbVlsNnZ5TXpXUDRENUotVGNMckw5eVRXcg?oc=5",
-      "published": "2027-01-01T06:08:53.000Z"
-    },
-    {
       "source": "Illawarra Mercury",
       "title": "We can't patrol every beach: plea to swimmers during Summer's most dangerous days",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQUstVU9obWtlWXNQVzN5RUYzcG16N2hhQTlYYzh3TFF6SUduOXFpMGZyUzJPVnJfaXhhQjZ4R0xIVlVWNlo2MG9BdUVyMVR3VGF6ZEIzYXZTZ3ZCaFdPQ2U4Ukd5dnNtcTJSaWtvc2c4UHE4b1VPSWYtUHRQcmVVY2V4dExIdUlTakZEcG8yUENBUmR6NjZuVFdCWmNrcHJNcGNDRHVWS2E?oc=5",
       "published": "2027-01-01T02:38:14.000Z"
     },
     {
+      "source": "Goulburn Post",
+      "title": "Why councils fear massive battery projects could pressure communities",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDR5c05sOGZDamFVaVAtRHI2Wl95TmhpMzY3VjdURVU5UWxNSXVvbGdzem1maGRQX2ExR05rVHJPWW1aZlNfLXZFTGhBcGNXUGltQnZ5R2JMcFUyZFBYdkpWZ3dkV1FON1ZOWThMWUhnLXRJMllDLXJlcmk0N3hJbVdDWE91d0ZOT3ZlUzNQYm5iSm15TExWVXY2RG5JbVJJYm5OeHo5aXJQVkNsalE?oc=5",
+      "published": "2027-01-01T01:07:10.000Z"
+    },
+    {
       "source": "Lithgow Mercury",
       "title": "'So excited': early fireworks dazzle New Year revellers",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdW93S0dyUklhNm95UThUcE9JQmhSdGg1Qk9rZk1Pa0s5Tk53eHM2T1ktNkxocUFMUU9QNlBwMWZpMzBMdllTd1UxVWltU25GWGtPcnpUeFZFcUhWZWNUWkJvcnZKY2wtUmUtdmFVdWg0X2NKZGpQRXhQeXktZGtSR2p5dEtKZEJlREpXalAxbDU0TGFZSG1OOXVYWjZ3N0I0UWtJ?oc=5",
       "published": "2026-12-31T11:24:35.000Z"
+    },
+    {
+      "source": "The Guardian",
+      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOajJFY0NqaVdyLTNKMmVrbGpTLUE0MURBd2xVamlpYUx3Sk5BVjZPYnp2MUtOYnB6WVRjbDBPUldGOFA1QWxRcVBBUFFJWVhSVWdwaU1VZVUyaTFIUTN1aW1fdFdzQzdkbkFURDl4bEhkUUR2T19xUDI5aEhFNHdWWGhZMWNPUWJjaC14czJRcTgyTFZRTE12WmVXZnJTcUxPeWlYY1h2VVdoWEh2VWQ3aTdfUTcyem55aU4wamNheGxTZHc1U3c?oc=5",
+      "published": "2026-12-31T10:45:00.000Z"
+    },
+    {
+      "source": "Illawarra Mercury",
+      "title": "Eager fans camp out for world's best fireworks show",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZU9DX0t6YVhQR3V3RWtiSzd6SldPaTlMUWdlclpiQWpveDJKaXpTYlFucHZ6blZVb29FZFJqTWRSY0Q1SXRqanBRMzliVC1jSTZ2WnlIdkZSOEk1MXdJOV9TcDZYX1d0ZDd1aFlQenpFZ1R2UDRRMFYyQm14TGw0c0x1NTQzcXBSYUtYY1JReXBxRVUwcE5DWExUUTJnSUY3ZE9j?oc=5",
+      "published": "2026-12-31T04:38:58.000Z"
     },
     {
       "source": "Manly Observer",
@@ -43,46 +61,28 @@
       "published": "2026-12-30T07:41:00.000Z"
     },
     {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUk9tQklRd0ZHZTlYUy1KZkxod3RKTXJ0Q1RiaWhkLWxJSXQyb0ttRFBTMWJEcVJmOERNcUhIb3Vfa1ZOT1BReXluUmJwTkhjZ0V5QlBqOEhkeVNIMkt3bDVINDg4dk1kQWhmT3FFUnExcEw2ZTFidE1XbWxORzFWREhMalZlZDAwRV9rQkxKUGdYWkN4YV9fWHJUYjF3STA0dTBEc2ZsRm1CVFFxRWpXTnFCVjNQMGhWaUJXS0V1LWpwOFMyV1czSlNsYzRyeDZLTkh3aS1mcjlhRzlmdGlEcFBTWXFraDZ2VGtfU0ppYU5sZXJINEg4?oc=5",
-      "published": "2027-01-01T17:29:21.000Z"
+      "source": "City Hub Sydney",
+      "title": "No Longer the 80s: Police Make Arrests for Illegal Fireworks Usage",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMGZHd1dEa3cyV0dIYUk2YTJMVGEwTFNmbF9KVWEzSXdnV3NSNGZtWGc3ajNnVmlJcWtQcXM2V2hxanBVc042NjZ1aVFZd3dxeEJiSE5DVm1ITDVOT2FiM3RkYXB2d3FfTDRBYTNtLXNmcFFSaXFSSl9YTXlubm9lQm5meURCYkhUZk1XS3NGX0tpcGM?oc=5",
+      "published": "2027-01-02T05:22:43.000Z"
     },
     {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vWGlRQXhfSUl2RkF1TXl1WFZubWtWZkJtT1hSYnRxNmRtQjcza2lrTUpvUE00bzJFUWZLQnU4OEdHS0lfLTVOQ2dHUk10RUhjVmdNZ2o5VWVZSlJoYzdhbkhB?oc=5",
-      "published": "2027-01-01T16:28:53.000Z"
+      "source": "QNews",
+      "title": "Police launch new appeal into the death of Michael Swaczak 37 years ago",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFVicWdxNHNxdG9IZ0dqMjhkcEh3MXlNLTJtV1h3RGxFRF81VExrazUxQ3JoWDJGRk11bTlqaG5VYzNQSDFRb3lOc3dUb3Jrc1FhcGQxSUZqSmlXOUtpcDRVOVFxZmtfanFFXzQ5Tl92MVlCMlVPMTF0VW1JZUVORmcwaGhwaUkzX29UNkRFODg1OHRJbkp6UQ?oc=5",
+      "published": "2027-01-01T23:24:10.000Z"
     },
     {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTGpQREdOaGpZcGZQODYtQ2pLYm9OTkI1TlozMklTeXhjYmpxZXByVWs0eXZnWWE2MC1lUVhyeWNZMV9rVFhKVGlrVDhtTXdaLUduakZwSm1yZzRxd2NXU1FqdVF0TXV2cHNJQmJrdVFBOFJLR0szb0pBLVJtLTQtM1BYQlV4UHFlaGhwcVVCcGEzOVNHZFduR2dLaU05b0diLVlYcWR1YTByMDEyakQ1eV9LUjYtUnJpN3pLZUViLTF1N1JBX2EycmxyM2dNNl9ZbUlZYVZrUS1YcmtGMy1KOW5JanNkM25nSEVYaVZQcWRvSlhIUWpB?oc=5",
-      "published": "2027-01-01T15:58:53.000Z"
+      "source": "FilmInk",
+      "title": "\"Shot On Shit\" Film Festival - The new location for emerging filmmakers to showcase, experiment and see some serious shit...",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSjhOZEhKZ1JUN2FCUElmSU5zZzhzaXVjMHM3azB0cUc5YUZOQUl4ZzJOeTVnaXNYQzRnZlRVZkpBeVRZc0M2aldWQ205QjM3VHNOMGw4Z2tROFBib1FFV2V1SkcxTVg5bWNNYTFSRW1VSGd4bmtNbkpwSll0ZHdsbF9XdTE0bWxEQVpTQUM5T0dlb05URFpqaDcwRzl2VE12QTlsOVJHQk1DeGdJY0F2bGgtUl83UDJlaWdZWW5sMkxkdlZISXIxSUluT283NDNiZkVpdnZYbmZ5LXdNSEd5dmFnZzlKRmxGTWF4T3VWMA?oc=5",
+      "published": "2027-01-01T20:06:42.000Z"
     },
     {
-      "source": "www.mcgoo.com.au",
-      "title": "Moorebank Firearms Seized: Man, 41, Charged, Driver Sought by Police",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMkI4NnFnZjkwUVd1WVd3N1MtN3FERjhQQUZyVU1wNk90UF90OFdJREFHR3Z1bTdSZDV1LUs0SUtqRGtzYUpUOTY2elBTUE5LWDZkM3N1N2tLS0RmRWpSdGxJTjZVQmNfSTBRaFJIRjVyVjUtWkRMbGxmRzdNdV9fZ3ZVNGRUcmdqMVFOcTlvNW1NUUxq?oc=5",
-      "published": "2027-01-01T09:47:36.000Z"
-    },
-    {
-      "source": "NSW Police",
-      "title": "Latest News",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbU9zQWlaT1FCV0tidEZKVjYzVkdzaDI5aFVySG1WcXhUOXhwbXpyQkR4MUh2NXdiRW56ZTNISmV4UkhZU2hnRDlOZk9PTTI5UWYtMHk1RC1lTDhNLWRhMDlob2VnMERKb3ZlSlYwcHZ3cUl2XzY5VUhsbFZ4bmpISFhBRTh5clJmbWtLcHluSTI0MHo4cWZ0TjdlaWRWQzRBMTZuMi1YOXlSRzhURFl3b0YySWF6MGR2aDFDSG9UNDRlbEhGemRjMWNRQk9fWlBnQzNEbVlsNnZ5TXpXUDRENUotVGNMckw5eVRXcg?oc=5",
-      "published": "2027-01-01T06:08:53.000Z"
-    },
-    {
-      "source": "www.suaralandak.co.id",
-      "title": "NSW Police Renew Appeal in Michael Swaczak Cold Case",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41bUw5bGVyVFBjWURfbGpoN0xJeGtBMUhCbUEzR00zUmREXy1pbUZyaWF6U1VjNXduS0ItRFhVRWJXWDlNX1k1TzB3OWloOGRRUlUxRHVIQjhSQ1l6c1l5R0I4LVp2VHJPb3pqb1A5SVF4S00?oc=5",
-      "published": "2027-01-01T04:37:25.000Z"
-    },
-    {
-      "source": "Nine.com.au",
-      "title": "Police hunt man in white van after firework sparks Sydney bushfire",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0FTb255Z1hYQmhiRzZMOHVsNmttaENubXFrbjBKbzdnOEt2aHRlWE02OUc3emJSdzJvUzNYMldtZllLcFNLNGJQc2JTMzU2NVJrV3FrVlVKQUtTaW9fN2VnMmZOUS04RGktRFJfQzlEWXJNM3JYRzg4UFZwZUZjN0c0YzZsNGV4WnVKREtXdk9hbEhSSFJmcmdicDRKQWZGUXNjUlFUcnpmSVRCNjk4aDZ6NEpQZWV0Z1A3VEVn?oc=5",
-      "published": "2027-01-01T20:14:34.000Z"
+      "source": "Nacionale",
+      "title": "Can I swap my overseas licence for an Australian one without a test? 14 more countries added",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOODgzZWo2OXNSVDRFVkNoaFhkbXNsMTdyYi0ybGw3TlhqRU9ZcmNZVF9CeU1lODY3MVc2U20xdHVLX2VxZEtXZ1BSNzdpam5YbEhjR293OVBEU3JqbjAwT0EtR2ljV3lhWE9CdjZvelQ5N2xDVXp6NFMzTHZsOFJ4eDJhMDhaWXE4bW83aUZRdi1WN3h5U1ZONGllZ2dmMjdBaUw2N3h1SGMtWmRiRUJyZTVMWk02OExHelJRS2NUaUo?oc=5",
+      "published": "2027-01-01T19:55:26.000Z"
     }
   ],
   "uk": [
@@ -90,7 +90,7 @@
       "area": "Eastbourne",
       "source": "The Argus",
       "title": "Live updates on crash and road closure on A259",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTlg3eV9Ic2V2bm9YdWFlb1REMlpOcGMtRUNkUTh1T2RXWjNZMVNEYzdBZW5kT0R3MGZVWmtldTN1dkZGMFp2elRMNnBLS2V2TjlEZGZjZzNCRjRoVUMxWjZnNGxVczZQVmppWHgwSGY4c0tRRjZMdXZFeHRFMXZKcA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlVTVjRWtzelZTRmV4Vm9SUFZBZ1JPcFhhWXU0aGxhMzc3V3FBTURJV3oxeHpVY0NCVGNia2ZmMXpJVE8tRGJzYWNOeThWZnhnNHpxSnhNYVduX1EyaUpxcWMyOVRqNDhXOVZvMHZpME9vM25YTVNN?oc=5",
       "published": "2027-01-01T16:53:55.000Z"
     },
     {
@@ -116,17 +116,17 @@
     },
     {
       "area": "Eastbourne",
+      "source": "jadwallive.com",
+      "title": "Eastbourne United vs Hailsham Town: Eastbourne United win 5-2 – FA Cup | Jadwal Live",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Hd0VkME16Y3p2dHVxYTdPZUtiWUxtbEpFa0NHVVpUaXFwWTJkTmFhb1J1N180dmZvY2JLcDdBMzhLUngzckpPRnl2QzdMOFU?oc=5",
+      "published": "2027-01-01T10:05:36.000Z"
+    },
+    {
+      "area": "Eastbourne",
       "source": "SussexWorld",
       "title": "Eastbourne Borough need to keep home fires burning after Whitehawk slip-up - but Lewes will give them a test",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ3QtbFRjSXpHRFdEMTl6OElNUWxYbXVGdnlyTmJJZUtkRUR3VHBpcm83RHI1M3JIb2VpYW9nSTk5dHhwQ19fSDRlMjZaZkpHRHQ1R2VxQURybllJdHQ5SmZhVVpnS19YNFVLZGpaZWtIS0lMZFVRVEZGbXRKTWdadUQ4R09HNmU2aUkyeFVYX0otZkpNaUVVZFlYWkxBOU9tMmVaQVA4QWlhYXBhXy1aY05PUUx2YV9NN184X09rR0hCWHBDbEltbg?oc=5",
       "published": "2027-01-01T09:00:00.000Z"
-    },
-    {
-      "area": "Eastbourne",
-      "source": "Bournefree Live",
-      "title": "Eastbourne Neighbourhood Board launches new 10 year tourism strategy and action plan",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeWszSF9TRS1tNExlRjFhUFJ1VU9CRmtaNlF4N09rNjZ0TEpXTTlwTldMeklCTmpLUjVTN0lQcTlYemQtR3lLYlpUal9leXhNdmZ0Vk1TZ0dRLTgxM2IzQlV3S3lzcmRnNUtOQXNKNTloM2pGVmZBVktUNTBnd3RXLVM2V09icXNVZ3pHcGZVYi1Lcm15bmNLcUNzTGRsZENhXzlQWFl6V0N6ZHdQVGo1amVLNi0?oc=5",
-      "published": "2026-12-31T17:28:20.000Z"
     },
     {
       "area": "East Sussex",
